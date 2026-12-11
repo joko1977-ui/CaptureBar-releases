@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Not found – CaptureBar Help</title>
+<meta name="color-scheme" content="light dark">
+<style>
+  body { font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; margin: 0; background: #fff; color: #1d1d1f; }
+  @media (prefers-color-scheme: dark) { body { background: #111114; color: #f1f1f4; } a { color: #5aa2ff; } }
+  main { max-width: 520px; margin: 15vh auto; padding: 0 16px; text-align: center; }
+  a { color: #0a66e8; }
+</style>
+</head>
+<body>
+<main>
+  <h1>404</h1>
+  <p>Diese Seite gibt es nicht (mehr). · This page doesn't exist (any more).</p>
+  <p><a id="de" href="de/index.html">CaptureBar-Hilfe</a> · <a id="en" href="en/index.html">CaptureBar Help</a></p>
+</main>
+<script>
+  // GitHub Pages shows this page for any missing address: find the help's own folder.
+  var p = location.pathname, i = p.search(/\/(de|en)\//);
+  var base = i >= 0 ? p.slice(0, i + 1) : p.replace(/[^/]*$/, "");
+  document.getElementById("de").href = base + "de/index.html";
+  document.getElementById("en").href = base + "en/index.html";
+</script>
+</body>
+</html>

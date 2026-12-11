@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CaptureBar-Hilfe</title>
+<meta name="description" content="Erste Schritte, geführte Touren, Anleitungen und alle Funktionen von CaptureBar – Bildschirmfotos aus einer schmalen Leiste, nach Projekt abgelegt und auf dem Mac von KI beschrieben.">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="en" href="../en/index.html">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Zurück", "next": "Weiter", "again": "Von vorn", "allSteps": "Alle Schritte", "hideSteps": "Liste ausblenden", "progress": "%1 von %2 erledigt", "cancelled": "Abgebrochen – nichts aufgenommen.", "captured": "Aufgenommen: %1 × %2 Pixel", "shots": "Bilder: %1", "nothing": "Nichts gefunden."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Zum Inhalt springen</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Inhalt der Hilfe" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureBar</b> <span>Hilfe</span></a>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Hilfe durchsuchen …" aria-label="Hilfe durchsuchen …" data-index="../assets/search-de.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Hell oder dunkel" title="Hell oder dunkel"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../en/index.html" hreflang="en" lang="en" data-lang="en">English</a>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Inhalt der Hilfe">
+    <h2>Start</h2><ul><li><a href="index.html" aria-current="page">Übersicht</a></li><li><a href="getting-started.html">Erste Schritte</a></li><li><a href="tours.html">Geführte Touren</a></li></ul><h2>Anleitungen</h2><ul><li><a href="first-series.html">Die erste Serie</a></li><li><a href="choose-area.html">Bereich wählen <span class="badge new">Neu</span></a></li><li><a href="fixed-area.html">Fester Bereich</a></li><li><a href="switch-profiles.html">Zwischen Kunden wechseln</a></li><li><a href="mark-up.html">Markieren und schwärzen</a></li><li><a href="find-again.html">Screenshots wiederfinden</a></li><li><a href="record-video.html">Video aufnehmen</a></li><li><a href="mac-keys.html">Die Mac-Tasten verwenden <span class="badge new">Neu</span></a></li></ul><h2>Funktionen</h2><ul><li><a href="capture.html">Aufnehmen</a></li><li><a href="bar.html">Die Leiste</a></li><li><a href="profiles-series.html">Profile und Serien</a></li><li><a href="ai-metadata.html">KI und Metadaten</a></li><li><a href="settings.html">Einstellungen</a></li></ul><h2>Nachschlagen</h2><ul><li><a href="pro.html">Free und Pro <span class="badge new">Neu</span></a></li><li><a href="shortcuts.html">Tastenkürzel</a></li><li><a href="faq.html">Häufige Fragen</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+
+<div class="hero">
+  <span class="eyebrow" style="color:rgba(255,255,255,.8)">CaptureBar 1.0.3 · macOS 26</span>
+  <h1>Willkommen bei CaptureBar</h1>
+  <p>Ein Klick oder eine Taste, und das Bild liegt benannt im Ordner deines Projekts – während du einfach weiterarbeitest. Diese Hilfe zeigt dir in ein paar Minuten, wie es geht.</p>
+  <img src="../assets/img/bar-large-cutout.png" alt="Die CaptureBar-Leiste mit ihren Knöpfen" width="608" height="54">
+  <div class="actions">
+    <a class="button" href="getting-started.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></svg> Erste Schritte</a>
+    <a class="button secondary" href="tours.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg> Geführte Touren</a>
+  </div>
+</div>
+
+<h2 id="wo-moechtest-du-anfangen">Wo möchtest du anfangen?<a class="anchor" href="#wo-moechtest-du-anfangen" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="cards">
+  <a class="card" href="getting-started.html"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/></svg></span><b>Erste Schritte</b><span>Installieren, erlauben, erstes Bild – mit Checkliste, die sich deinen Fortschritt merkt.</span><span class="time">ca. 5 Minuten</span></a>
+  <a class="card" href="tours.html"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></span><b>Geführte Touren</b><span>Klick dich Schritt für Schritt durch die Leiste, die Einstellungen, das Markieren und die Suche.</span><span class="time">je 1–2 Minuten</span></a>
+  <a class="card" href="choose-area.html"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg></span><b>Bereich wählen üben</b><span>Fadenkreuz, Pixelangaben, Shift, Option und Leertaste – direkt hier im Browser ausprobieren.</span><span class="time">Übungsfläche</span></a>
+  <a class="card" href="shortcuts.html"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2"/><path d="M6 10h.01M9 10h.01M12 10h.01M15 10h.01M18 10h.01M7 14h10"/></svg></span><b>Alle Tastenkürzel</b><span>Auf einen Blick, wahlweise mit ctrl+shift oder den Mac-Tasten ⇧⌘3, ⇧⌘4, ⇧⌘5.</span><span class="time">Nachschlagen</span></a>
+</div>
+
+<div class="callout tip">
+  <div>
+    <p><b>Neu in Version 1.0.3</b></p>
+    <ul>
+      <li><a href="choose-area.html">Bereiche wählen wie mit ⇧⌘4</a>: Fadenkreuz mit Pixelangaben, Shift, Option und Leertaste.</li>
+      <li><a href="mac-keys.html">Alle fünf Mac-Tasten</a>: auch ⌃⇧⌘3 und ⌃⇧⌘4 – Bildschirm oder Bereich nur in die Zwischenablage.</li>
+      <li><a href="bar.html#groesse">Die Leiste in deiner Größe</a>: von 75 % bis 150 %.</li>
+    </ul>
+  </div>
+</div>
+
+<h2 id="was-capturebar-anders-macht">Was CaptureBar anders macht<a class="anchor" href="#was-capturebar-anders-macht" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="cards">
+  <div class="card"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="8" width="19" height="8" rx="3"/><path d="M6 12h.01M9.5 12h.01M13 12h.01"/></svg></span><b>Aufnehmen, ohne den Faden zu verlieren</b><span>Die Leiste nimmt nie den Fokus. Kein Dialog, kein Dateiname, kein Ordner zum Aussuchen – das Bild ist gesichert, bevor du wieder hinschaust.</span></div>
+  <div class="card"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5"/><circle cx="17" cy="9.5" r="2.4"/><path d="M15.5 14.6c2.5-.3 4.4.9 5 3.9"/></svg></span><b>Jedes Projekt an seinem Platz</b><span>Ein Profil pro Kunde oder Projekt, mit eigenem Ordner, Dateinamen und Serien. Gewechselt wird mit einer Taste.</span></div>
+  <div class="card"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7-4.7-1.8 4.7-1.8z"/><path d="M18.5 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span><b>KI, die auf dem Mac bleibt</b><span>Texterkennung und Apples Modell auf deinem Mac geben jedem Bild Titel, Beschreibung und Stichwörter. Nichts verlässt den Mac.</span></div>
+</div>
+
+<h2 id="anleitungen">Anleitungen<a class="anchor" href="#anleitungen" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="cards">
+  <a class="card" href="first-series.html"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7.5A1.5 1.5 0 0 1 4.5 6H9l2 2h8.5A1.5 1.5 0 0 1 21 9.5v8a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/><path d="M12 11v5M9.5 13.5h5"/></svg></span><b>Die erste Serie</b><span>Ein Ticket Bild für Bild dokumentieren, alles in einem eigenen Ordner.</span></a>
+  <a class="card" href="fixed-area.html"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 8h6l-1 4h-4zM12 12v4"/></svg></span><b>Fester Bereich</b><span>Dieselbe Stelle immer wieder aufnehmen – mit einer Taste.</span></a>
+  <a class="card" href="switch-profiles.html"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5"/><circle cx="17" cy="9.5" r="2.4"/><path d="M15.5 14.6c2.5-.3 4.4.9 5 3.9"/></svg></span><b>Zwischen Kunden wechseln</b><span>Profile anlegen und mit ctrl+shift+7 umschalten.</span></a>
+  <a class="card" href="mark-up.html"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/></svg></span><b>Markieren und schwärzen</b><span>Pfeile, Schritte, Text – und Geheimes sicher unkenntlich machen.</span></a>
+  <a class="card" href="find-again.html"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg></span><b>Screenshots wiederfinden</b><span>Nach dem suchen, was auf dem Bild stand.</span></a>
+  <a class="card" href="record-video.html"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg></span><b>Video aufnehmen</b><span>Bildschirm oder fester Bereich, mit Countdown, Klicks und Ton.</span></a>
+  <a class="card" href="mac-keys.html"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 9V6.5A2.5 2.5 0 1 0 6.5 9H9zm0 0h6m-6 0v6m6-6V6.5A2.5 2.5 0 1 1 17.5 9H15zm0 0v6m0 0H9m6 0v2.5a2.5 2.5 0 1 0 2.5-2.5H15zm-6 0v2.5A2.5 2.5 0 1 1 6.5 15H9z"/></svg></span><b>Die Mac-Tasten verwenden</b><span>⇧⌘3, ⇧⌘4 und ⇧⌘5 für CaptureBar.</span></a>
+</div>
+
+<h2 id="etwas-klappt-nicht">Etwas klappt nicht?<a class="anchor" href="#etwas-klappt-nicht" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Unter <a href="faq.html">Probleme lösen</a> stehen die häufigsten Fragen: von der Erlaubnis zur Bildschirmaufnahme über Tastenkürzel, die macOS noch belegt, bis zur Frage, wo ein Bild gelandet ist. Oben rechts findest du die Suche – oder drück einfach <kbd>/</kbd>.</p>
+
+    </article>
+    <nav class="pager" aria-label="Weitere Seiten"><a class="next" href="getting-started.html"><small>Weiter</small><b>Erste Schritte</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="Auf dieser Seite"><h2>Auf dieser Seite</h2><ul><li><a href="#wo-moechtest-du-anfangen">Wo möchtest du anfangen?</a></li><li><a href="#was-capturebar-anders-macht">Was CaptureBar anders macht</a></li><li><a href="#anleitungen">Anleitungen</a></li><li><a href="#etwas-klappt-nicht">Etwas klappt nicht?</a></li></ul></aside>
+</div>
+<footer class="site">CaptureBar-Hilfe für Version 1.0.3 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest/download/CaptureBar.dmg">CaptureBar laden</a> · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Versionshinweise</a><br>Diese Seiten laden nichts von anderen Servern: keine Cookies, kein Tracking.</footer>
+</body>
+</html>

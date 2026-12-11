@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting started – CaptureBar Help</title>
+<meta name="description" content="Install CaptureBar, allow screen recording, take your first picture and create a profile for your project – as a checklist that remembers your progress.">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="de" href="../de/getting-started.html">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Back", "next": "Next", "again": "Start again", "allSteps": "All steps", "hideSteps": "Hide list", "progress": "%1 of %2 done", "cancelled": "Cancelled – nothing captured.", "captured": "Captured: %1 × %2 pixels", "shots": "Pictures: %1", "nothing": "Nothing found."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Contents of the help" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureBar</b> <span>Help</span></a>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Search the help …" aria-label="Search the help …" data-index="../assets/search-en.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Light or dark" title="Light or dark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../de/getting-started.html" hreflang="de" lang="de" data-lang="de">Deutsch</a>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Contents of the help">
+    <h2>Start</h2><ul><li><a href="index.html">Overview</a></li><li><a href="getting-started.html" aria-current="page">Getting started</a></li><li><a href="tours.html">Guided tours</a></li></ul><h2>Tutorials</h2><ul><li><a href="first-series.html">Your first series</a></li><li><a href="choose-area.html">Choosing an area <span class="badge new">New</span></a></li><li><a href="fixed-area.html">Fixed area</a></li><li><a href="switch-profiles.html">Switching customers</a></li><li><a href="mark-up.html">Marking up and redacting</a></li><li><a href="find-again.html">Finding screenshots again</a></li><li><a href="record-video.html">Recording a video</a></li><li><a href="mac-keys.html">Using the Mac&#x27;s keys <span class="badge new">New</span></a></li></ul><h2>Features</h2><ul><li><a href="capture.html">Capturing</a></li><li><a href="bar.html">The bar</a></li><li><a href="profiles-series.html">Profiles and series</a></li><li><a href="ai-metadata.html">AI and metadata</a></li><li><a href="settings.html">Settings</a></li></ul><h2>Reference</h2><ul><li><a href="pro.html">Free and Pro <span class="badge new">New</span></a></li><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="faq.html">FAQ</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+
+<span class="eyebrow">Onboarding · about 5 minutes</span>
+<h1>Getting started</h1>
+<p class="lead">Eight short steps from installing to your first series. Tick off what's done – this page remembers your progress in this browser.</p>
+
+<div class="progress" data-for="onboarding"><div class="bar"><i></i></div><span>0 of 8 done</span><button type="button">Reset</button></div>
+
+<ol class="checklist" id="onboarding" data-store="onboarding">
+  <li data-id="install">
+    <div class="row"><input type="checkbox" aria-label="Done: Install CaptureBar"><div><b>Install CaptureBar</b><small>macOS 26 · 1 minute</small></div></div>
+    <div class="body">
+      <ol>
+        <li>Download <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest/download/CaptureBar.dmg">CaptureBar.dmg</a> – it's always the newest version.</li>
+        <li>Open the file and drag <b>CaptureBar</b> into the <b>Applications</b> folder.</li>
+        <li>Start CaptureBar from Applications or with Spotlight (<kbd>⌘</kbd><kbd>Space</kbd>, “CaptureBar”).</li>
+      </ol>
+      <p>CaptureBar is notarized by Apple and opens without a warning.</p>
+    </div>
+  </li>
+  <li data-id="permission">
+    <div class="row"><input type="checkbox" aria-label="Done: Allow screen recording"><div><b>Allow screen recording</b><small>once · 1 minute</small></div></div>
+    <div class="body">
+      <p>At the first start, macOS asks whether CaptureBar may record the screen. Without this permission there are no pictures.</p>
+      <ol>
+        <li>Click <b>Open System Settings</b> in the message.</li>
+        <li>Under <span class="path">Privacy &amp; Security › Screen &amp; System Audio Recording</span>, switch on <b>CaptureBar</b>.</li>
+        <li>Choose <b>Quit &amp; Reopen</b> when macOS asks.</li>
+      </ol>
+      <p>To check it worked, look at <span class="path">Settings › General › Permission</span>: it then says “Allowed”.</p>
+    </div>
+  </li>
+  <li data-id="mackeys">
+    <div class="row"><input type="checkbox" aria-label="Done: Answer the question about the Mac's keys"><div><b>Answer the question about the Mac's keys</b><small>once</small></div></div>
+    <div class="body">
+      <p>Next, CaptureBar asks once: <b>“Use the Mac's screenshot keys for CaptureBar?”</b></p>
+      <ul>
+        <li><b>Yes:</b> from now on <kbd>⇧⌘3</kbd>, <kbd>⇧⌘4</kbd> and <kbd>⇧⌘5</kbd> capture with CaptureBar, and <kbd>⌃⇧⌘3</kbd> and <kbd>⌃⇧⌘4</kbd> put the picture on the clipboard only. For that, CaptureBar switches macOS's own keys off.</li>
+        <li><b>Keep the current shortcuts:</b> CaptureBar captures with <kbd>ctrl</kbd><kbd>shift</kbd> and a digit, and macOS keeps its keys.</li>
+      </ul>
+      <p>You can change this at any time: <a href="mac-keys.html">Using the Mac's keys</a>.</p>
+    </div>
+  </li>
+  <li data-id="bar">
+    <div class="row"><input type="checkbox" aria-label="Done: Find the bar"><div><b>Find the bar</b><small>30 seconds</small></div></div>
+    <div class="body">
+      <p>The bar sits at the top centre of your main screen. CaptureBar has no Dock icon – it lives on its bar and in the menu bar icon.</p>
+      <figure class="plain"><img src="../assets/img/bar-standard-top.png" alt="The bar" width="437" height="68"></figure>
+      <p>Move the mouse over the buttons: each one explains itself, with its shortcut. The <a href="tours.html#the-bar">tour of the bar</a> shows everything in detail.</p>
+    </div>
+  </li>
+  <li data-id="first">
+    <div class="row"><input type="checkbox" aria-label="Done: Take your first picture"><div><b>Take your first picture</b><small>10 seconds</small></div></div>
+    <div class="body">
+      <p>Click <b>Screen</b> on the bar (the monitor symbol) or press <span data-std><kbd>ctrl+shift+4</kbd></span><span data-mac><kbd>⇧⌘3</kbd></span>.</p>
+      <p>You hear the shutter, the picture flies into the bar, the number counts up and the edge flashes green. A thumbnail appears at the bottom right that you can drag into Mail or Slack. Done – the picture is already saved.</p>
+    </div>
+  </li>
+  <li data-id="folder">
+    <div class="row"><input type="checkbox" aria-label="Done: See where the picture is"><div><b>See where the picture is</b><small>10 seconds</small></div></div>
+    <div class="body">
+      <p>Click the <b>number</b> on the bar: the Finder opens the folder. At first that's <span class="path">Pictures › CaptureBar</span>, and the picture is called something like <code>Screenshot 2026-11-23 at 09.41.07.png</code>.</p>
+      <p>A right-click on the number shows the last capture: open, show in Finder, copy or move to the Trash.</p>
+    </div>
+  </li>
+  <li data-id="profile">
+    <div class="row"><input type="checkbox" aria-label="Done: Create a profile for your project"><div><b>Create a profile for your project</b><small>1 minute</small></div></div>
+    <div class="body">
+      <ol>
+        <li>Click the gear on the bar, then <b>Profiles</b>.</li>
+        <li>Click <b>+</b>, type a name, e.g. “Acme”, and click <b>Create</b>.</li>
+        <li>The new profile is active at once: its pictures go to <span class="path">Pictures › CaptureBar › Acme</span>, and the bar shows its initials.</li>
+      </ol>
+      <p>More on this: <a href="switch-profiles.html">Switching between customers</a>.</p>
+    </div>
+  </li>
+  <li data-id="series">
+    <div class="row"><input type="checkbox" aria-label="Done: Start a series"><div><b>Start a series</b><small>1 minute</small></div></div>
+    <div class="body">
+      <ol>
+        <li>Click the <b>series button</b> on the bar (a folder with a plus) and choose <b>New series …</b>.</li>
+        <li>Type “Ticket 4711” and press <kbd>Return</kbd>.</li>
+        <li>Take two or three pictures: they land in the new folder <code>Ticket 4711</code>, and the counter starts at 0.</li>
+      </ol>
+      <p>The whole tutorial: <a href="first-series.html">Your first series</a>.</p>
+    </div>
+  </li>
+</ol>
+
+<div class="callout tip all-done" data-for="onboarding">
+  <div><p><b>Well done!</b> You now know the essentials. Worth a look next: the <a href="tours.html">guided tours</a>, the <a href="fixed-area.html">fixed area</a> for repeated captures and the <a href="find-again.html">search</a>.</p></div>
+</div>
+
+<h2 id="two-more-tips-for-every-day">Two more tips for every day<a class="anchor" href="#two-more-tips-for-every-day" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>Open at login:</b> <span class="path">Settings › General › Open at login</span>, and the bar is there after every restart.</li>
+  <li><b>Updates:</b> “Check for updates …” in the menu bar icon, or switch on the daily check under <span class="path">Settings › About &amp; Help</span>. Otherwise CaptureBar connects to nothing.</li>
+</ul>
+
+    </article>
+    <nav class="pager" aria-label="More pages"><a class="prev" href="index.html"><small>Previous</small><b>CaptureBar Help</b></a><a class="next" href="tours.html"><small>Next</small><b>Guided tours</b></a></nav>
+  </main>
+  <aside class="toc" aria-hidden="true"></aside>
+</div>
+<footer class="site">CaptureBar Help for version 1.0.3 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest/download/CaptureBar.dmg">Download CaptureBar</a> · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Release notes</a><br>These pages load nothing from other servers: no cookies, no tracking.</footer>
+</body>
+</html>

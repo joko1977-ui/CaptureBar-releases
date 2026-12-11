@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erste Schritte – CaptureBar-Hilfe</title>
+<meta name="description" content="CaptureBar installieren, die Bildschirmaufnahme erlauben, das erste Bild aufnehmen und ein Profil für dein Projekt anlegen – als Checkliste, die sich deinen Fortschritt merkt.">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="en" href="../en/getting-started.html">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Zurück", "next": "Weiter", "again": "Von vorn", "allSteps": "Alle Schritte", "hideSteps": "Liste ausblenden", "progress": "%1 von %2 erledigt", "cancelled": "Abgebrochen – nichts aufgenommen.", "captured": "Aufgenommen: %1 × %2 Pixel", "shots": "Bilder: %1", "nothing": "Nichts gefunden."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Zum Inhalt springen</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Inhalt der Hilfe" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureBar</b> <span>Hilfe</span></a>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Hilfe durchsuchen …" aria-label="Hilfe durchsuchen …" data-index="../assets/search-de.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Hell oder dunkel" title="Hell oder dunkel"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../en/getting-started.html" hreflang="en" lang="en" data-lang="en">English</a>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Inhalt der Hilfe">
+    <h2>Start</h2><ul><li><a href="index.html">Übersicht</a></li><li><a href="getting-started.html" aria-current="page">Erste Schritte</a></li><li><a href="tours.html">Geführte Touren</a></li></ul><h2>Anleitungen</h2><ul><li><a href="first-series.html">Die erste Serie</a></li><li><a href="choose-area.html">Bereich wählen <span class="badge new">Neu</span></a></li><li><a href="fixed-area.html">Fester Bereich</a></li><li><a href="switch-profiles.html">Zwischen Kunden wechseln</a></li><li><a href="mark-up.html">Markieren und schwärzen</a></li><li><a href="find-again.html">Screenshots wiederfinden</a></li><li><a href="record-video.html">Video aufnehmen</a></li><li><a href="mac-keys.html">Die Mac-Tasten verwenden <span class="badge new">Neu</span></a></li></ul><h2>Funktionen</h2><ul><li><a href="capture.html">Aufnehmen</a></li><li><a href="bar.html">Die Leiste</a></li><li><a href="profiles-series.html">Profile und Serien</a></li><li><a href="ai-metadata.html">KI und Metadaten</a></li><li><a href="settings.html">Einstellungen</a></li></ul><h2>Nachschlagen</h2><ul><li><a href="pro.html">Free und Pro <span class="badge new">Neu</span></a></li><li><a href="shortcuts.html">Tastenkürzel</a></li><li><a href="faq.html">Häufige Fragen</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+
+<span class="eyebrow">Onboarding · ca. 5 Minuten</span>
+<h1>Erste Schritte</h1>
+<p class="lead">Acht kurze Schritte von der Installation bis zur ersten Serie. Hak ab, was erledigt ist – diese Seite merkt sich deinen Fortschritt in diesem Browser.</p>
+
+<div class="progress" data-for="onboarding"><div class="bar"><i></i></div><span>0 von 8 erledigt</span><button type="button">Zurücksetzen</button></div>
+
+<ol class="checklist" id="onboarding" data-store="onboarding">
+  <li data-id="install">
+    <div class="row"><input type="checkbox" aria-label="Erledigt: CaptureBar installieren"><div><b>CaptureBar installieren</b><small>macOS 26 · 1 Minute</small></div></div>
+    <div class="body">
+      <ol>
+        <li>Lade <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest/download/CaptureBar.dmg">CaptureBar.dmg</a> – das ist immer die neueste Version.</li>
+        <li>Öffne die Datei und zieh <b>CaptureBar</b> in den Ordner <b>Programme</b>.</li>
+        <li>Starte CaptureBar aus „Programme“ oder mit Spotlight (<kbd>⌘</kbd><kbd>Leertaste</kbd>, „CaptureBar“).</li>
+      </ol>
+      <p>CaptureBar ist von Apple beglaubigt (notarisiert) und öffnet sich ohne Warnung.</p>
+    </div>
+  </li>
+  <li data-id="permission">
+    <div class="row"><input type="checkbox" aria-label="Erledigt: Bildschirmaufnahme erlauben"><div><b>Bildschirmaufnahme erlauben</b><small>einmalig · 1 Minute</small></div></div>
+    <div class="body">
+      <p>Beim ersten Start fragt macOS, ob CaptureBar den Bildschirm aufnehmen darf. Ohne diese Erlaubnis gibt es keine Bilder.</p>
+      <ol>
+        <li>Klick in der Meldung auf <b>Systemeinstellungen öffnen</b>.</li>
+        <li>Unter <span class="path">Datenschutz &amp; Sicherheit › Bildschirm- &amp; Systemaudioaufnahme</span> den Schalter bei <b>CaptureBar</b> einschalten.</li>
+        <li><b>Beenden &amp; erneut öffnen</b> wählen, wenn macOS danach fragt.</li>
+      </ol>
+      <p>Ob es geklappt hat, zeigt <span class="path">Einstellungen › Allgemein › Berechtigung</span>: dort steht dann „Erlaubt“.</p>
+    </div>
+  </li>
+  <li data-id="mackeys">
+    <div class="row"><input type="checkbox" aria-label="Erledigt: Die Frage nach den Mac-Tasten beantworten"><div><b>Die Frage nach den Mac-Tasten beantworten</b><small>einmalig</small></div></div>
+    <div class="body">
+      <p>Danach fragt CaptureBar einmal: <b>„Die Bildschirmfoto-Tasten des Mac für CaptureBar verwenden?“</b></p>
+      <ul>
+        <li><b>Ja:</b> <kbd>⇧⌘3</kbd>, <kbd>⇧⌘4</kbd> und <kbd>⇧⌘5</kbd> nehmen ab sofort mit CaptureBar auf, <kbd>⌃⇧⌘3</kbd> und <kbd>⌃⇧⌘4</kbd> legen das Bild nur in die Zwischenablage. CaptureBar schaltet dafür die Tasten von macOS aus.</li>
+        <li><b>Bisherige Tastenkürzel behalten:</b> CaptureBar nimmt mit <kbd>ctrl</kbd><kbd>shift</kbd> und einer Ziffer auf, macOS behält seine Tasten.</li>
+      </ul>
+      <p>Du kannst das jederzeit ändern: <a href="mac-keys.html">Die Mac-Tasten verwenden</a>.</p>
+    </div>
+  </li>
+  <li data-id="bar">
+    <div class="row"><input type="checkbox" aria-label="Erledigt: Die Leiste finden"><div><b>Die Leiste finden</b><small>30 Sekunden</small></div></div>
+    <div class="body">
+      <p>Die Leiste sitzt oben in der Mitte deines Hauptbildschirms. CaptureBar hat kein Symbol im Dock – es wohnt in der Leiste und im Symbol in der Menüleiste.</p>
+      <figure class="plain"><img src="../assets/img/bar-standard-top.png" alt="Die Leiste" width="437" height="68"></figure>
+      <p>Fahr mit der Maus über die Knöpfe: jeder erklärt sich mit seinem Tastenkürzel. Alles im Detail zeigt die <a href="tours.html#die-leiste">Tour durch die Leiste</a>.</p>
+    </div>
+  </li>
+  <li data-id="first">
+    <div class="row"><input type="checkbox" aria-label="Erledigt: Das erste Bild aufnehmen"><div><b>Das erste Bild aufnehmen</b><small>10 Sekunden</small></div></div>
+    <div class="body">
+      <p>Klick in der Leiste auf <b>Bildschirm</b> (das Monitor-Symbol) oder drück <span data-std><kbd>ctrl+shift+4</kbd></span><span data-mac><kbd>⇧⌘3</kbd></span>.</p>
+      <p>Du hörst den Auslöser, das Bild fliegt in die Leiste, die Zahl zählt hoch und der Rand blinkt grün. Unten rechts erscheint ein Vorschaubild, das du in Mail oder Slack ziehen kannst. Fertig – das Bild ist schon gesichert.</p>
+    </div>
+  </li>
+  <li data-id="folder">
+    <div class="row"><input type="checkbox" aria-label="Erledigt: Nachsehen, wo das Bild liegt"><div><b>Nachsehen, wo das Bild liegt</b><small>10 Sekunden</small></div></div>
+    <div class="body">
+      <p>Klick auf die <b>Zahl</b> in der Leiste: der Finder öffnet den Ordner. Am Anfang ist das <span class="path">Bilder › CaptureBar</span>, und das Bild heißt zum Beispiel <code>Bildschirmfoto 2026-11-23 um 09.41.07.png</code>.</p>
+      <p>Ein Rechtsklick auf die Zahl zeigt die letzte Aufnahme: öffnen, im Finder zeigen, kopieren oder in den Papierkorb.</p>
+    </div>
+  </li>
+  <li data-id="profile">
+    <div class="row"><input type="checkbox" aria-label="Erledigt: Ein Profil für dein Projekt anlegen"><div><b>Ein Profil für dein Projekt anlegen</b><small>1 Minute</small></div></div>
+    <div class="body">
+      <ol>
+        <li>Klick auf das Zahnrad in der Leiste, dann auf <b>Profile</b>.</li>
+        <li>Klick auf <b>+</b>, gib einen Namen ein, z. B. „Acme“, und klick auf <b>Anlegen</b>.</li>
+        <li>Das neue Profil ist sofort aktiv: seine Bilder kommen in <span class="path">Bilder › CaptureBar › Acme</span>, und die Leiste zeigt seine Initialen.</li>
+      </ol>
+      <p>Mehr dazu: <a href="switch-profiles.html">Zwischen Kunden wechseln</a>.</p>
+    </div>
+  </li>
+  <li data-id="series">
+    <div class="row"><input type="checkbox" aria-label="Erledigt: Eine Serie starten"><div><b>Eine Serie starten</b><small>1 Minute</small></div></div>
+    <div class="body">
+      <ol>
+        <li>Klick in der Leiste auf den <b>Serien-Knopf</b> (Ordner mit Plus) und wähl <b>Neue Serie …</b>.</li>
+        <li>Tipp „Ticket 4711“ und drück <kbd>Return</kbd>.</li>
+        <li>Nimm zwei, drei Bilder auf: sie landen im neuen Ordner <code>Ticket 4711</code>, und der Zähler beginnt bei 0.</li>
+      </ol>
+      <p>Die ganze Anleitung: <a href="first-series.html">Die erste Serie</a>.</p>
+    </div>
+  </li>
+</ol>
+
+<div class="callout tip all-done" data-for="onboarding">
+  <div><p><b>Geschafft!</b> Du kennst jetzt das Wichtigste. Als Nächstes lohnen sich die <a href="tours.html">geführten Touren</a>, der <a href="fixed-area.html">feste Bereich</a> für wiederkehrende Aufnahmen und die <a href="find-again.html">Suche</a>.</p></div>
+</div>
+
+<h2 id="noch-zwei-tipps-fuer-den-alltag">Noch zwei Tipps für den Alltag<a class="anchor" href="#noch-zwei-tipps-fuer-den-alltag" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>Beim Anmelden starten:</b> <span class="path">Einstellungen › Allgemein › Beim Anmelden starten</span>, dann ist die Leiste nach jedem Neustart da.</li>
+  <li><b>Updates:</b> „Nach Updates suchen …“ im Symbol in der Menüleiste, oder unter <span class="path">Einstellungen › Info &amp; Hilfe</span> die tägliche Suche einschalten. Sonst verbindet sich CaptureBar mit nichts.</li>
+</ul>
+
+    </article>
+    <nav class="pager" aria-label="Weitere Seiten"><a class="prev" href="index.html"><small>Zurück</small><b>CaptureBar-Hilfe</b></a><a class="next" href="tours.html"><small>Weiter</small><b>Geführte Touren</b></a></nav>
+  </main>
+  <aside class="toc" aria-hidden="true"></aside>
+</div>
+<footer class="site">CaptureBar-Hilfe für Version 1.0.3 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest/download/CaptureBar.dmg">CaptureBar laden</a> · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Versionshinweise</a><br>Diese Seiten laden nichts von anderen Servern: keine Cookies, kein Tracking.</footer>
+</body>
+</html>

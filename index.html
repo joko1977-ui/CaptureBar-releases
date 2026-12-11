@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CaptureBar Help</title>
+<meta name="color-scheme" content="light dark">
+<link rel="icon" type="image/png" href="assets/favicon-32.png">
+<link rel="stylesheet" href="assets/help.css">
+<script>
+(function () {
+  var lang = null;
+  try { lang = localStorage.getItem("capturebar-help:lang"); } catch (e) {}
+  if (lang !== "de" && lang !== "en") {
+    var list = navigator.languages || [navigator.language || "en"];
+    lang = list.some(function (l) { return /^de/i.test(l); }) ? "de" : "en";
+  }
+  var page = (location.search.match(/[?&]page=([\w-]+)/) || [])[1] || "index";
+  location.replace(lang + "/" + page + ".html" + location.hash);
+})();
+</script>
+</head>
+<body>
+<main style="max-width:520px;margin:15vh auto;padding:0 16px;text-align:center">
+  <img src="assets/icon-64.png" alt="" width="64" height="64">
+  <h1>CaptureBar</h1>
+  <p><a class="button" href="de/index.html" hreflang="de">Hilfe auf Deutsch</a>
+     <a class="button secondary" href="en/index.html" hreflang="en">Help in English</a></p>
+</main>
+</body>
+</html>

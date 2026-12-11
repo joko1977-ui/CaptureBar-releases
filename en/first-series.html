@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your first series: documenting a ticket – CaptureBar Help</title>
+<meta name="description" content="Pick a profile, start a named series, capture picture after picture and find everything again in a folder of its own.">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="de" href="../de/first-series.html">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Back", "next": "Next", "again": "Start again", "allSteps": "All steps", "hideSteps": "Hide list", "progress": "%1 of %2 done", "cancelled": "Cancelled – nothing captured.", "captured": "Captured: %1 × %2 pixels", "shots": "Pictures: %1", "nothing": "Nothing found."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Contents of the help" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureBar</b> <span>Help</span></a>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Search the help …" aria-label="Search the help …" data-index="../assets/search-en.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Light or dark" title="Light or dark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../de/first-series.html" hreflang="de" lang="de" data-lang="de">Deutsch</a>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Contents of the help">
+    <h2>Start</h2><ul><li><a href="index.html">Overview</a></li><li><a href="getting-started.html">Getting started</a></li><li><a href="tours.html">Guided tours</a></li></ul><h2>Tutorials</h2><ul><li><a href="first-series.html" aria-current="page">Your first series</a></li><li><a href="choose-area.html">Choosing an area <span class="badge new">New</span></a></li><li><a href="fixed-area.html">Fixed area</a></li><li><a href="switch-profiles.html">Switching customers</a></li><li><a href="mark-up.html">Marking up and redacting</a></li><li><a href="find-again.html">Finding screenshots again</a></li><li><a href="record-video.html">Recording a video</a></li><li><a href="mac-keys.html">Using the Mac&#x27;s keys <span class="badge new">New</span></a></li></ul><h2>Features</h2><ul><li><a href="capture.html">Capturing</a></li><li><a href="bar.html">The bar</a></li><li><a href="profiles-series.html">Profiles and series</a></li><li><a href="ai-metadata.html">AI and metadata</a></li><li><a href="settings.html">Settings</a></li></ul><h2>Reference</h2><ul><li><a href="pro.html">Free and Pro <span class="badge new">New</span></a></li><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="faq.html">FAQ</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+
+<span class="eyebrow">Tutorial · 3 minutes</span>
+<h1>Your first series: documenting a ticket</h1>
+<p class="lead">A series puts the next pictures into a folder of their own until you end it. Ideal for a ticket, a test run or a guide – afterwards everything is in one place, numbered and described.</p>
+
+<div class="summary">
+  <div><b>Example</b>Ticket 4711 for the customer Acme</div>
+  <div><b>Result</b><code>Acme/Ticket 4711/</code> with all pictures</div>
+  <div><b>You need</b>a profile (optional)</div>
+</div>
+
+<ol class="steps">
+  <li>
+    <h3 id="pick-the-right-profile">Pick the right profile<a class="anchor" href="#pick-the-right-profile" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Press <kbd>ctrl+shift+7</kbd> or click the profile badge on the bar and choose <b>Acme</b>. A message next to the bar confirms the folder, the running series and whether the AI is on. Without profiles everything goes into “Default” – that's fine too.</p>
+  </li>
+  <li>
+    <h3 id="start-a-new-series">Start a new series<a class="anchor" href="#start-a-new-series" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Click the <b>series button</b> on the bar (a folder with a plus) and choose <b>New series …</b>. A field opens next to the bar – your app stays in front.</p>
+    <figure><img src="../assets/img/en/series-prompt-named.png" alt="The “New series” field with the name “Ticket 4711”" width="338" height="156"></figure>
+    <p>Type <b>Ticket 4711</b> and press <kbd>Return</kbd>. The series is running; the counter on the bar jumps to 0.</p>
+  </li>
+  <li>
+    <h3 id="capture-without-thinking">Capture without thinking<a class="anchor" href="#capture-without-thinking" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Click through your ticket and capture what matters: <b>Area</b> <span data-std><kbd>ctrl+shift+1</kbd></span><span data-mac><kbd>⇧⌘4</kbd></span>, <b>Window</b> <kbd>ctrl+shift+3</kbd> or <b>Screen</b> <span data-std><kbd>ctrl+shift+4</kbd></span><span data-mac><kbd>⇧⌘3</kbd></span>. Always the same spot? Then use the <a href="fixed-area.html">fixed area</a> – one key, no dragging.</p>
+    <p>Every picture lands in the series' folder at once, e.g. <code>Acme 001.png</code>, <code>Acme 002.png</code> … The counter counts along.</p>
+    <p>Pictures are numbered with <b>Running number</b> on the profile's page under <b>File names</b>. Otherwise they are named with the date and time, e.g. <code>Acme 2026-11-23 at 09.41.07.png</code>.</p>
+  </li>
+  <li>
+    <h3 id="throw-away-a-bad-shot">Throw away a bad shot<a class="anchor" href="#throw-away-a-bad-shot" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Click the bin in the thumbnail at the bottom right – or right-click the counter › <b>Move to Trash</b>. The number is never given out again, so no two pictures ever share a name.</p>
+  </li>
+  <li>
+    <h3 id="look-at-the-result">Look at the result<a class="anchor" href="#look-at-the-result" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Click the <b>counter</b>: the Finder opens the series' folder. It holds the pictures and the metadata file <code>CaptureBar_Ticket 4711.json</code> with the time, app, window and recognized text of every picture.</p>
+  </li>
+  <li>
+    <h3 id="end-the-series-or-carry-on-later">End the series – or carry on later<a class="anchor" href="#end-the-series-or-carry-on-later" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>In the series button's menu or under <span class="path">Settings › Capture › Series</span>, click <b>End series</b>. The pictures go to the profile's folder again.</p>
+    <p>Carrying on tomorrow? “Ticket 4711” is in the same menu among the earlier series. One click, and the next pictures go there again – with the next number.</p>
+  </li>
+</ol>
+
+<h2 id="good-to-know">Good to know<a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>Without a name:</b> if you press nothing, the series starts without a name after 10 seconds, in a folder with the date and time, e.g. <code>Series 2026-11-23 09.41</code>. Set the waiting time under <span class="path">Settings › Bar › New series from the bar</span> – or switch the field off completely.</li>
+  <li><b><kbd>Esc</kbd> in the name field</b> starts no series.</li>
+  <li><b>Same name, new folder:</b> if a folder “Ticket 4711” with pictures already exists, the new series gets “Ticket 4711 (2)”. Two series never mix.</li>
+  <li><b>Straight into an existing folder:</b> “Series in a folder …” makes any folder the running series, even one on a network drive.</li>
+  <li><b>Each profile has its own series.</b> Switch back to Acme, and you're in “Ticket 4711” again – exactly where you left off.</li>
+</ul>
+<p>More under <a href="profiles-series.html">Profiles and series</a>.</p>
+
+    </article>
+    <nav class="pager" aria-label="More pages"><a class="prev" href="tours.html"><small>Previous</small><b>Guided tours</b></a><a class="next" href="choose-area.html"><small>Next</small><b>Choosing an area like ⇧⌘4</b></a></nav>
+  </main>
+  <aside class="toc" aria-hidden="true"></aside>
+</div>
+<footer class="site">CaptureBar Help for version 1.0.3 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest/download/CaptureBar.dmg">Download CaptureBar</a> · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Release notes</a><br>These pages load nothing from other servers: no cookies, no tracking.</footer>
+</body>
+</html>

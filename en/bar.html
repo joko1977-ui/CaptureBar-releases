@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The bar – CaptureBar Help</title>
+<meta name="description" content="What the bar&#x27;s buttons do, where it sits – at any edge, on any screen –, how large it is, how it looks and what the menu bar icon can do.">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="de" href="../de/bar.html">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Back", "next": "Next", "again": "Start again", "allSteps": "All steps", "hideSteps": "Hide list", "progress": "%1 of %2 done", "cancelled": "Cancelled – nothing captured.", "captured": "Captured: %1 × %2 pixels", "shots": "Pictures: %1", "nothing": "Nothing found."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Contents of the help" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureBar</b> <span>Help</span></a>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Search the help …" aria-label="Search the help …" data-index="../assets/search-en.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Light or dark" title="Light or dark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../de/bar.html" hreflang="de" lang="de" data-lang="de">Deutsch</a>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Contents of the help">
+    <h2>Start</h2><ul><li><a href="index.html">Overview</a></li><li><a href="getting-started.html">Getting started</a></li><li><a href="tours.html">Guided tours</a></li></ul><h2>Tutorials</h2><ul><li><a href="first-series.html">Your first series</a></li><li><a href="choose-area.html">Choosing an area <span class="badge new">New</span></a></li><li><a href="fixed-area.html">Fixed area</a></li><li><a href="switch-profiles.html">Switching customers</a></li><li><a href="mark-up.html">Marking up and redacting</a></li><li><a href="find-again.html">Finding screenshots again</a></li><li><a href="record-video.html">Recording a video</a></li><li><a href="mac-keys.html">Using the Mac&#x27;s keys <span class="badge new">New</span></a></li></ul><h2>Features</h2><ul><li><a href="capture.html">Capturing</a></li><li><a href="bar.html" aria-current="page">The bar</a></li><li><a href="profiles-series.html">Profiles and series</a></li><li><a href="ai-metadata.html">AI and metadata</a></li><li><a href="settings.html">Settings</a></li></ul><h2>Reference</h2><ul><li><a href="pro.html">Free and Pro <span class="badge new">New</span></a></li><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="faq.html">FAQ</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+
+<span class="eyebrow">Feature</span>
+<h1>The bar</h1>
+<p class="lead">A thin bar at the edge of the screen that never takes the focus. It sits where you want, as large as you want, and shows only the buttons you need.</p>
+
+<h2 id="the-buttons">The buttons<a class="anchor" href="#the-buttons" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Six capture modes, then the counter, mark up, series, search, profile, status light and the gear for the settings. Every button explains itself when you point at it, with its shortcut. Move the mouse over the picture or click through:</p>
+<div class="tour" data-title="Tour: The bar">
+  <div class="tour-stage"><img src="../assets/img/bar-large.png" alt="The CaptureBar bar with all its buttons" width="640" height="86"></div>
+  <ol class="tour-steps">
+    <li data-px="19,19,48,48"><b>Area</b> – Click, then drag a frame with the mouse. A fine crosshair shows the position and size in pixels, like ⇧⌘4 on the Mac. Shortcut: <span data-std><kbd>ctrl+shift+1</kbd></span><span data-mac><kbd>⇧⌘4</kbd></span></li>
+    <li data-px="64,19,48,48"><b>Fixed area</b> – Always captures the same frame, instantly and without dragging. The first click lets you draw it once; right-click: “Draw the fixed area again …”. Shortcut: <span data-std><kbd>ctrl+shift+2</kbd></span><span data-mac><kbd>⇧⌘5</kbd></span></li>
+    <li data-px="109,19,48,48"><b>Window</b> – Then click a window; the pointer turns into a camera. Shortcut: <kbd>ctrl+shift+3</kbd></li>
+    <li data-px="154,19,48,48"><b>Screen</b> – The whole screen, instantly: the one under the mouse or the main screen. Shortcut: <span data-std><kbd>ctrl+shift+4</kbd></span><span data-mac><kbd>⇧⌘3</kbd></span></li>
+    <li data-px="199,19,48,48"><b>Text</b> – Drag a frame around some text: the recognized text goes to the clipboard, and no picture is saved. Shortcut: <kbd>ctrl+shift+6</kbd></li>
+    <li data-px="244,19,48,48"><b>Video</b> – A click starts (after 3-2-1), another click stops. It records the whole screen or the fixed area. Shortcut: <kbd>ctrl+shift+5</kbd></li>
+    <li data-px="302,19,48,48"><b>Counter</b> – How many pictures are in the folder the next one goes to. A click opens the folder, a right-click shows the last capture: open, show in Finder, copy, move to the Trash.</li>
+    <li data-px="347,19,48,48"><b>Mark up the last picture</b> – Opens the newest picture for marking up: arrows, frames, text, numbered steps and redaction. Shortcut: <kbd>ctrl+shift+9</kbd></li>
+    <li data-px="392,19,48,48"><b>Series</b> – “New series …” creates a folder for the next pictures, e.g. “Ticket 4711”. Earlier series can be chosen again here.</li>
+    <li data-px="437,19,48,48"><b>Search</b> – Finds any picture again: by the text in it, its title, app, names or date. Shortcut: <kbd>ctrl+shift+8</kbd></li>
+    <li data-px="482,19,48,48"><b>Profile</b> – Colour and initials show which customer or project you are capturing for. A click shows your profiles to switch. Shortcut: <kbd>ctrl+shift+7</kbd></li>
+    <li data-px="527,19,48,48"><b>Status light</b> – Green: ready. Orange: working, or the timer is counting down (a click cancels). Red: something went wrong; a click shows the message again. During a video it shows the running time.</li>
+    <li data-px="572,19,48,48"><b>Settings</b> – Opens the settings; a second click closes them. Hold ⌘ to drag the whole bar to another edge or another screen.</li>
+  </ol>
+</div>
+
+
+<h2 id="where-the-bar-sits">Where the bar sits<a class="anchor" href="#where-the-bar-sits" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Under <span class="path">Settings › Bar › Where the bar sits</span>:</p>
+<ul>
+  <li><b>Screen edge:</b> top, bottom, left or right. The bar never covers the menu bar or the Dock.</li>
+  <li><b>Position:</b> at the start, in the centre or at the end of the edge.</li>
+  <li><b>Screen:</b> the main screen (with the menu bar) or any connected screen.</li>
+</ul>
+<figure class="plain"><img src="../assets/img/bar-standard-left.png" alt="The bar standing upright at the left edge of the screen" width="68" height="437" loading="lazy"></figure>
+<p><b>Quicker:</b> hold <kbd>⌘</kbd> and drag the bar to another edge or screen – it snaps into place. Without <kbd>⌘</kbd> a click stays a click on the button. The menu bar icon has <b>Bar on screen</b> too.</p>
+<p>The bar remembers its screen. While that screen is unplugged, it waits on the main screen and comes back as soon as the screen is there again. Settings open on the bar's screen.</p>
+<div class="tour" data-title="Tour: Settings › Bar">
+  <div class="tour-stage"><img src="../assets/img/en/settings-bar.png" alt="The Bar page of the settings" width="720" height="560"></div>
+  <ol class="tour-steps">
+    <li data-px="243,80,457,36"><b>Screen edge</b> – Top, bottom, left or right. The bar never covers the menu bar or the Dock.</li>
+    <li data-px="243,116,457,40"><b>Position</b> – At the start, in the centre or at the end of the edge.</li>
+    <li data-px="243,156,457,40"><b>Screen</b> – Which screen the bar sits on. It remembers the screen and comes back when it is plugged in again.</li>
+    <li data-px="243,196,457,36"><b>Hide the bar</b> – The shortcuts and the menu bar icon keep working; the menu bar icon also brings the bar back.</li>
+    <li data-px="243,328,457,40"><b>Size</b> <span class="badge new">New in 1.0.3</span> – From 75 % to 150 % in 5 % steps. The bar changes while you move the slider.</li>
+    <li data-px="243,462,457,98"><b>Buttons on the bar</b> – Every button except the gear can be switched off. Switched-off captures still work with their shortcuts and from the menu bar.</li>
+  </ol>
+</div>
+
+
+<h2 id="size">Size<a class="anchor" href="#size" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Under <span class="path">Settings › Bar › Size</span> you make the whole bar smaller or larger: from 75 % to 150 % in steps of 5 %. Buttons, symbols, text and gaps grow and shrink together, and the bar changes while you move the slider. <b>Standard size (100 %)</b> resets it.</p>
+<figure class="plain"><img src="../assets/img/bar-small.png" alt="The bar at a small size" width="336" height="59" loading="lazy"><figcaption>Small: 75 %</figcaption></figure>
+<figure class="plain"><img src="../assets/img/bar-large.png" alt="The bar at a large size, all buttons" width="640" height="86" loading="lazy"><figcaption>Large: 150 %</figcaption></figure>
+
+<h2 id="fewer-buttons">Fewer buttons<a class="anchor" href="#fewer-buttons" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Under <span class="path">Settings › Bar › Buttons on the bar</span> every button can be switched off – except the gear. Switched-off captures still work with their shortcuts and from the menu bar icon.</p>
+<figure class="plain"><img src="../assets/img/bar-fewer-buttons.png" alt="A shorter bar with only some of the buttons" width="317" height="68" loading="lazy"></figure>
+
+<h2 id="looks">Looks<a class="anchor" href="#looks" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Six looks, on their own page under <span class="path">Settings › Looks</span>, with a preview of your bar. The look only changes the bar; the windows follow macOS.</p>
+<div class="looks">
+  <figure><img src="../assets/img/bar-standard-top.png" alt="The bar in the look Standard" width="437" height="68" loading="lazy"><figcaption>Standard<small>Plain and dark</small></figcaption></figure>
+  <figure><img src="../assets/img/bar-liquidGlass-top.png" alt="The bar in the look Liquid Glass" width="437" height="68" loading="lazy"><figcaption>Liquid Glass<small>macOS glass, the desktop shines through</small></figcaption></figure>
+  <figure><img src="../assets/img/bar-paper-top.png" alt="The bar in the look Paper" width="437" height="68" loading="lazy"><figcaption>Paper<small>Light and calm, like ink on paper</small></figcaption></figure>
+  <figure><img src="../assets/img/bar-terminal-top.png" alt="The bar in the look Terminal" width="437" height="68" loading="lazy"><figcaption>Terminal<small>Amber monitor with typewriter font</small></figcaption></figure>
+  <figure><img src="../assets/img/bar-synthwave-top.png" alt="The bar in the look Synthwave" width="437" height="68" loading="lazy"><figcaption>Synthwave<small>80s neon: pink, purple, turquoise</small></figcaption></figure>
+  <figure><img src="../assets/img/bar-alien-top.png" alt="The bar in the look Alien" width="437" height="68" loading="lazy"><figcaption>Alien<small>Acid green, glowing, out of this world</small></figcaption></figure>
+</div>
+
+<h2 id="messages-and-the-status-light">Messages and the status light<a class="anchor" href="#messages-and-the-status-light" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Messages appear next to the bar, on the side facing the screen, and are always completely visible. After an error the bar gets a red edge for a few seconds.</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Status light</th><th>Meaning</th></tr></thead>
+  <tbody>
+    <tr><td>Green</td><td>Ready</td></tr>
+    <tr><td>Orange</td><td>It is working, or the timer counts down – a click cancels</td></tr>
+    <tr><td>Red</td><td>Something went wrong – a click shows the message again</td></tr>
+    <tr><td>Running time</td><td>A video is recording</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="the-menu-bar-icon">The menu bar icon<a class="anchor" href="#the-menu-bar-icon" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>CaptureBar has no Dock icon; it lives in the menu bar and on its bar. The menu bar icon can do everything the bar can, and a little more:</p>
+<ul>
+  <li>all captures, including switched-off buttons</li>
+  <li>switch the profile, start or end a series, open the capture folder</li>
+  <li>Mark up the last picture, Search screenshots</li>
+  <li>switch the shutter sound on and off</li>
+  <li><b>Hide the bar</b> and <b>Show the bar</b> – this also brings back a bar you can't find any more</li>
+  <li>Bar on screen, Check for updates, Settings, Quit CaptureBar</li>
+</ul>
+
+<h2 id="new-series-from-the-bar">New series from the bar<a class="anchor" href="#new-series-from-the-bar" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>“New series …” in the menu of the series button opens a field for the name next to the bar. How long it waits before the series starts without a name is set under <span class="path">Settings › Bar › New series from the bar</span>: 5, 10 (default), 20 or 30 seconds – or <b>Off</b>, then it starts at once, without a name. More in <a href="first-series.html">Your first series</a>.</p>
+<div class="tour" data-title="Tour: A new series">
+  <div class="tour-stage"><img src="../assets/img/en/series-prompt-named.png" alt="The “New series” field next to the bar, with the name “Ticket 4711”" width="338" height="156"></div>
+  <ol class="tour-steps">
+    <li data-px="28,29,116,24"><b>New series</b> – Opens next to the bar when you choose “New series …” in the menu of the series button. Your app stays in front.</li>
+    <li data-px="30,55,278,28"><b>Name</b> – Type a name, e.g. the ticket number, and press Return. The next pictures go into a folder with exactly this name.</li>
+    <li data-px="28,85,232,20"><b>Where the folder is made</b> – In the active profile's folder. If a folder with pictures already has this name, the series gets a new one (“Ticket 4711 (2)”).</li>
+    <li data-px="28,110,210,20"><b>Return or Esc</b> – Return starts, Esc starts no series. Left alone, the series starts after a few seconds without a name, with the date and time.</li>
+  </ol>
+</div>
+
+
+    </article>
+    <nav class="pager" aria-label="More pages"><a class="prev" href="capture.html"><small>Previous</small><b>Capturing</b></a><a class="next" href="profiles-series.html"><small>Next</small><b>Profiles and series</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#the-buttons">The buttons</a></li><li><a href="#where-the-bar-sits">Where the bar sits</a></li><li><a href="#size">Size</a></li><li><a href="#fewer-buttons">Fewer buttons</a></li><li><a href="#looks">Looks</a></li><li><a href="#messages-and-the-status-light">Messages and the status light</a></li><li><a href="#the-menu-bar-icon">The menu bar icon</a></li><li><a href="#new-series-from-the-bar">New series from the bar</a></li></ul></aside>
+</div>
+<footer class="site">CaptureBar Help for version 1.0.3 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest/download/CaptureBar.dmg">Download CaptureBar</a> · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Release notes</a><br>These pages load nothing from other servers: no cookies, no tracking.</footer>
+</body>
+</html>

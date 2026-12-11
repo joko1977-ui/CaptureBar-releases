@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markieren und schwärzen – CaptureBar-Hilfe</title>
+<meta name="description" content="Pfeile, Rahmen, Textmarker, Text und nummerierte Schritte auf ein Bild setzen – und Passwörter oder Kundendaten so schwärzen, dass sie wirklich weg sind.">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="en" href="../en/mark-up.html">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Zurück", "next": "Weiter", "again": "Von vorn", "allSteps": "Alle Schritte", "hideSteps": "Liste ausblenden", "progress": "%1 von %2 erledigt", "cancelled": "Abgebrochen – nichts aufgenommen.", "captured": "Aufgenommen: %1 × %2 Pixel", "shots": "Bilder: %1", "nothing": "Nichts gefunden."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Zum Inhalt springen</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Inhalt der Hilfe" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureBar</b> <span>Hilfe</span></a>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Hilfe durchsuchen …" aria-label="Hilfe durchsuchen …" data-index="../assets/search-de.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Hell oder dunkel" title="Hell oder dunkel"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../en/mark-up.html" hreflang="en" lang="en" data-lang="en">English</a>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Inhalt der Hilfe">
+    <h2>Start</h2><ul><li><a href="index.html">Übersicht</a></li><li><a href="getting-started.html">Erste Schritte</a></li><li><a href="tours.html">Geführte Touren</a></li></ul><h2>Anleitungen</h2><ul><li><a href="first-series.html">Die erste Serie</a></li><li><a href="choose-area.html">Bereich wählen <span class="badge new">Neu</span></a></li><li><a href="fixed-area.html">Fester Bereich</a></li><li><a href="switch-profiles.html">Zwischen Kunden wechseln</a></li><li><a href="mark-up.html" aria-current="page">Markieren und schwärzen</a></li><li><a href="find-again.html">Screenshots wiederfinden</a></li><li><a href="record-video.html">Video aufnehmen</a></li><li><a href="mac-keys.html">Die Mac-Tasten verwenden <span class="badge new">Neu</span></a></li></ul><h2>Funktionen</h2><ul><li><a href="capture.html">Aufnehmen</a></li><li><a href="bar.html">Die Leiste</a></li><li><a href="profiles-series.html">Profile und Serien</a></li><li><a href="ai-metadata.html">KI und Metadaten</a></li><li><a href="settings.html">Einstellungen</a></li></ul><h2>Nachschlagen</h2><ul><li><a href="pro.html">Free und Pro <span class="badge new">Neu</span></a></li><li><a href="shortcuts.html">Tastenkürzel</a></li><li><a href="faq.html">Häufige Fragen</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+
+<span class="eyebrow">Anleitung · 2 Minuten</span>
+<h1>Markieren und schwärzen</h1>
+<p class="lead">Ein Pfeil auf den Fehler, ein Rahmen um den Knopf, Schritt 1, 2, 3 für die Anleitung – und ein schwarzer Balken über die Kundendaten. Das Markieren ist in CaptureBar eingebaut und öffnet sich mit einer Taste.</p>
+
+<div class="summary">
+  <div><b>Öffnen</b><kbd>ctrl+shift+9</kbd> oder der Stift in der Leiste</div>
+  <div><b>Sichern</b><kbd>⌘S</kbd> ersetzt, <kbd>⇧⌘S</kbd> als Kopie</div>
+  <div><b>Für Geheimes</b>immer <b>Schwärzen</b> <kbd>B</kbd></div>
+</div>
+
+<ol class="steps">
+  <li>
+    <h3 id="das-letzte-bild-oeffnen">Das letzte Bild öffnen<a class="anchor" href="#das-letzte-bild-oeffnen" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Drück <kbd>ctrl+shift+9</kbd>, klick in der Leiste auf den <b>Stift</b> oder wähl im Symbol in der Menüleiste <b>Letztes Bild markieren</b>. Das Fenster „Markieren“ öffnet sich mit dem neuesten Bild.</p>
+    <p>Ein älteres Bild? Das geht über den Stift im Vorschaubild, den Rechtsklick auf den Zähler, die <span class="path">Letzten Aufnahmen</span> in den Einstellungen und die Treffer der <a href="find-again.html">Suche</a>.</p>
+  </li>
+  <li>
+    <h3 id="werkzeug-waehlen-und-zeichnen">Werkzeug wählen und zeichnen<a class="anchor" href="#werkzeug-waehlen-und-zeichnen" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Klick ein Werkzeug an oder drück seinen Buchstaben, dann zieh auf dem Bild. Farbe und Linienstärke wählst du in der Werkzeugleiste.</p>
+  </li>
+  <li>
+    <h3 id="korrigieren">Korrigieren<a class="anchor" href="#korrigieren" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Mit <b>Auswählen</b> <kbd>V</kbd> klickst du ein Element an und verschiebst es; <kbd>⌫</kbd> löscht es. <kbd>⌘Z</kbd> widerruft, <kbd>⇧⌘Z</kbd> wiederholt.</p>
+  </li>
+  <li>
+    <h3 id="sichern-oder-kopieren">Sichern oder kopieren<a class="anchor" href="#sichern-oder-kopieren" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p><kbd>⌘S</kbd> ersetzt das Original unter demselben Namen. <kbd>⇧⌘S</kbd> legt eine Kopie daneben, z. B. <code>Acme 014 – markiert.png</code>. <kbd>⌘C</kbd> kopiert das markierte Bild, z. B. direkt in ein Ticket.</p>
+  </li>
+</ol>
+
+<h2 id="die-werkzeuge">Die Werkzeuge<a class="anchor" href="#die-werkzeuge" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>Taste</th><th>Werkzeug</th><th>Wofür</th></tr></thead>
+  <tbody>
+    <tr><td><kbd>V</kbd></td><td>Auswählen</td><td>Element anklicken, verschieben, mit <kbd>⌫</kbd> löschen</td></tr>
+    <tr><td><kbd>A</kbd></td><td>Pfeil</td><td>Auf etwas zeigen</td></tr>
+    <tr><td><kbd>R</kbd></td><td>Rahmen</td><td>Einen Knopf, ein Feld oder einen Abschnitt hervorheben</td></tr>
+    <tr><td><kbd>H</kbd></td><td>Textmarker</td><td>Gelb und durchscheinend, wie auf Papier</td></tr>
+    <tr><td><kbd>T</kbd></td><td>Text</td><td>Eine Notiz, mit Kontur, damit sie auf jedem Hintergrund lesbar ist</td></tr>
+    <tr><td><kbd>N</kbd></td><td>Nummerierter Schritt</td><td>1, 2, 3 … zählt von selbst – ideal für Anleitungen</td></tr>
+    <tr><td><kbd>B</kbd></td><td>Schwärzen</td><td>Ein deckender schwarzer Balken – <b>sicher für Geheimes</b></td></tr>
+    <tr><td><kbd>P</kbd></td><td>Verpixeln</td><td>Nur eine Optik – nicht für Passwörter und persönliche Daten</td></tr>
+  </tbody>
+</table></div>
+<p>Sechs Farben (Rot, Orange, Gelb, Grün, Blau, Schwarz) und drei Linienstärken (dünn, mittel, dick). Die Größen richten sich nach dem Bild, damit sie auf jedem Bildschirm gleich wirken. Was du im Fenster siehst, ist genau das, was gesichert wird – in voller Auflösung.</p>
+
+<h2 id="schwaerzen-das-wirklich-schuetzt">Schwärzen, das wirklich schützt<a class="anchor" href="#schwaerzen-das-wirklich-schuetzt" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="callout danger"><div><p><b>Verpixeln ist kein Schutz.</b> Verpixelter Text lässt sich manchmal zurückrechnen. Für Passwörter, Kundendaten, Gesundheits- oder Kontodaten immer <b>Schwärzen</b> <kbd>B</kbd> verwenden. CaptureBar erinnert daran, sobald du Verpixeln wählst.</p></div></div>
+<p>Beim Sichern passiert mit einer Schwärzung dreierlei:</p>
+<ul>
+  <li><b>Der Balken wird in die Pixel eingebrannt.</b> Darunter ist nichts mehr, auch nicht mit Bildbearbeitung.</li>
+  <li><b>Der Text wird neu gelesen.</b> Die erkannte Schrift in der <a href="ai-metadata.html">Metadaten-Datei</a> kommt aus dem markierten Bild – mit Apple Intelligence auch Beschreibung und Titel im Dateinamen. Was geschwärzt ist, steht danach nirgends mehr.</li>
+  <li><b>Die Zwischenablage wird ersetzt</b>, falls das Bild auch dort lag: dann liegt dort das geschwärzte.</li>
+</ul>
+
+<h2 id="tour-durch-das-fenster">Tour durch das Fenster<a class="anchor" href="#tour-durch-das-fenster" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="tour" data-title="Tour: Markieren">
+  <div class="tour-stage"><img src="../assets/img/de/markup.png" alt="Das Fenster „Markieren“ mit einem Beispielbild, Pfeil, Rahmen, Schritten und einer Schwärzung" width="1000" height="674"></div>
+  <ol class="tour-steps">
+    <li data-px="12,38,252,30"><b>Werkzeuge</b> – Auswählen <kbd>V</kbd>, Pfeil <kbd>A</kbd>, Rahmen <kbd>R</kbd>, Textmarker <kbd>H</kbd>, Text <kbd>T</kbd>, nummerierter Schritt <kbd>N</kbd>, Schwärzen <kbd>B</kbd> und Verpixeln <kbd>P</kbd>. Die Buchstaben wählen das Werkzeug direkt.</li>
+    <li data-px="192,39,28,28"><b>Schwärzen</b> – Ein deckender schwarzer Balken, der beim Sichern in die Pixel eingebrannt wird. Danach wird der Text des Bildes neu gelesen, damit Geschwärztes auch aus der Metadaten-Datei verschwindet. Für Passwörter und persönliche Daten immer dieses Werkzeug nehmen.</li>
+    <li data-px="268,38,168,30"><b>Farben</b> – Sechs Farben: Rot, Orange, Gelb, Grün, Blau und Schwarz.</li>
+    <li data-px="452,38,80,30"><b>Linienstärke</b> – Dünn, mittel oder dick. Die Größen richten sich nach dem Bild, damit sie auf jedem Bildschirm gleich wirken.</li>
+    <li data-px="548,38,96,30"><b>Widerrufen und Wiederholen</b> – <kbd>⌘Z</kbd> und <kbd>⇧⌘Z</kbd>.</li>
+    <li data-px="812,36,180,34"><b>Kopieren und Sichern</b> – Kopieren <kbd>⌘C</kbd>, als Kopie sichern <kbd>⇧⌘S</kbd> („… – markiert.png“) und Sichern <kbd>⌘S</kbd>, das das Original ersetzt. Es wird erst in eine Zwischendatei geschrieben, damit das Original nie verloren geht.</li>
+    <li data-px="0,76,1000,24"><b>Hinweis zum Verpixeln</b> – Verpixeln ist nur eine Optik. CaptureBar erinnert daran, für Geheimes „Schwärzen“ zu verwenden.</li>
+    <li data-px="190,236,318,110"><b>Rahmen und nummerierte Schritte</b> – Schritte zählen von selbst 1, 2, 3 … – ideal für Anleitungen.</li>
+    <li data-px="222,426,212,32"><b>So sieht Schwärzen aus</b> – Darunter ist nichts mehr zu erkennen, auch nicht mit Bildbearbeitung.</li>
+  </ol>
+</div>
+
+
+<h2 id="nach-jedem-bild-markieren">Nach jedem Bild markieren<a class="anchor" href="#nach-jedem-bild-markieren" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Für Anleitungen praktisch: unter <span class="path">Einstellungen › Profile › ⓘ › Aufnahme</span> schaltest du <b>Nach jedem Bild das Markieren öffnen</b> ein. Dann öffnet sich das Fenster nach jeder Aufnahme dieses Profils von selbst.</p>
+
+<h2 id="gut-zu-wissen">Gut zu wissen<a class="anchor" href="#gut-zu-wissen" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>Das Original geht nie verloren.</b> <kbd>⌘S</kbd> schreibt erst in eine Zwischendatei und ersetzt das Original erst, wenn alles geklappt hat.</li>
+  <li><b>Schließen mit ungesicherten Markierungen</b> fragt vorher nach.</li>
+  <li><b>Jedes Format von CaptureBar</b> – PNG, JPEG, HEIC, TIFF und PDF – wird im selben Format zurückgeschrieben. Nur bei fremden Formaten heißt es „Dieses Format kann CaptureBar nicht zurückschreiben“; dann geht <b>Als Kopie sichern</b>.</li>
+</ul>
+
+    </article>
+    <nav class="pager" aria-label="Weitere Seiten"><a class="prev" href="switch-profiles.html"><small>Zurück</small><b>Zwischen Kunden und Projekten wechseln</b></a><a class="next" href="find-again.html"><small>Weiter</small><b>Screenshots wiederfinden</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="Auf dieser Seite"><h2>Auf dieser Seite</h2><ul><li><a href="#die-werkzeuge">Die Werkzeuge</a></li><li><a href="#schwaerzen-das-wirklich-schuetzt">Schwärzen, das wirklich schützt</a></li><li><a href="#tour-durch-das-fenster">Tour durch das Fenster</a></li><li><a href="#nach-jedem-bild-markieren">Nach jedem Bild markieren</a></li><li><a href="#gut-zu-wissen">Gut zu wissen</a></li></ul></aside>
+</div>
+<footer class="site">CaptureBar-Hilfe für Version 1.0.3 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest/download/CaptureBar.dmg">CaptureBar laden</a> · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Versionshinweise</a><br>Diese Seiten laden nichts von anderen Servern: keine Cookies, kein Tracking.</footer>
+</body>
+</html>

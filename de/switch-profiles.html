@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zwischen Kunden und Projekten wechseln – CaptureBar-Hilfe</title>
+<meta name="description" content="Ein Profil pro Kunde oder Projekt anlegen, Farbe und Symbol wählen und mit ctrl+shift+7 oder einem Klick umschalten – Ordner, Dateinamen, Serien und KI wechseln mit.">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="en" href="../en/switch-profiles.html">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Zurück", "next": "Weiter", "again": "Von vorn", "allSteps": "Alle Schritte", "hideSteps": "Liste ausblenden", "progress": "%1 von %2 erledigt", "cancelled": "Abgebrochen – nichts aufgenommen.", "captured": "Aufgenommen: %1 × %2 Pixel", "shots": "Bilder: %1", "nothing": "Nichts gefunden."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Zum Inhalt springen</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Inhalt der Hilfe" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureBar</b> <span>Hilfe</span></a>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Hilfe durchsuchen …" aria-label="Hilfe durchsuchen …" data-index="../assets/search-de.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Hell oder dunkel" title="Hell oder dunkel"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../en/switch-profiles.html" hreflang="en" lang="en" data-lang="en">English</a>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Inhalt der Hilfe">
+    <h2>Start</h2><ul><li><a href="index.html">Übersicht</a></li><li><a href="getting-started.html">Erste Schritte</a></li><li><a href="tours.html">Geführte Touren</a></li></ul><h2>Anleitungen</h2><ul><li><a href="first-series.html">Die erste Serie</a></li><li><a href="choose-area.html">Bereich wählen <span class="badge new">Neu</span></a></li><li><a href="fixed-area.html">Fester Bereich</a></li><li><a href="switch-profiles.html" aria-current="page">Zwischen Kunden wechseln</a></li><li><a href="mark-up.html">Markieren und schwärzen</a></li><li><a href="find-again.html">Screenshots wiederfinden</a></li><li><a href="record-video.html">Video aufnehmen</a></li><li><a href="mac-keys.html">Die Mac-Tasten verwenden <span class="badge new">Neu</span></a></li></ul><h2>Funktionen</h2><ul><li><a href="capture.html">Aufnehmen</a></li><li><a href="bar.html">Die Leiste</a></li><li><a href="profiles-series.html">Profile und Serien</a></li><li><a href="ai-metadata.html">KI und Metadaten</a></li><li><a href="settings.html">Einstellungen</a></li></ul><h2>Nachschlagen</h2><ul><li><a href="pro.html">Free und Pro <span class="badge new">Neu</span></a></li><li><a href="shortcuts.html">Tastenkürzel</a></li><li><a href="faq.html">Häufige Fragen</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+
+<span class="eyebrow">Anleitung · 3 Minuten</span>
+<h1>Zwischen Kunden und Projekten wechseln</h1>
+<p class="lead">Ein Profil pro Kunde oder Projekt – und ein Tastendruck, um zu wechseln. Ab dem nächsten Bild folgt alles dem Projekt, an dem du gerade arbeitest.</p>
+
+<ol class="steps">
+  <li>
+    <h3 id="ein-profil-anlegen">Ein Profil anlegen<a class="anchor" href="#ein-profil-anlegen" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Zahnrad in der Leiste › <b>Profile</b> › <b>+</b>. Gib einen Namen ein, z. B. „Acme“. Als Ordner nimmst du entweder <b>Eigener Ordner im Standard-Ordner</b> (dann <span class="path">Bilder › CaptureBar › Acme</span>) oder wählst mit <b>Auswählen …</b> einen vorhandenen, etwa <code>~/Kunden/Acme</code>.</p>
+    <p>Das neue Profil übernimmt die aktuellen Einstellungen und wird sofort aktiv.</p>
+    <figure><img src="../assets/img/de/settings-profiles.png" alt="Einstellungen › Profile mit drei Profilen" width="720" height="560"></figure>
+  </li>
+  <li>
+    <h3 id="farbe-und-symbol-waehlen">Farbe und Symbol wählen<a class="anchor" href="#farbe-und-symbol-waehlen" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Klick beim Profil auf ⓘ. Auf seiner Seite wählst du eine von zehn Farben und Initialen, eine Person oder ein Symbol. Daran erkennst du in der Leiste auf einen Blick, für wen du gerade aufnimmst.</p>
+  </li>
+  <li>
+    <h3 id="wechseln">Wechseln<a class="anchor" href="#wechseln" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Drück <kbd>ctrl+shift+7</kbd>: deine Profile erscheinen am Mauszeiger, dein Programm bleibt vorne. Pfeiltasten und <kbd>Return</kbd> oder ein Klick – fertig. Genauso geht es mit einem Klick auf das Profil-Abzeichen in der Leiste, über das Symbol in der Menüleiste oder mit dem Schalter in <span class="path">Einstellungen › Profile</span>.</p>
+  </li>
+  <li>
+    <h3 id="die-bestaetigung-lesen">Die Bestätigung lesen<a class="anchor" href="#die-bestaetigung-lesen" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Neben der Leiste fasst eine Meldung das Profil zusammen: sein Ordner, die laufende Serie, ob Apple Intelligence an ist und ob Titel in die Dateinamen kommen, und seine Metadaten-Datei. Der Zähler zeigt die Bilder im Ordner dieses Profils.</p>
+  </li>
+</ol>
+
+<h2 id="was-mit-dem-profil-wechselt">Was mit dem Profil wechselt<a class="anchor" href="#was-mit-dem-profil-wechselt" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="table-wrap"><table>
+  <tr><th>Was</th><th>Zum Beispiel</th></tr>
+  <tr><td>Ordner</td><td><code>~/Kunden/Acme</code></td></tr>
+  <tr><td>Laufende Serie</td><td>zurück bei Acme bist du wieder in <code>Ticket 4711</code></td></tr>
+  <tr><td>Dateinamen</td><td>Anfang, Datum oder Nummer, Format: <code>Acme 007.png</code> nach <code>Acme 006.png</code>, auch Tage später</td></tr>
+  <tr><td>Fester Bereich</td><td>ein eigener Rahmen pro Projekt</td></tr>
+  <tr><td>Aufnahme und Video</td><td>Timer, Mauszeiger, Schatten, Zwischenablage, Mikrofon, Countdown</td></tr>
+  <tr><td>KI und Metadaten</td><td>an oder aus, Titel im Dateinamen, Name der Metadaten-Datei</td></tr>
+</table></div>
+
+<h2 id="ein-vormittag-mit-drei-projekten">Ein Vormittag mit drei Projekten<a class="anchor" href="#ein-vormittag-mit-drei-projekten" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="table-wrap"><table>
+  <tr><th>Zeit</th><th>Du wechselst zu</th><th>Die Bilder gehen nach</th></tr>
+  <tr><td>09:00</td><td><b>Acme</b></td><td><code>Kunden/Acme/Ticket 4711</code>: <code>Acme 001.png</code> … <code>Acme 006.png</code></td></tr>
+  <tr><td>09:40</td><td><b>Relaunch</b> (Call mit der Agentur)</td><td><code>Projekte/Relaunch</code>: drei Bilder und ein Video</td></tr>
+  <tr><td>10:15</td><td>zurück zu <b>Acme</b></td><td>dieselbe Serie: das nächste Bild ist <code>Acme 007.png</code></td></tr>
+</table></div>
+
+<h2 id="die-seite-eines-profils">Die Seite eines Profils<a class="anchor" href="#die-seite-eines-profils" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Mit ⓘ bearbeitest du ein Profil, ohne zu ihm zu wechseln – so bereitest du das Profil für morgen vor, ohne heute durcheinanderzukommen.</p>
+<div class="tour" data-title="Tour: Die Seite eines Profils">
+  <div class="tour-stage"><img src="../assets/img/de/profile-general.png" alt="Die Seite des Profils „Kunde Müller“ in den Einstellungen" width="720" height="560"></div>
+  <ol class="tour-steps">
+    <li data-px="238,36,110,24"><b>Alle Profile</b> – Zurück zur Liste. Dort hat jedes Profil ein ⓘ, das diese Seite öffnet – auch für Profile, die gerade nicht aktiv sind. So bereitest du das Profil für morgen vor, ohne heute zu wechseln.</li>
+    <li data-px="243,62,290,56"><b>Name, Symbol und Ordner</b> – So erscheint das Profil in der Leiste und in den Menüs, darunter der Ordner, in den seine Bilder kommen.</li>
+    <li data-px="596,72,104,34"><b>Aktiv</b> – Es ist immer genau ein Profil aktiv. Einschalten macht dieses Profil zum aktiven, Ausschalten geht zurück zu „Standard“.</li>
+    <li data-px="243,120,457,30"><b>Die fünf Bereiche</b> – Allgemein, Dateinamen (Anfang, Datum oder Nummer, Format), Aufnahme (Timer, Zeiger, Schatten, Zwischenablage, Markieren nach jedem Bild), Video und KI &amp; Metadaten.</li>
+    <li data-px="243,166,457,132"><b>Farbe und Symbol</b> – Zehn Farben, dazu Initialen, eine Person oder ein Symbol. Daran erkennst du in der Leiste auf einen Blick, für wen du gerade aufnimmst.</li>
+    <li data-px="243,326,457,190"><b>Ordner und Serie</b> – Der Ordner dieses Profils, seine laufende Serie und „Serie in einem Ordner …“, um direkt in einen vorhandenen Ordner aufzunehmen, z. B. auf einem Netzlaufwerk.</li>
+  </ol>
+</div>
+
+
+<h2 id="gut-zu-wissen">Gut zu wissen<a class="anchor" href="#gut-zu-wissen" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>Eine Aufnahme gehört zum Profil, in dem sie begann.</b> Wechselst du während eines Timers oder Videos, landet die Datei trotzdem beim alten Profil.</li>
+  <li><b>Profil löschen:</b> Auf seiner Seite › <b>Profil löschen …</b>. Ordner und Bilder bleiben, wo sie sind.</li>
+  <li><b>Profile sind freiwillig.</b> Ohne sie geht alles in „Standard“.</li>
+</ul>
+
+    </article>
+    <nav class="pager" aria-label="Weitere Seiten"><a class="prev" href="fixed-area.html"><small>Zurück</small><b>Fester Bereich: dieselbe Stelle immer wieder</b></a><a class="next" href="mark-up.html"><small>Weiter</small><b>Markieren und schwärzen</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="Auf dieser Seite"><h2>Auf dieser Seite</h2><ul><li><a href="#was-mit-dem-profil-wechselt">Was mit dem Profil wechselt</a></li><li><a href="#ein-vormittag-mit-drei-projekten">Ein Vormittag mit drei Projekten</a></li><li><a href="#die-seite-eines-profils">Die Seite eines Profils</a></li><li><a href="#gut-zu-wissen">Gut zu wissen</a></li></ul></aside>
+</div>
+<footer class="site">CaptureBar-Hilfe für Version 1.0.3 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest/download/CaptureBar.dmg">CaptureBar laden</a> · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Versionshinweise</a><br>Diese Seiten laden nichts von anderen Servern: keine Cookies, kein Tracking.</footer>
+</body>
+</html>

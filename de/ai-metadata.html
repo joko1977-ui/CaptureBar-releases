@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KI und Metadaten – CaptureBar-Hilfe</title>
+<meta name="description" content="Texterkennung und Apples Modell auf dem Mac geben jedem Bild Titel, Beschreibung, Kategorie, Stichwörter und Namen. Alles steht in einer JSON-Datei pro Ordner – und nichts verlässt den Mac.">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="en" href="../en/ai-metadata.html">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Zurück", "next": "Weiter", "again": "Von vorn", "allSteps": "Alle Schritte", "hideSteps": "Liste ausblenden", "progress": "%1 von %2 erledigt", "cancelled": "Abgebrochen – nichts aufgenommen.", "captured": "Aufgenommen: %1 × %2 Pixel", "shots": "Bilder: %1", "nothing": "Nichts gefunden."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Zum Inhalt springen</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Inhalt der Hilfe" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureBar</b> <span>Hilfe</span></a>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Hilfe durchsuchen …" aria-label="Hilfe durchsuchen …" data-index="../assets/search-de.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Hell oder dunkel" title="Hell oder dunkel"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../en/ai-metadata.html" hreflang="en" lang="en" data-lang="en">English</a>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Inhalt der Hilfe">
+    <h2>Start</h2><ul><li><a href="index.html">Übersicht</a></li><li><a href="getting-started.html">Erste Schritte</a></li><li><a href="tours.html">Geführte Touren</a></li></ul><h2>Anleitungen</h2><ul><li><a href="first-series.html">Die erste Serie</a></li><li><a href="choose-area.html">Bereich wählen <span class="badge new">Neu</span></a></li><li><a href="fixed-area.html">Fester Bereich</a></li><li><a href="switch-profiles.html">Zwischen Kunden wechseln</a></li><li><a href="mark-up.html">Markieren und schwärzen</a></li><li><a href="find-again.html">Screenshots wiederfinden</a></li><li><a href="record-video.html">Video aufnehmen</a></li><li><a href="mac-keys.html">Die Mac-Tasten verwenden <span class="badge new">Neu</span></a></li></ul><h2>Funktionen</h2><ul><li><a href="capture.html">Aufnehmen</a></li><li><a href="bar.html">Die Leiste</a></li><li><a href="profiles-series.html">Profile und Serien</a></li><li><a href="ai-metadata.html" aria-current="page">KI und Metadaten</a></li><li><a href="settings.html">Einstellungen</a></li></ul><h2>Nachschlagen</h2><ul><li><a href="pro.html">Free und Pro <span class="badge new">Neu</span></a></li><li><a href="shortcuts.html">Tastenkürzel</a></li><li><a href="faq.html">Häufige Fragen</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+
+<span class="eyebrow">Funktion</span>
+<h1>KI und Metadaten</h1>
+<p class="lead">Bildschirmfotos gehören zu den heikelsten Dateien auf einem Computer: Kundendaten, Mails, Verträge, manchmal ein Passwort. Deshalb läuft die KI von CaptureBar <b>ganz auf deinem Mac</b>. Die Bilder, ihr Text und die Antworten der KI bleiben dort.</p>
+
+<h2 id="was-fuer-jedes-bild-entsteht">Was für jedes Bild entsteht<a class="anchor" href="#was-fuer-jedes-bild-entsteht" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>Feld</th><th>Beispiel</th><th>Woher</th></tr></thead>
+  <tbody>
+    <tr><td>Zeit, App, Fenster, Größe, Bereich</td><td>Safari, „Acme Portal“, 1280 × 824 Pixel</td><td>CaptureBar</td></tr>
+    <tr><td>Erkannter Text und Sprache</td><td>„Acme Portal · Anmelden · Ihr Passwort ist abgelaufen.“</td><td>Texterkennung (Apple Vision)</td></tr>
+    <tr><td>Titel, 2–5 Wörter</td><td>Anmeldefehler Safari</td><td>Apple Intelligence</td></tr>
+    <tr><td>Beschreibung</td><td>Das Kundenportal von Acme lehnt eine Anmeldung ab, weil das Passwort abgelaufen ist.</td><td>Apple Intelligence</td></tr>
+    <tr><td>Kategorie</td><td>Fehlermeldung</td><td>Apple Intelligence</td></tr>
+    <tr><td>Stichwörter, App oder Website, Namen</td><td>anmelden, passwort, portal · Safari · Acme</td><td>Apple Intelligence</td></tr>
+  </tbody>
+</table></div>
+<p>Die Kategorien: Fehlermeldung, Dialog, Website, Dokument, Rechnung, Chat, E-Mail, Code, Terminal, Tabelle, Diagramm, Einstellungen, Formular, Kalender, Karte, Foto und Sonstiges.</p>
+<p>Auf Wunsch kommt der Titel in den Dateinamen: aus <code>Acme 014.png</code> wird <code>Acme 014 – Anmeldefehler Safari.png</code>. Das Bild ist dabei sofort gesichert; die KI arbeitet danach im Hintergrund.</p>
+
+<h2 id="einschalten">Einschalten<a class="anchor" href="#einschalten" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol class="steps">
+  <li>
+    <h3 id="apple-intelligence-am-mac">Apple Intelligence am Mac<a class="anchor" href="#apple-intelligence-am-mac" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Sie braucht einen Mac mit Apple Silicon, macOS 26 und Apple Intelligence an, unter <span class="path">Systemeinstellungen › Apple Intelligence &amp; Siri</span>.</p>
+  </li>
+  <li>
+    <h3 id="pro-profil-einschalten">Pro Profil einschalten<a class="anchor" href="#pro-profil-einschalten" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Unter <span class="path">Einstellungen › Profile › ⓘ › KI &amp; Metadaten</span> auf <b>Bilder mit Apple Intelligence einordnen</b>. Anfangs ist das aus. Möchtest du den Titel im Dateinamen, schalt auch <b>Kurze Beschreibung an den Dateinamen anhängen</b> ein.</p>
+    <figure><img src="../assets/img/de/profile-ai.png" alt="Die Seite eines Profils, Reiter „KI &amp; Metadaten“: Apple Intelligence, Titel im Dateinamen und die Metadaten-Datei" width="720" height="560" loading="lazy"></figure>
+  </li>
+  <li>
+    <h3 id="auf-die-statuszeile-schauen">Auf die Statuszeile schauen<a class="anchor" href="#auf-die-statuszeile-schauen" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Sie sagt, ob es losgehen kann: <b>„Apple Intelligence ist auf diesem Mac verfügbar“</b> (grün), ausgeschaltet – mit Knopf zu den Systemeinstellungen –, oder <b>„das Modell wird noch geladen“</b>. Dann wird die Zeile von selbst grün, sobald macOS fertig ist.</p>
+  </li>
+</ol>
+
+<h2 id="die-metadaten-datei">Die Metadaten-Datei<a class="anchor" href="#die-metadaten-datei" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Eine JSON-Datei pro Ordner – im Ordner des Profils oder der Serie –, mit einem Eintrag pro Bild. Sie ist an, auch ohne KI: dann stehen Zeit, App, Fenster und der erkannte Text drin, nur die KI-Felder fehlen.</p>
+<ul>
+  <li><b>Name:</b> <code>CaptureBar.json</code>, oder der Name, den du unter <b>Name der Metadaten-Datei</b> einstellst. Eine benannte Serie hängt ihren Namen an: <code>CaptureBar_Ticket 4711.json</code>.</li>
+  <li><b>Ausschalten:</b> <b>Metadaten-Datei in jedem Ordner führen</b> auf der Seite des Profils.</li>
+  <li><b>Wofür:</b> die <a href="find-again.html">Suche</a> findet jedes Bild darüber, und deine eigenen Skripte und Werkzeuge können sie lesen.</li>
+  <li><b>Aufgeräumt:</b> wirft CaptureBar ein Bild weg, verschwindet auch sein Eintrag. Nach dem <a href="mark-up.html">Schwärzen</a> wird der Text neu gelesen.</li>
+</ul>
+
+<details>
+  <summary>Beispiel-Eintrag (gekürzt)</summary>
+  <div>
+<pre><code>{
+  "formatVersion" : 1,
+  "generator" : "CaptureBar 1.0.3",
+  "items" : [
+    {
+      "ai" : {
+        "application" : "Safari",
+        "category" : "errorMessage",
+        "description" : "Das Kundenportal von Acme lehnt eine Anmeldung ab, weil das Passwort abgelaufen ist.",
+        "keywords" : [ "anmelden", "passwort", "abgelaufen", "portal" ],
+        "model" : "Apple Foundation Model (on-device)",
+        "names" : [ "Acme" ],
+        "title" : "Anmeldefehler Safari"
+      },
+      "area" : { "height" : 412, "width" : 640, "x" : 220, "y" : 180 },
+      "capturedAt" : "2026-11-23T08:41:07Z",
+      "file" : "Acme 014 – Anmeldefehler Safari.png",
+      "format" : "png",
+      "frontApp" : "Safari",
+      "language" : "de",
+      "mode" : "area",
+      "originalFile" : "Acme 014.png",
+      "pixelHeight" : 824,
+      "pixelWidth" : 1280,
+      "profile" : "Acme",
+      "scale" : 2,
+      "series" : "Ticket 4711",
+      "text" : "Acme Portal\nAnmelden\nIhr Passwort ist abgelaufen."
+    }
+  ]
+}</code></pre>
+  </div>
+</details>
+
+<h2 id="datenschutz">Datenschutz<a class="anchor" href="#datenschutz" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="cards">
+  <div class="card"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg></span><b>Nichts wird gesendet</b><span>Texterkennung mit Apple Vision, Einordnung mit Apples Modell auf dem Mac. Kein Konto, kein API-Schlüssel, keine Kosten pro Bild.</span></div>
+  <div class="card"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.4-3 8-7 9.5-4-1.5-7-5.1-7-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></span><b>Kein KI-Anbieter beteiligt</b><span>Für die KI braucht es keinen Auftragsverarbeitungsvertrag und keine Übermittlung in ein Drittland (DSGVO).</span></div>
+  <div class="card"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><b>Auch offline</b><span>Im Flugzeug, beim Kunden, in einem abgeschotteten Netz – es funktioniert überall.</span></div>
+</div>
+<p><b>Kein Netzwerk, außer du willst es.</b> CaptureBar baut von sich aus keine Verbindung auf: keine Cloud, keine Telemetrie. Die einzige Ausnahme ist die Suche nach Updates – nur wenn du sie unter <span class="path">Einstellungen › Info &amp; Hilfe</span> einschaltest oder auf <b>Jetzt suchen</b> klickst. Dann wird eine kleine Datei mit der neuesten Versionsnummer gelesen; über dich und deine Bilder wird nichts gesendet. Ein Netzwerkmonitor wie LuLu oder Little Snitch bestätigt das.</p>
+<div class="callout warn"><div><p><b>Einen Ordner weitergeben?</b> Die Metadaten-Datei enthält den erkannten Text, Fenstertitel, Namen und Beschreibungen – lesbar und durchsuchbar. Das ist mehr, als man beim Anschauen der Bilder bemerkt. Willst du nur die Bilder weitergeben, lass die <code>.json</code>-Datei weg oder schalte sie für dieses Profil aus.</p></div></div>
+
+<h2 id="ehrliche-grenzen">Ehrliche Grenzen<a class="anchor" href="#ehrliche-grenzen" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>Nur Text:</b> das Modell liest den erkannten Text, nicht die Pixel. Ein Bild ohne Text – ein Foto, ein unbeschriftetes Diagramm – bekommt keine Beschreibung.</li>
+  <li><b>Ein kompaktes Modell:</b> gut für kurze Titel, Kategorien und Stichwörter, nicht für lange Analysen.</li>
+  <li><b>Ohne Apple Intelligence</b> („Auf diesem Mac nicht verfügbar“) gibt es die Metadaten-Datei trotzdem – nur ohne KI-Felder.</li>
+</ul>
+
+    </article>
+    <nav class="pager" aria-label="Weitere Seiten"><a class="prev" href="profiles-series.html"><small>Zurück</small><b>Profile und Serien</b></a><a class="next" href="settings.html"><small>Weiter</small><b>Die Einstellungen</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="Auf dieser Seite"><h2>Auf dieser Seite</h2><ul><li><a href="#was-fuer-jedes-bild-entsteht">Was für jedes Bild entsteht</a></li><li><a href="#einschalten">Einschalten</a></li><li><a href="#die-metadaten-datei">Die Metadaten-Datei</a></li><li><a href="#datenschutz">Datenschutz</a></li><li><a href="#ehrliche-grenzen">Ehrliche Grenzen</a></li></ul></aside>
+</div>
+<footer class="site">CaptureBar-Hilfe für Version 1.0.3 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest/download/CaptureBar.dmg">CaptureBar laden</a> · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Versionshinweise</a><br>Diese Seiten laden nichts von anderen Servern: keine Cookies, kein Tracking.</footer>
+</body>
+</html>

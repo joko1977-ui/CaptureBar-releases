@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Switching between customers and projects – CaptureBar Help</title>
+<meta name="description" content="Create a profile per customer or project, choose its colour and icon, and switch with ctrl+shift+7 or a click – folder, file names, series and AI switch along.">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="de" href="../de/switch-profiles.html">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Back", "next": "Next", "again": "Start again", "allSteps": "All steps", "hideSteps": "Hide list", "progress": "%1 of %2 done", "cancelled": "Cancelled – nothing captured.", "captured": "Captured: %1 × %2 pixels", "shots": "Pictures: %1", "nothing": "Nothing found."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Contents of the help" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureBar</b> <span>Help</span></a>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Search the help …" aria-label="Search the help …" data-index="../assets/search-en.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Light or dark" title="Light or dark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../de/switch-profiles.html" hreflang="de" lang="de" data-lang="de">Deutsch</a>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Contents of the help">
+    <h2>Start</h2><ul><li><a href="index.html">Overview</a></li><li><a href="getting-started.html">Getting started</a></li><li><a href="tours.html">Guided tours</a></li></ul><h2>Tutorials</h2><ul><li><a href="first-series.html">Your first series</a></li><li><a href="choose-area.html">Choosing an area <span class="badge new">New</span></a></li><li><a href="fixed-area.html">Fixed area</a></li><li><a href="switch-profiles.html" aria-current="page">Switching customers</a></li><li><a href="mark-up.html">Marking up and redacting</a></li><li><a href="find-again.html">Finding screenshots again</a></li><li><a href="record-video.html">Recording a video</a></li><li><a href="mac-keys.html">Using the Mac&#x27;s keys <span class="badge new">New</span></a></li></ul><h2>Features</h2><ul><li><a href="capture.html">Capturing</a></li><li><a href="bar.html">The bar</a></li><li><a href="profiles-series.html">Profiles and series</a></li><li><a href="ai-metadata.html">AI and metadata</a></li><li><a href="settings.html">Settings</a></li></ul><h2>Reference</h2><ul><li><a href="pro.html">Free and Pro <span class="badge new">New</span></a></li><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="faq.html">FAQ</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+
+<span class="eyebrow">Tutorial · 3 minutes</span>
+<h1>Switching between customers and projects</h1>
+<p class="lead">One profile per customer or project – and one key to switch. From the next picture on, everything follows the project you're working on.</p>
+
+<ol class="steps">
+  <li>
+    <h3 id="create-a-profile">Create a profile<a class="anchor" href="#create-a-profile" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Gear on the bar › <b>Profiles</b> › <b>+</b>. Enter a name, e.g. “Acme”. For the folder, either take <b>Its own folder inside the Default folder</b> (then <span class="path">Pictures › CaptureBar › Acme</span>) or pick an existing one with <b>Choose …</b>, say <code>~/Clients/Acme</code>.</p>
+    <p>The new profile starts with the current settings and becomes active at once.</p>
+    <figure><img src="../assets/img/en/settings-profiles.png" alt="Settings › Profiles with three profiles" width="720" height="560"></figure>
+  </li>
+  <li>
+    <h3 id="choose-a-colour-and-icon">Choose a colour and icon<a class="anchor" href="#choose-a-colour-and-icon" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Click ⓘ next to the profile. On its page you choose one of ten colours and initials, a person or an icon. That way you see on the bar at a glance who you're capturing for.</p>
+  </li>
+  <li>
+    <h3 id="switch">Switch<a class="anchor" href="#switch" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Press <kbd>ctrl+shift+7</kbd>: your profiles appear at the mouse pointer, and your app stays in front. Arrow keys and <kbd>Return</kbd> or a click – done. It works the same with a click on the profile badge on the bar, from the menu bar icon or with the switch in <span class="path">Settings › Profiles</span>.</p>
+  </li>
+  <li>
+    <h3 id="read-the-confirmation">Read the confirmation<a class="anchor" href="#read-the-confirmation" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>A message next to the bar sums up the profile: its folder, the running series, whether Apple Intelligence is on and whether titles go into file names, and its metadata file. The counter shows the pictures in this profile's folder.</p>
+  </li>
+</ol>
+
+<h2 id="what-switches-with-the-profile">What switches with the profile<a class="anchor" href="#what-switches-with-the-profile" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="table-wrap"><table>
+  <tr><th>What</th><th>For example</th></tr>
+  <tr><td>Folder</td><td><code>~/Clients/Acme</code></td></tr>
+  <tr><td>Running series</td><td>back at Acme you're in <code>Ticket 4711</code> again</td></tr>
+  <tr><td>File names</td><td>prefix, date or number, format: <code>Acme 007.png</code> after <code>Acme 006.png</code>, even days later</td></tr>
+  <tr><td>Fixed area</td><td>a frame of its own per project</td></tr>
+  <tr><td>Capturing and video</td><td>timer, mouse pointer, shadow, clipboard, microphone, countdown</td></tr>
+  <tr><td>AI and metadata</td><td>on or off, title in the file name, name of the metadata file</td></tr>
+</table></div>
+
+<h2 id="a-morning-with-three-projects">A morning with three projects<a class="anchor" href="#a-morning-with-three-projects" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="table-wrap"><table>
+  <tr><th>Time</th><th>You switch to</th><th>The pictures go to</th></tr>
+  <tr><td>09:00</td><td><b>Acme</b></td><td><code>Clients/Acme/Ticket 4711</code>: <code>Acme 001.png</code> … <code>Acme 006.png</code></td></tr>
+  <tr><td>09:40</td><td><b>Relaunch</b> (call with the agency)</td><td><code>Projects/Relaunch</code>: three pictures and a video</td></tr>
+  <tr><td>10:15</td><td>back to <b>Acme</b></td><td>the same series: the next picture is <code>Acme 007.png</code></td></tr>
+</table></div>
+
+<h2 id="a-profile-s-page">A profile's page<a class="anchor" href="#a-profile-s-page" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>With ⓘ you edit a profile without switching to it – so you can prepare tomorrow's profile without mixing up today's.</p>
+<div class="tour" data-title="Tour: A profile's page">
+  <div class="tour-stage"><img src="../assets/img/en/profile-general.png" alt="The page of the profile “Kunde Müller” in the settings" width="720" height="560"></div>
+  <ol class="tour-steps">
+    <li data-px="238,36,110,24"><b>All profiles</b> – Back to the list. There every profile has an ⓘ that opens this page – also for profiles that aren't active right now. So you can prepare tomorrow's profile without switching today.</li>
+    <li data-px="243,62,290,56"><b>Name, icon and folder</b> – How the profile appears on the bar and in the menus, with the folder its pictures go to below.</li>
+    <li data-px="596,72,104,34"><b>Active</b> – Exactly one profile is always active. Switching this one on makes it the active one; switching it off goes back to “Default”.</li>
+    <li data-px="243,120,457,30"><b>The five sections</b> – General, File names (prefix, date or number, format), Capturing (timer, pointer, shadow, clipboard, mark up after each picture), Video and AI &amp; metadata.</li>
+    <li data-px="243,166,457,132"><b>Colour and icon</b> – Ten colours, plus initials, a person or an icon. On the bar, you see at a glance who you are capturing for.</li>
+    <li data-px="243,326,457,190"><b>Folder and series</b> – This profile's folder, its running series and “Series in a folder …” to capture straight into an existing folder, e.g. on a network drive.</li>
+  </ol>
+</div>
+
+
+<h2 id="good-to-know">Good to know<a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>A capture belongs to the profile it started in.</b> If you switch during a timer or a video, the file still goes to the old profile.</li>
+  <li><b>Deleting a profile:</b> on its page › <b>Delete profile …</b>. Its folder and pictures stay where they are.</li>
+  <li><b>Profiles are optional.</b> Without them, everything goes into “Default”.</li>
+</ul>
+
+    </article>
+    <nav class="pager" aria-label="More pages"><a class="prev" href="fixed-area.html"><small>Previous</small><b>Fixed area: the same spot again and again</b></a><a class="next" href="mark-up.html"><small>Next</small><b>Marking up and redacting</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#what-switches-with-the-profile">What switches with the profile</a></li><li><a href="#a-morning-with-three-projects">A morning with three projects</a></li><li><a href="#a-profile-s-page">A profile&#x27;s page</a></li><li><a href="#good-to-know">Good to know</a></li></ul></aside>
+</div>
+<footer class="site">CaptureBar Help for version 1.0.3 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest/download/CaptureBar.dmg">Download CaptureBar</a> · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Release notes</a><br>These pages load nothing from other servers: no cookies, no tracking.</footer>
+</body>
+</html>

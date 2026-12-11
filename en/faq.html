@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frequently asked questions – CaptureBar Help</title>
+<meta name="description" content="Answers to common questions and problems – permission, a missing bar, taken shortcuts, empty AI fields, updates and uninstalling.">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="de" href="../de/faq.html">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Back", "next": "Next", "again": "Start again", "allSteps": "All steps", "hideSteps": "Hide list", "progress": "%1 of %2 done", "cancelled": "Cancelled – nothing captured.", "captured": "Captured: %1 × %2 pixels", "shots": "Pictures: %1", "nothing": "Nothing found."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Contents of the help" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureBar</b> <span>Help</span></a>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Search the help …" aria-label="Search the help …" data-index="../assets/search-en.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Light or dark" title="Light or dark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../de/faq.html" hreflang="de" lang="de" data-lang="de">Deutsch</a>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Contents of the help">
+    <h2>Start</h2><ul><li><a href="index.html">Overview</a></li><li><a href="getting-started.html">Getting started</a></li><li><a href="tours.html">Guided tours</a></li></ul><h2>Tutorials</h2><ul><li><a href="first-series.html">Your first series</a></li><li><a href="choose-area.html">Choosing an area <span class="badge new">New</span></a></li><li><a href="fixed-area.html">Fixed area</a></li><li><a href="switch-profiles.html">Switching customers</a></li><li><a href="mark-up.html">Marking up and redacting</a></li><li><a href="find-again.html">Finding screenshots again</a></li><li><a href="record-video.html">Recording a video</a></li><li><a href="mac-keys.html">Using the Mac&#x27;s keys <span class="badge new">New</span></a></li></ul><h2>Features</h2><ul><li><a href="capture.html">Capturing</a></li><li><a href="bar.html">The bar</a></li><li><a href="profiles-series.html">Profiles and series</a></li><li><a href="ai-metadata.html">AI and metadata</a></li><li><a href="settings.html">Settings</a></li></ul><h2>Reference</h2><ul><li><a href="pro.html">Free and Pro <span class="badge new">New</span></a></li><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="faq.html" aria-current="page">FAQ</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+
+<span class="eyebrow">Reference</span>
+<h1>Frequently asked questions</h1>
+<p class="lead">Something doesn't work as expected? Here are the most common questions with their answers. The search at the top finds words from the answers too.</p>
+
+<h2 id="getting-started">Getting started<a class="anchor" href="#getting-started" aria-hidden="true" tabindex="-1">#</a></h2>
+<details>
+  <summary>What does CaptureBar need?</summary>
+  <div><p>macOS 26. For the AI features, also a Mac with Apple silicon and Apple Intelligence switched on. Everything else – capturing, profiles, series, markup, search, video, text recognition – works without it.</p></div>
+</details>
+<details>
+  <summary>I click the bar, but no picture is taken.</summary>
+  <div><p>Almost always the <b>Screen Recording</b> permission is missing. Under <span class="path">System Settings › Privacy &amp; Security › Screen &amp; System Audio Recording</span>, switch CaptureBar on and then choose <b>Quit &amp; Reopen</b>. Whether it is allowed is shown under <span class="path">Settings › General › Permission</span>.</p></div>
+</details>
+<details>
+  <summary>CaptureBar has no Dock icon. Is that right?</summary>
+  <div><p>Yes. CaptureBar lives in the menu bar and on its bar. The menu bar icon opens Settings and can quit CaptureBar.</p></div>
+</details>
+<details>
+  <summary>Where are my pictures?</summary>
+  <div><p>Click the <b>counter</b> on the bar: the Finder opens the folder the next picture goes to. Without profiles of your own that's <code>Pictures/CaptureBar</code>. If a folder couldn't be used, the picture is in <span class="path">Pictures › CaptureBar › Not filed</span>. And the <a href="find-again.html">search</a> finds every picture across all profiles.</p></div>
+</details>
+
+<h2 id="the-bar">The bar<a class="anchor" href="#the-bar" aria-hidden="true" tabindex="-1">#</a></h2>
+<details>
+  <summary>The bar has disappeared.</summary>
+  <div><p>In the menu bar icon, choose <b>Show the bar</b>. If it sits on another screen, bring it back with <b>Bar on screen</b>. If its screen was unplugged, it waits on the main screen.</p></div>
+</details>
+<details>
+  <summary>How do I move the bar to another edge or another screen?</summary>
+  <div><p>Hold <kbd>⌘</kbd> and drag it there – it snaps into place. Or use <span class="path">Settings › Bar › Where the bar sits</span>. See <a href="bar.html">The bar</a>.</p></div>
+</details>
+<details>
+  <summary>The bar is too large or too small for me.</summary>
+  <div><p><span class="path">Settings › Bar › Size</span>: from 75 % to 150 %. Or switch off buttons you don't need – their shortcuts keep working.</p></div>
+</details>
+<details>
+  <summary>Is the bar in my pictures?</summary>
+  <div><p>No. The bar, Settings, messages and, in a video, the countdown and the red frame are never in the picture.</p></div>
+</details>
+
+<h2 id="shortcuts">Shortcuts<a class="anchor" href="#shortcuts" aria-hidden="true" tabindex="-1">#</a></h2>
+<details>
+  <summary>A shortcut does nothing.</summary>
+  <div><p>Maybe another app already holds the combination. CaptureBar says so at start, under <span class="path">Settings › Shortcuts</span> and in the bar's tooltip. Give the shortcut a different combination there.</p></div>
+</details>
+<details>
+  <summary>My app needs ctrl+shift+1 itself.</summary>
+  <div><p>CaptureBar's shortcuts win over the same combination inside an app. Give CaptureBar a different combination under <span class="path">Settings › Shortcuts</span>.</p></div>
+</details>
+<details>
+  <summary>⇧⌘4 still opens macOS's tool.</summary>
+  <div><p>Then macOS's keys are still on. Under <span class="path">Settings › Shortcuts › The Mac's screenshot keys</span> you see which ones, and <b>Use the Mac's screenshot keys</b> takes them over. If macOS keeps them, logging out and in again helps. See <a href="mac-keys.html">Using the Mac's screenshot keys</a>.</p></div>
+</details>
+
+<h2 id="files-and-folders">Files and folders<a class="anchor" href="#files-and-folders" aria-hidden="true" tabindex="-1">#</a></h2>
+<details>
+  <summary>Why is a number missing, e.g. 007?</summary>
+  <div><p>You threw that picture away. Numbers are never given out twice, so no two pictures have the same name and no file is overwritten.</p></div>
+</details>
+<details>
+  <summary>How do I get numbered pictures instead of the date and time?</summary>
+  <div><p>Under <span class="path">Settings › Profiles › ⓘ › File names</span>, choose <b>Running number</b> for <b>Followed by</b>.</p></div>
+</details>
+<details>
+  <summary>Can I capture into a folder on a network drive or in the cloud?</summary>
+  <div><p>Yes – as a profile's folder or with <b>Series in a folder …</b>. If it can't be reached at the moment, the picture goes to <span class="path">Pictures › CaptureBar › Not filed</span>, and a red message says so.</p></div>
+</details>
+<details>
+  <summary>What is the .json file in my folders?</summary>
+  <div><p>The metadata file: for each picture the time, app, window, the recognized text and – with Apple Intelligence – title, description and keywords. The search needs it. You can switch it off per profile. See <a href="ai-metadata.html">AI and metadata</a>.</p></div>
+</details>
+
+<h2 id="ai-and-privacy">AI and privacy<a class="anchor" href="#ai-and-privacy" aria-hidden="true" tabindex="-1">#</a></h2>
+<details>
+  <summary>The AI fields stay empty.</summary>
+  <div><ul>
+    <li>Is the AI on for this profile? <span class="path">Settings › Profiles › ⓘ › AI &amp; metadata</span>.</li>
+    <li>What does the status line there say? If macOS is still downloading the model, it turns green by itself.</li>
+    <li>Does the picture have text? The model only reads the recognized text, not the pixels.</li>
+  </ul></div>
+</details>
+<details>
+  <summary>Is anything sent to the internet?</summary>
+  <div><p>No. Text recognition and AI run on the Mac. CaptureBar makes no connections on its own. The one exception: the update check, when you switch it on or click <b>Check now</b> – then it reads one small file with the version number, without sending anything about you or your pictures.</p></div>
+</details>
+<details>
+  <summary>Is pixelating safe enough for passwords?</summary>
+  <div><p>No. Use <b>Redact</b> <kbd>B</kbd> for that: the bar is burned into the pixels, and the text in the metadata file is read again. See <a href="mark-up.html">Marking up and redacting</a>.</p></div>
+</details>
+
+<h2 id="updates-and-uninstalling">Updates and uninstalling<a class="anchor" href="#updates-and-uninstalling" aria-hidden="true" tabindex="-1">#</a></h2>
+<details>
+  <summary>How do I get a new version?</summary>
+  <div><p>Under <span class="path">Settings › About &amp; Help › Updates</span> click <b>Check now</b>, or choose <b>Check for updates …</b> in the menu bar icon. When there is a new version, CaptureBar downloads it and opens its window; drag CaptureBar into Applications and start it again. All versions are also on the <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">download page</a>.</p></div>
+</details>
+<details>
+  <summary>How do I remove CaptureBar?</summary>
+  <div><ol>
+    <li>If you use the Mac's keys: <span class="path">Settings › Shortcuts</span> › <b>Back to ctrl+shift</b>. Otherwise macOS's screenshot keys stay off.</li>
+    <li>Switch off <b>Open at login</b>, quit CaptureBar and move it from Applications to the Trash.</li>
+  </ol>
+  <p>Your pictures and metadata files stay in their folders.</p></div>
+</details>
+
+<p>No answer here? Have a look at the <a href="tours.html">guided tours</a> or the <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">release notes</a>.</p>
+
+    </article>
+    <nav class="pager" aria-label="More pages"><a class="prev" href="shortcuts.html"><small>Previous</small><b>Shortcuts</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#getting-started">Getting started</a></li><li><a href="#the-bar">The bar</a></li><li><a href="#shortcuts">Shortcuts</a></li><li><a href="#files-and-folders">Files and folders</a></li><li><a href="#ai-and-privacy">AI and privacy</a></li><li><a href="#updates-and-uninstalling">Updates and uninstalling</a></li></ul></aside>
+</div>
+<footer class="site">CaptureBar Help for version 1.0.3 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest/download/CaptureBar.dmg">Download CaptureBar</a> · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Release notes</a><br>These pages load nothing from other servers: no cookies, no tracking.</footer>
+</body>
+</html>

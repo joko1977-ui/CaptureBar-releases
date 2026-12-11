@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capturing – CaptureBar Help</title>
+<meta name="description" content="The six capture modes, timer and options, file names and formats, what happens after each capture – effect, thumbnail, counter – and where the pictures go.">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="de" href="../de/capture.html">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Back", "next": "Next", "again": "Start again", "allSteps": "All steps", "hideSteps": "Hide list", "progress": "%1 of %2 done", "cancelled": "Cancelled – nothing captured.", "captured": "Captured: %1 × %2 pixels", "shots": "Pictures: %1", "nothing": "Nothing found."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Contents of the help" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureBar</b> <span>Help</span></a>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Search the help …" aria-label="Search the help …" data-index="../assets/search-en.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Light or dark" title="Light or dark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../de/capture.html" hreflang="de" lang="de" data-lang="de">Deutsch</a>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Contents of the help">
+    <h2>Start</h2><ul><li><a href="index.html">Overview</a></li><li><a href="getting-started.html">Getting started</a></li><li><a href="tours.html">Guided tours</a></li></ul><h2>Tutorials</h2><ul><li><a href="first-series.html">Your first series</a></li><li><a href="choose-area.html">Choosing an area <span class="badge new">New</span></a></li><li><a href="fixed-area.html">Fixed area</a></li><li><a href="switch-profiles.html">Switching customers</a></li><li><a href="mark-up.html">Marking up and redacting</a></li><li><a href="find-again.html">Finding screenshots again</a></li><li><a href="record-video.html">Recording a video</a></li><li><a href="mac-keys.html">Using the Mac&#x27;s keys <span class="badge new">New</span></a></li></ul><h2>Features</h2><ul><li><a href="capture.html" aria-current="page">Capturing</a></li><li><a href="bar.html">The bar</a></li><li><a href="profiles-series.html">Profiles and series</a></li><li><a href="ai-metadata.html">AI and metadata</a></li><li><a href="settings.html">Settings</a></li></ul><h2>Reference</h2><ul><li><a href="pro.html">Free and Pro <span class="badge new">New</span></a></li><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="faq.html">FAQ</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+
+<span class="eyebrow">Feature</span>
+<h1>Capturing</h1>
+<p class="lead">One click on the bar or one shortcut – in whatever app you are in. The bar never takes the focus, and the picture is saved and named before you look back.</p>
+
+<h2 id="the-six-capture-modes">The six capture modes<a class="anchor" href="#the-six-capture-modes" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>Button</th><th>Shortcut</th><th>What is captured</th></tr></thead>
+  <tbody>
+    <tr><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2" stroke-dasharray="3 2.4"/></svg> Area</td><td><span data-std><kbd>ctrl+shift+1</kbd></span><span data-mac><kbd>⇧⌘4</kbd></span></td><td>A frame you drag with the mouse – with a crosshair and sizes in pixels. See <a href="choose-area.html">Choosing an area</a>.</td></tr>
+    <tr><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 8h6l-1 4h-4zM12 12v4"/></svg> Fixed area</td><td><span data-std><kbd>ctrl+shift+2</kbd></span><span data-mac><kbd>⇧⌘5</kbd></span></td><td>Always the same frame, instantly, without any focus change. Right-click: draw it again. See <a href="fixed-area.html">Fixed area</a>.</td></tr>
+    <tr><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 9h18M6 7h.01M8.5 7h.01"/></svg> Window</td><td><kbd>ctrl+shift+3</kbd></td><td>A window you click – with or without its shadow. A camera shows which one.</td></tr>
+    <tr><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 20h6M12 16v4"/></svg> Screen</td><td><span data-std><kbd>ctrl+shift+4</kbd></span><span data-mac><kbd>⇧⌘3</kbd></span></td><td>The screen under the mouse – or always the main screen.</td></tr>
+    <tr><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4H5a1 1 0 0 0-1 1v2M17 4h2a1 1 0 0 1 1 1v2M7 20H5a1 1 0 0 1-1-1v-2M17 20h2a1 1 0 0 0 1-1v-2M8 9h8M8 12h8M8 15h5"/></svg> Text</td><td><kbd>ctrl+shift+6</kbd></td><td>Drag a frame: the recognized text goes to the clipboard. No picture is saved.</td></tr>
+    <tr><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg> Video</td><td><kbd>ctrl+shift+5</kbd></td><td>The whole screen or the fixed area; press again to stop. See <a href="record-video.html">Recording a video</a>.</td></tr>
+  </tbody>
+</table></div>
+<p>With the <a href="mac-keys.html">Mac's keys</a> you get two more: <kbd>⌃⇧⌘3</kbd> puts the screen, <kbd>⌃⇧⌘4</kbd> an area onto the clipboard only, without a file.</p>
+<p>For area, window and text, <kbd>Esc</kbd> or a right-click always cancels.</p>
+
+<h2 id="timer-and-options">Timer and options<a class="anchor" href="#timer-and-options" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>These settings belong to the profile: <span class="path">Settings › Profiles › ⓘ › Capturing</span>.</p>
+<figure><img src="../assets/img/en/profile-capture.png" alt="A profile's page, tab “Capturing”: timer, screen, mouse pointer, window shadow, clipboard" width="720" height="560" loading="lazy"></figure>
+<div class="table-wrap"><table>
+  <thead><tr><th>Setting</th><th>Default</th><th>What it does</th></tr></thead>
+  <tbody>
+    <tr><td>Timer</td><td>Off</td><td>3, 5 or 10 seconds. The status light on the bar counts down; click it to cancel.</td></tr>
+    <tr><td>“Screen” takes</td><td>The screen under the mouse</td><td>Or always the main screen</td></tr>
+    <tr><td>Show mouse pointer</td><td>off</td><td>The pointer is in the picture</td></tr>
+    <tr><td>Window shadow</td><td>on</td><td>“Window” keeps macOS's soft shadow</td></tr>
+    <tr><td>Also copy to the clipboard</td><td>off</td><td>Every picture is also ready to paste</td></tr>
+    <tr><td>Open the markup editor after each picture</td><td>off</td><td>For guides: add arrows and steps right away</td></tr>
+  </tbody>
+</table></div>
+<p>The <b>shutter sound</b> applies to all profiles: under <span class="path">Settings › General › Sound</span> and in the menu bar icon – quick to mute before a meeting.</p>
+
+<h2 id="file-names-and-formats">File names and formats<a class="anchor" href="#file-names-and-formats" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Under <span class="path">Settings › Profiles › ⓘ › File names</span>: what the name <b>begins with</b> (for a new profile, its name), what it is <b>followed by</b>, and the <b>format</b>. An example shows at once what the next picture will be called.</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Followed by</th><th>Example</th></tr></thead>
+  <tbody>
+    <tr><td>Date and time (default)</td><td><code>Acme 2026-11-23 at 09.41.07.png</code></td></tr>
+    <tr><td>Running number</td><td><code>Acme 001.png</code>, <code>Acme 002.png</code> …</td></tr>
+  </tbody>
+</table></div>
+<p>Numbers never come back: if <code>Acme 007.png</code> is in the Trash, the next picture is still <code>Acme 008.png</code>. Files are never overwritten. With Apple Intelligence a short title can be added, e.g. <code>Acme 014 – Login error in Safari.png</code> – see <a href="ai-metadata.html">AI and metadata</a>.</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Format</th><th>Good for</th></tr></thead>
+  <tbody>
+    <tr><td>PNG (default)</td><td>Exact pixels, best for screens and text</td></tr>
+    <tr><td>JPEG</td><td>Small files; slightly blurred edges on text</td></tr>
+    <tr><td>HEIC</td><td>Very small files in high quality</td></tr>
+    <tr><td>TIFF</td><td>Exact pixels, large files</td></tr>
+    <tr><td>PDF</td><td>One page per picture, easy to print or send</td></tr>
+  </tbody>
+</table></div>
+<p>Pictures are saved at full Retina resolution.</p>
+
+<h2 id="after-each-capture">After each capture<a class="anchor" href="#after-each-capture" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>Capture effect:</b> the picture flashes and flies into the counter.</li>
+  <li><b>Floating thumbnail:</b> to drag into Mail, Slack or the Finder, with buttons to mark up, show, copy and throw away. It disappears after 6 seconds.</li>
+  <li><b>The counter</b> counts up, and the bar's edge flashes green for a moment.</li>
+</ul>
+<p>The effect and the thumbnail can be switched off under <span class="path">Settings › Bar › After each capture</span>.</p>
+<div class="tour" data-title="Tour: The thumbnail">
+  <div class="tour-stage"><img src="../assets/img/thumbnail.png" alt="The thumbnail after a capture, with buttons along the top" width="252" height="170"></div>
+  <ol class="tour-steps">
+    <li data-px="16,16,220,138"><b>Drag</b> – After each capture the picture appears in the corner. Drag it straight into Mail, Slack, a document or the Finder. A click opens it. It disappears by itself after 6 seconds.</li>
+    <li data-px="23,23,22,22"><b>Close</b> – Hides the thumbnail at once. The picture is saved, of course.</li>
+    <li data-px="116,23,22,22"><b>Mark up</b> – Opens the picture for marking up and redacting.</li>
+    <li data-px="146,23,22,22"><b>Show in Finder</b> – Shows the file in its folder.</li>
+    <li data-px="176,23,22,22"><b>Copy</b> – Puts the picture on the clipboard.</li>
+    <li data-px="205,23,22,22"><b>Move to Trash</b> – For the miss: the picture is gone, and so is its entry in the metadata file. Its number is still never used again.</li>
+  </ol>
+</div>
+
+
+<h2 id="the-counter">The counter<a class="anchor" href="#the-counter" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>The number on the bar shows the pictures and videos in the folder the next picture goes to: the running series, else the profile's folder. It is kept per folder – after a restart and when you go back to a series, it shows the same number; a new series starts at 0.</p>
+<ul>
+  <li><b>Click:</b> opens the folder in the Finder.</li>
+  <li><b>Right-click:</b> the last capture – open, show in Finder, copy, mark up or move to the Trash.</li>
+</ul>
+
+<h2 id="where-the-pictures-go">Where the pictures go<a class="anchor" href="#where-the-pictures-go" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Into the active profile's folder – or into the running series' folder. Without profiles of your own that's “Default”, with the folder <code>Pictures/CaptureBar</code>. See <a href="profiles-series.html">Profiles and series</a>.</p>
+<div class="callout"><div><p><b>Nothing gets lost.</b> If a folder can't be used right now – a drive that isn't connected, a cloud folder that is offline, no permission –, the picture goes to <span class="path">Pictures › CaptureBar › Not filed</span>. A red message says why and where.</p></div></div>
+
+<h2 id="recent-captures">Recent captures<a class="anchor" href="#recent-captures" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Under <span class="path">Settings › Capture › Recent captures</span> you find the newest pictures with a preview; they can be marked up from there too. The same page lets you capture right away (<b>Capture now</b>), change the folder and start a series.</p>
+<figure><img src="../assets/img/en/settings-capture.png" alt="Settings › Capture: Capture now, folder, series, fixed area and recent captures" width="720" height="560" loading="lazy"></figure>
+
+    </article>
+    <nav class="pager" aria-label="More pages"><a class="prev" href="mac-keys.html"><small>Previous</small><b>Using the Mac&#x27;s keys</b></a><a class="next" href="bar.html"><small>Next</small><b>The bar</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#the-six-capture-modes">The six capture modes</a></li><li><a href="#timer-and-options">Timer and options</a></li><li><a href="#file-names-and-formats">File names and formats</a></li><li><a href="#after-each-capture">After each capture</a></li><li><a href="#the-counter">The counter</a></li><li><a href="#where-the-pictures-go">Where the pictures go</a></li><li><a href="#recent-captures">Recent captures</a></li></ul></aside>
+</div>
+<footer class="site">CaptureBar Help for version 1.0.3 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest/download/CaptureBar.dmg">Download CaptureBar</a> · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Release notes</a><br>These pages load nothing from other servers: no cookies, no tracking.</footer>
+</body>
+</html>

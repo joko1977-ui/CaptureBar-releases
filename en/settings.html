@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings – CaptureBar Help</title>
+<meta name="description" content="All settings pages at a glance – Capture, Profiles, General, Bar, Looks, Shortcuts, About &amp; Help – and which of them apply per profile.">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="de" href="../de/settings.html">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Back", "next": "Next", "again": "Start again", "allSteps": "All steps", "hideSteps": "Hide list", "progress": "%1 of %2 done", "cancelled": "Cancelled – nothing captured.", "captured": "Captured: %1 × %2 pixels", "shots": "Pictures: %1", "nothing": "Nothing found."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Contents of the help" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureBar</b> <span>Help</span></a>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Search the help …" aria-label="Search the help …" data-index="../assets/search-en.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Light or dark" title="Light or dark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../de/settings.html" hreflang="de" lang="de" data-lang="de">Deutsch</a>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Contents of the help">
+    <h2>Start</h2><ul><li><a href="index.html">Overview</a></li><li><a href="getting-started.html">Getting started</a></li><li><a href="tours.html">Guided tours</a></li></ul><h2>Tutorials</h2><ul><li><a href="first-series.html">Your first series</a></li><li><a href="choose-area.html">Choosing an area <span class="badge new">New</span></a></li><li><a href="fixed-area.html">Fixed area</a></li><li><a href="switch-profiles.html">Switching customers</a></li><li><a href="mark-up.html">Marking up and redacting</a></li><li><a href="find-again.html">Finding screenshots again</a></li><li><a href="record-video.html">Recording a video</a></li><li><a href="mac-keys.html">Using the Mac&#x27;s keys <span class="badge new">New</span></a></li></ul><h2>Features</h2><ul><li><a href="capture.html">Capturing</a></li><li><a href="bar.html">The bar</a></li><li><a href="profiles-series.html">Profiles and series</a></li><li><a href="ai-metadata.html">AI and metadata</a></li><li><a href="settings.html" aria-current="page">Settings</a></li></ul><h2>Reference</h2><ul><li><a href="pro.html">Free and Pro <span class="badge new">New</span></a></li><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="faq.html">FAQ</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+
+<span class="eyebrow">Feature</span>
+<h1>Settings</h1>
+<p class="lead">The gear on the bar opens Settings; a second click or <kbd>Esc</kbd> closes them. The menu bar icon has <b>Settings …</b> too. The window opens on the bar's screen.</p>
+
+<div class="callout"><div><p><b>Per profile or for all?</b> Folder, file names, format, timer, pointer, video and AI belong to the <b>profile</b> – you find them under <span class="path">Profiles › ⓘ</span>. The bar, looks, shortcuts, language and sound apply to <b>all</b>.</p></div></div>
+
+<div class="tour" data-title="Tour: The settings">
+  <div class="tour-stage"><img src="../assets/img/en/settings-capture.png" alt="CaptureBar's settings window on the Capture page" width="720" height="560"></div>
+  <ol class="tour-steps">
+    <li data-px="18,52,195,32"><b>Capture</b> – The most important page: capture from here, see where the pictures go, and start series. Open the settings with the gear on the bar or from the menu bar icon.</li>
+    <li data-px="243,78,457,194"><b>Capture now</b> – All six capture modes as big buttons, with their shortcut below. The window steps aside while capturing and is never in the picture.</li>
+    <li data-px="243,340,457,150"><b>Folder</b> – Which profile is active and where its pictures go. “Change …” picks another folder, “Show in Finder” opens it.</li>
+    <li data-px="243,512,457,48"><b>Series</b> – Below, you start and end series, see the running one and choose earlier ones again. Further down: the fixed area and the recent captures. Timer, pointer and format are set by each profile.</li>
+    <li data-px="18,84,195,32"><b>Profiles</b> – One profile per customer or project, each with its own folder, file names, series and AI settings. ⓘ opens a profile's page.</li>
+    <li data-px="18,130,195,32"><b>General</b> – Language, open at login, the shutter sound and the permission to record the screen.</li>
+    <li data-px="18,175,195,32"><b>Bar</b> – The bar's edge, position and screen, its size (75–150 %), which buttons it shows, the name field for new series and what happens after each capture (effect, thumbnail).</li>
+    <li data-px="18,207,195,32"><b>Looks</b> – Six looks for the bar: Standard, Liquid Glass, Paper, Terminal, Synthwave and Alien, with a preview.</li>
+    <li data-px="18,238,195,32"><b>Shortcuts</b> – Every shortcut can be changed. If you like, CaptureBar also takes over the Mac's screenshot keys here (⇧⌘3, ⇧⌘4, ⇧⌘5, ⌃⇧⌘3, ⌃⇧⌘4).</li>
+    <li data-px="18,284,195,32"><b>About &amp; Help</b> – The version, a short guide, the update check and the way to this help.</li>
+  </ol>
+</div>
+
+
+<h2 id="capture">Capture<a class="anchor" href="#capture" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>The page for every day:</p>
+<ul>
+  <li><b>Capture now:</b> the six capture modes as buttons.</li>
+  <li><b>Folder:</b> where the active profile's pictures go, with <b>Change …</b>.</li>
+  <li><b>Series:</b> the running series, a field for a new one's name, <b>Series in a folder …</b> and earlier series.</li>
+  <li><b>Fixed area:</b> the current frame, with <b>Draw the fixed area …</b>.</li>
+  <li><b>Recent captures</b> with a preview.</li>
+</ul>
+
+<h2 id="profiles">Profiles<a class="anchor" href="#profiles" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>The list of your profiles, each with a switch and ⓘ for its own page (General, File names, Capturing, Video, AI &amp; metadata). See <a href="profiles-series.html">Profiles and series</a>.</p>
+
+<h2 id="general">General<a class="anchor" href="#general" aria-hidden="true" tabindex="-1">#</a></h2>
+<figure><img src="../assets/img/en/settings-general.png" alt="Settings › General: language, open at login, sound and permission" width="720" height="560" loading="lazy"></figure>
+<ul>
+  <li><b>Language:</b> Like macOS, English or German. The new language is used after a restart – <b>Restart now</b> does that.</li>
+  <li><b>Open at login.</b> If macOS wants a confirmation, <b>Open Login Items …</b> takes you there.</li>
+  <li><b>Sound:</b> the shutter sound, for all profiles.</li>
+  <li><b>Permission:</b> whether screen recording is allowed, with a button to <span class="path">Privacy &amp; Security</span>.</li>
+</ul>
+
+<h2 id="bar">Bar<a class="anchor" href="#bar" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Where the bar sits (edge, position, screen), its <a href="bar.html#size">size</a>, which buttons it shows, how long the field for a new series waits, and what happens after each capture (capture effect, thumbnail). See <a href="bar.html">The bar</a>.</p>
+
+<h2 id="looks">Looks<a class="anchor" href="#looks" aria-hidden="true" tabindex="-1">#</a></h2>
+<figure><img src="../assets/img/en/settings-looks.png" alt="Settings › Looks: six looks for the bar with a preview" width="720" height="560" loading="lazy"></figure>
+<p>Six looks for the bar: Standard, Liquid Glass, Paper, Terminal, Synthwave and Alien – with a preview of your bar. The windows keep following macOS's light or dark mode.</p>
+
+<h2 id="shortcuts">Shortcuts<a class="anchor" href="#shortcuts" aria-hidden="true" tabindex="-1">#</a></h2>
+<figure><img src="../assets/img/en/settings-shortcuts.png" alt="Settings › Shortcuts: all shortcuts and the Mac's screenshot keys" width="720" height="560" loading="lazy"></figure>
+<ul>
+  <li><b>Change one:</b> click a shortcut and press the new key combination. <kbd>Esc</kbd> cancels, <kbd>⌫</kbd> removes the shortcut. Combinations need ctrl, option or cmd, plus a letter, a digit or F1–F12.</li>
+  <li><b>Taken?</b> If another app already holds the combination, CaptureBar says so – at start, here and in the bar's tooltip.</li>
+  <li><b>The Mac's screenshot keys:</b> see <a href="mac-keys.html">Using the Mac's screenshot keys</a>.</li>
+  <li><b>Restore standard shortcuts</b> sets everything back to ctrl+shift.</li>
+</ul>
+<p>All shortcuts at a glance: <a href="shortcuts.html">Shortcuts</a>.</p>
+
+<h2 id="about-help">About &amp; Help<a class="anchor" href="#about-help" aria-hidden="true" tabindex="-1">#</a></h2>
+<figure><img src="../assets/img/en/settings-about.png" alt="Settings › About &amp; Help: version, how it works and updates" width="720" height="560" loading="lazy"></figure>
+<ul>
+  <li>The version and a short “How it works”.</li>
+  <li><b>Updates:</b> <b>Check for updates once a day</b> (off at first) or <b>Check now</b>. When there is a new version, <b>Download CaptureBar … and open it</b> fetches it; then you drag CaptureBar into Applications as the first time and start it again.</li>
+  <li><b>Downloads and release notes</b> lead to the page with all versions.</li>
+</ul>
+
+    </article>
+    <nav class="pager" aria-label="More pages"><a class="prev" href="ai-metadata.html"><small>Previous</small><b>AI and metadata</b></a><a class="next" href="pro.html"><small>Next</small><b>Free and Pro</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#capture">Capture</a></li><li><a href="#profiles">Profiles</a></li><li><a href="#general">General</a></li><li><a href="#bar">Bar</a></li><li><a href="#looks">Looks</a></li><li><a href="#shortcuts">Shortcuts</a></li><li><a href="#about-help">About &amp; Help</a></li></ul></aside>
+</div>
+<footer class="site">CaptureBar Help for version 1.0.3 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest/download/CaptureBar.dmg">Download CaptureBar</a> · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Release notes</a><br>These pages load nothing from other servers: no cookies, no tracking.</footer>
+</body>
+</html>

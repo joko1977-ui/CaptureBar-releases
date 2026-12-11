@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Die erste Serie: ein Ticket dokumentieren – CaptureBar-Hilfe</title>
+<meta name="description" content="Profil wählen, eine benannte Serie starten, Bild für Bild aufnehmen und alles in einem eigenen Ordner wiederfinden.">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="en" href="../en/first-series.html">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Zurück", "next": "Weiter", "again": "Von vorn", "allSteps": "Alle Schritte", "hideSteps": "Liste ausblenden", "progress": "%1 von %2 erledigt", "cancelled": "Abgebrochen – nichts aufgenommen.", "captured": "Aufgenommen: %1 × %2 Pixel", "shots": "Bilder: %1", "nothing": "Nichts gefunden."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Zum Inhalt springen</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Inhalt der Hilfe" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureBar</b> <span>Hilfe</span></a>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Hilfe durchsuchen …" aria-label="Hilfe durchsuchen …" data-index="../assets/search-de.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Hell oder dunkel" title="Hell oder dunkel"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../en/first-series.html" hreflang="en" lang="en" data-lang="en">English</a>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Inhalt der Hilfe">
+    <h2>Start</h2><ul><li><a href="index.html">Übersicht</a></li><li><a href="getting-started.html">Erste Schritte</a></li><li><a href="tours.html">Geführte Touren</a></li></ul><h2>Anleitungen</h2><ul><li><a href="first-series.html" aria-current="page">Die erste Serie</a></li><li><a href="choose-area.html">Bereich wählen <span class="badge new">Neu</span></a></li><li><a href="fixed-area.html">Fester Bereich</a></li><li><a href="switch-profiles.html">Zwischen Kunden wechseln</a></li><li><a href="mark-up.html">Markieren und schwärzen</a></li><li><a href="find-again.html">Screenshots wiederfinden</a></li><li><a href="record-video.html">Video aufnehmen</a></li><li><a href="mac-keys.html">Die Mac-Tasten verwenden <span class="badge new">Neu</span></a></li></ul><h2>Funktionen</h2><ul><li><a href="capture.html">Aufnehmen</a></li><li><a href="bar.html">Die Leiste</a></li><li><a href="profiles-series.html">Profile und Serien</a></li><li><a href="ai-metadata.html">KI und Metadaten</a></li><li><a href="settings.html">Einstellungen</a></li></ul><h2>Nachschlagen</h2><ul><li><a href="pro.html">Free und Pro <span class="badge new">Neu</span></a></li><li><a href="shortcuts.html">Tastenkürzel</a></li><li><a href="faq.html">Häufige Fragen</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+
+<span class="eyebrow">Anleitung · 3 Minuten</span>
+<h1>Die erste Serie: ein Ticket dokumentieren</h1>
+<p class="lead">Eine Serie legt die nächsten Bilder in ihren eigenen Ordner, bis du sie beendest. Ideal für ein Ticket, einen Testlauf oder eine Anleitung – hinterher liegt alles beisammen, durchnummeriert und beschrieben.</p>
+
+<div class="summary">
+  <div><b>Beispiel</b>Ticket 4711 beim Kunden Acme</div>
+  <div><b>Ergebnis</b><code>Acme/Ticket 4711/</code> mit allen Bildern</div>
+  <div><b>Du brauchst</b>ein Profil (optional)</div>
+</div>
+
+<ol class="steps">
+  <li>
+    <h3 id="das-richtige-profil-waehlen">Das richtige Profil wählen<a class="anchor" href="#das-richtige-profil-waehlen" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Drück <kbd>ctrl+shift+7</kbd> oder klick auf das Profil-Abzeichen in der Leiste und wähl <b>Acme</b>. Eine Meldung neben der Leiste bestätigt den Ordner, die laufende Serie und ob die KI an ist. Ohne Profile geht alles in „Standard“ – das ist auch in Ordnung.</p>
+  </li>
+  <li>
+    <h3 id="eine-neue-serie-starten">Eine neue Serie starten<a class="anchor" href="#eine-neue-serie-starten" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Klick in der Leiste auf den <b>Serien-Knopf</b> (Ordner mit Plus) und wähl <b>Neue Serie …</b>. Neben der Leiste öffnet sich ein Feld – dein Programm bleibt dabei vorne.</p>
+    <figure><img src="../assets/img/de/series-prompt-named.png" alt="Das Feld „Neue Serie“ mit dem Namen „Ticket 4711“" width="338" height="156"></figure>
+    <p>Tipp <b>Ticket 4711</b> und drück <kbd>Return</kbd>. Die Serie läuft; der Zähler in der Leiste springt auf 0.</p>
+  </li>
+  <li>
+    <h3 id="aufnehmen-ohne-nachzudenken">Aufnehmen, ohne nachzudenken<a class="anchor" href="#aufnehmen-ohne-nachzudenken" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Klick dich durch dein Ticket und nimm auf, was wichtig ist: <b>Bereich</b> <span data-std><kbd>ctrl+shift+1</kbd></span><span data-mac><kbd>⇧⌘4</kbd></span>, <b>Fenster</b> <kbd>ctrl+shift+3</kbd> oder <b>Bildschirm</b> <span data-std><kbd>ctrl+shift+4</kbd></span><span data-mac><kbd>⇧⌘3</kbd></span>. Immer an dieselbe Stelle? Dann nimm den <a href="fixed-area.html">festen Bereich</a> – eine Taste, kein Ziehen.</p>
+    <p>Jedes Bild landet sofort im Ordner der Serie, z. B. <code>Acme 001.png</code>, <code>Acme 002.png</code> … Der Zähler zählt mit.</p>
+    <p>Durchnummeriert wird mit <b>Fortlaufende Nummer</b> auf der Seite des Profils unter <b>Dateinamen</b>. Sonst heißen die Bilder mit Datum und Uhrzeit, z. B. <code>Acme 2026-11-23 um 09.41.07.png</code>.</p>
+  </li>
+  <li>
+    <h3 id="einen-fehlschuss-wegwerfen">Einen Fehlschuss wegwerfen<a class="anchor" href="#einen-fehlschuss-wegwerfen" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Im Vorschaubild unten rechts auf den Papierkorb klicken – oder Rechtsklick auf den Zähler › <b>In den Papierkorb</b>. Die Nummer wird nicht noch einmal vergeben, damit nie zwei Bilder gleich heißen.</p>
+  </li>
+  <li>
+    <h3 id="ergebnis-ansehen">Ergebnis ansehen<a class="anchor" href="#ergebnis-ansehen" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Klick auf den <b>Zähler</b>: der Finder öffnet den Ordner der Serie. Darin liegen die Bilder und die Metadaten-Datei <code>CaptureBar_Ticket 4711.json</code> mit Zeit, App, Fenster und dem erkannten Text jedes Bildes.</p>
+  </li>
+  <li>
+    <h3 id="serie-beenden-oder-spaeter-weitermachen">Serie beenden – oder später weitermachen<a class="anchor" href="#serie-beenden-oder-spaeter-weitermachen" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Im Menü des Serien-Knopfs oder unter <span class="path">Einstellungen › Aufnehmen › Serie</span> auf <b>Serie beenden</b>. Die Bilder gehen dann wieder in den Ordner des Profils.</p>
+    <p>Morgen geht es weiter? Im selben Menü steht „Ticket 4711“ unter den früheren Serien. Ein Klick, und die nächsten Bilder kommen wieder dorthin – mit der nächsten Nummer.</p>
+  </li>
+</ol>
+
+<h2 id="gut-zu-wissen">Gut zu wissen<a class="anchor" href="#gut-zu-wissen" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>Ohne Namen:</b> Drückst du nichts, startet die Serie nach 10 Sekunden ohne Namen, in einem Ordner mit Datum und Uhrzeit, z. B. <code>Serie 2026-11-23 09.41</code>. Die Wartezeit stellst du unter <span class="path">Einstellungen › Leiste › Neue Serie aus der Leiste</span> ein – oder schaltest das Feld ganz aus.</li>
+  <li><b><kbd>Esc</kbd> im Namensfeld</b> startet keine Serie.</li>
+  <li><b>Gleicher Name, neuer Ordner:</b> Gibt es schon einen Ordner „Ticket 4711“ mit Bildern, bekommt die neue Serie „Ticket 4711 (2)“. Zwei Serien mischen sich nie.</li>
+  <li><b>Direkt in einen vorhandenen Ordner:</b> „Serie in einem Ordner …“ macht jeden Ordner zur laufenden Serie, auch einen auf einem Netzlaufwerk.</li>
+  <li><b>Jedes Profil hat seine eigenen Serien.</b> Wechselst du zurück zu Acme, bist du wieder in „Ticket 4711“ – genau dort, wo du aufgehört hast.</li>
+</ul>
+<p>Mehr dazu unter <a href="profiles-series.html">Profile und Serien</a>.</p>
+
+    </article>
+    <nav class="pager" aria-label="Weitere Seiten"><a class="prev" href="tours.html"><small>Zurück</small><b>Geführte Touren</b></a><a class="next" href="choose-area.html"><small>Weiter</small><b>Einen Bereich wählen wie mit ⇧⌘4</b></a></nav>
+  </main>
+  <aside class="toc" aria-hidden="true"></aside>
+</div>
+<footer class="site">CaptureBar-Hilfe für Version 1.0.3 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest/download/CaptureBar.dmg">CaptureBar laden</a> · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Versionshinweise</a><br>Diese Seiten laden nichts von anderen Servern: keine Cookies, kein Tracking.</footer>
+</body>
+</html>

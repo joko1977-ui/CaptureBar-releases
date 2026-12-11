@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screenshots wiederfinden – CaptureBar-Hilfe</title>
+<meta name="description" content="Mit ctrl+shift+8 nach dem suchen, was auf dem Bild stand – Text, KI-Titel, App, Fenster, Namen –, filtern und das Bild direkt weiterverwenden.">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="en" href="../en/find-again.html">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Zurück", "next": "Weiter", "again": "Von vorn", "allSteps": "Alle Schritte", "hideSteps": "Liste ausblenden", "progress": "%1 von %2 erledigt", "cancelled": "Abgebrochen – nichts aufgenommen.", "captured": "Aufgenommen: %1 × %2 Pixel", "shots": "Bilder: %1", "nothing": "Nichts gefunden."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Zum Inhalt springen</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Inhalt der Hilfe" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureBar</b> <span>Hilfe</span></a>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Hilfe durchsuchen …" aria-label="Hilfe durchsuchen …" data-index="../assets/search-de.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Hell oder dunkel" title="Hell oder dunkel"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../en/find-again.html" hreflang="en" lang="en" data-lang="en">English</a>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Inhalt der Hilfe">
+    <h2>Start</h2><ul><li><a href="index.html">Übersicht</a></li><li><a href="getting-started.html">Erste Schritte</a></li><li><a href="tours.html">Geführte Touren</a></li></ul><h2>Anleitungen</h2><ul><li><a href="first-series.html">Die erste Serie</a></li><li><a href="choose-area.html">Bereich wählen <span class="badge new">Neu</span></a></li><li><a href="fixed-area.html">Fester Bereich</a></li><li><a href="switch-profiles.html">Zwischen Kunden wechseln</a></li><li><a href="mark-up.html">Markieren und schwärzen</a></li><li><a href="find-again.html" aria-current="page">Screenshots wiederfinden</a></li><li><a href="record-video.html">Video aufnehmen</a></li><li><a href="mac-keys.html">Die Mac-Tasten verwenden <span class="badge new">Neu</span></a></li></ul><h2>Funktionen</h2><ul><li><a href="capture.html">Aufnehmen</a></li><li><a href="bar.html">Die Leiste</a></li><li><a href="profiles-series.html">Profile und Serien</a></li><li><a href="ai-metadata.html">KI und Metadaten</a></li><li><a href="settings.html">Einstellungen</a></li></ul><h2>Nachschlagen</h2><ul><li><a href="pro.html">Free und Pro <span class="badge new">Neu</span></a></li><li><a href="shortcuts.html">Tastenkürzel</a></li><li><a href="faq.html">Häufige Fragen</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+
+<span class="eyebrow">Anleitung · 1 Minute</span>
+<h1>Screenshots wiederfinden</h1>
+<p class="lead">„Da war doch diese Fehlermeldung, letzte Woche, bei Acme …“ Statt durch Ordner zu blättern, suchst du nach dem, was auf dem Bild stand – über alle Profile hinweg.</p>
+
+<ol class="steps">
+  <li>
+    <h3 id="die-suche-oeffnen">Die Suche öffnen<a class="anchor" href="#die-suche-oeffnen" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Drück <kbd>ctrl+shift+8</kbd>, klick in der Leiste auf die <b>Lupe</b> oder wähl im Symbol in der Menüleiste <b>Bildschirmfotos durchsuchen …</b>.</p>
+  </li>
+  <li>
+    <h3 id="tippen-was-du-noch-weisst">Tippen, was du noch weißt<a class="anchor" href="#tippen-was-du-noch-weisst" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Zum Beispiel <b>passwort abgelaufen</b>. Gesucht wird schon beim Tippen. Jedes Wort muss irgendwo vorkommen – im erkannten Text, im KI-Titel, in der Beschreibung, bei den Stichwörtern und Namen, bei App und Fenster, Profil, Serie oder Dateiname.</p>
+    <p>Groß und klein, Akzente sowie ä/ae und ß/ss sind egal: <b>strasse</b> findet auch „Straße“.</p>
+  </li>
+  <li>
+    <h3 id="eingrenzen">Eingrenzen<a class="anchor" href="#eingrenzen" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Mit den Filtern darunter: <b>Profil</b>, <b>Datum</b> (heute, letzte 7 oder 30 Tage), <b>Art</b> (Bilder oder Videos) und <b>Kategorie</b>, z. B. „Fehlermeldung“ oder „Rechnung“. Die Kategorie gibt es nur für Bilder, die Apple Intelligence eingeordnet hat.</p>
+  </li>
+  <li>
+    <h3 id="das-bild-verwenden">Das Bild verwenden<a class="anchor" href="#das-bild-verwenden" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p><b>Doppelklick</b> öffnet es. <b>Ziehen</b> legt es in Mail, Slack, ein Ticket oder den Finder. <b>Rechtsklick</b> zeigt es im Finder, kopiert es, öffnet es zum <a href="mark-up.html">Markieren</a> oder legt es in den Papierkorb.</p>
+  </li>
+</ol>
+
+<h2 id="tour-durch-das-fenster">Tour durch das Fenster<a class="anchor" href="#tour-durch-das-fenster" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="tour" data-title="Tour: Die Suche">
+  <div class="tour-stage"><img src="../assets/img/de/search.png" alt="Das Fenster „Bildschirmfotos durchsuchen“ mit Treffern für „login“" width="940" height="652"></div>
+  <ol class="tour-steps">
+    <li data-px="12,44,916,46"><b>Suchfeld</b> – Gesucht wird beim Tippen. Jedes Wort muss irgendwo vorkommen: im Text des Bildes, im KI-Titel, in der Beschreibung, bei den Namen, der App, dem Fenster, dem Profil, der Serie oder im Dateinamen. Groß und klein, Akzente sowie ä/ae und ß/ss spielen keine Rolle.</li>
+    <li data-px="12,97,654,28"><b>Filter</b> – Profil, Zeitraum (heute, 7 oder 30 Tage), Bilder oder Videos und die KI-Kategorie, z. B. „Fehlermeldung“ oder „Rechnung“.</li>
+    <li data-px="12,130,164,20"><b>Wie viel durchsucht wird</b> – Alle Bilder und Videos der Profile; wie viele davon Text haben.</li>
+    <li data-px="8,174,462,218"><b>Treffer</b> – Die besten zuerst: ein Wort im Titel oder Dateinamen zählt mehr als eines im Text. Doppelklick öffnet, Ziehen legt das Bild in Mail, Slack oder den Finder, Rechtsklick zeigt, kopiert, markiert oder löscht.</li>
+    <li data-px="8,402,232,214"><b>Ähnlich formuliert</b> – Bilder, die mit anderen Worten dasselbe meinen: „anmelden problem“ findet auch „Login error in Safari“. Das rechnet Apples Sprachmodell auf dem Mac, nichts wird gesendet.</li>
+  </ol>
+</div>
+
+
+<h2 id="was-gefunden-wird">Was gefunden wird<a class="anchor" href="#was-gefunden-wird" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>Die besten Treffer zuerst.</b> Ein Wort im Titel oder Dateinamen zählt mehr als eines bei den Stichwörtern oder Namen, und das mehr als eines im Text. Bei Gleichstand kommt das neueste Bild zuerst.</li>
+  <li><b>Ähnlich formuliert.</b> Unter den Treffern stehen Bilder, die dasselbe mit anderen Worten meinen: „anmelden problem“ findet auch „Login error in Safari“. Das rechnen Apples Sprachmodelle auf dem Mac; nichts wird gespeichert oder gesendet.</li>
+  <li><b>Auch ohne KI.</b> Die Suche liest die <a href="ai-metadata.html">Metadaten-Dateien</a> und die Dateinamen. Bilder ohne Eintrag – ein Profil ohne Metadaten-Datei oder ältere Bilder – findet sie über Name, Ordner, Profil und Datum.</li>
+</ul>
+
+<div class="callout tip"><div><p><b>Je mehr Text, desto besser die Suche.</b> Die Texterkennung läuft für jedes Bild, sobald die Metadaten-Datei an ist (Standard). Mit Apple Intelligence kommen Titel, Beschreibung, Kategorie, Stichwörter und Namen dazu – siehe <a href="ai-metadata.html">KI und Metadaten</a>.</p></div></div>
+
+<h2 id="aufgeraeumte-metadaten">Aufgeräumte Metadaten<a class="anchor" href="#aufgeraeumte-metadaten" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Hast du ein Bild im Finder verschoben, umbenannt oder gelöscht, merkt das die Suche. Sie entfernt den verwaisten Eintrag aus der Metadaten-Datei und sagt es: „3 Einträge von Bildern entfernt, die es nicht mehr gibt.“</p>
+
+<h2 id="wenn-etwas-nicht-passt">Wenn etwas nicht passt<a class="anchor" href="#wenn-etwas-nicht-passt" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>„Suche nach Bedeutung ist auf diesem Mac nicht verfügbar.“</b> Dann gibt es nur die normalen Treffer, ohne „Ähnlich formuliert“. Die Wortsuche funktioniert trotzdem.</li>
+  <li><b>Ein Bild fehlt:</b> Liegt es in einem Ordner, der zu keinem Profil gehört? Die Suche schaut in die Ordner der Profile und ihrer Serien.</li>
+</ul>
+
+    </article>
+    <nav class="pager" aria-label="Weitere Seiten"><a class="prev" href="mark-up.html"><small>Zurück</small><b>Markieren und schwärzen</b></a><a class="next" href="record-video.html"><small>Weiter</small><b>Video aufnehmen</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="Auf dieser Seite"><h2>Auf dieser Seite</h2><ul><li><a href="#tour-durch-das-fenster">Tour durch das Fenster</a></li><li><a href="#was-gefunden-wird">Was gefunden wird</a></li><li><a href="#aufgeraeumte-metadaten">Aufgeräumte Metadaten</a></li><li><a href="#wenn-etwas-nicht-passt">Wenn etwas nicht passt</a></li></ul></aside>
+</div>
+<footer class="site">CaptureBar-Hilfe für Version 1.0.3 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest/download/CaptureBar.dmg">CaptureBar laden</a> · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Versionshinweise</a><br>Diese Seiten laden nichts von anderen Servern: keine Cookies, kein Tracking.</footer>
+</body>
+</html>

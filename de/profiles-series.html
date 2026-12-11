@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profile und Serien – CaptureBar-Hilfe</title>
+<meta name="description" content="Ein Profil pro Kunde oder Projekt – mit eigenem Ordner, Dateinamen, festem Bereich, Aufnahme-, Video- und KI-Einstellungen. Serien sammeln die nächsten Bilder in einem eigenen Ordner.">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="en" href="../en/profiles-series.html">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Zurück", "next": "Weiter", "again": "Von vorn", "allSteps": "Alle Schritte", "hideSteps": "Liste ausblenden", "progress": "%1 von %2 erledigt", "cancelled": "Abgebrochen – nichts aufgenommen.", "captured": "Aufgenommen: %1 × %2 Pixel", "shots": "Bilder: %1", "nothing": "Nichts gefunden."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Zum Inhalt springen</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Inhalt der Hilfe" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureBar</b> <span>Hilfe</span></a>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Hilfe durchsuchen …" aria-label="Hilfe durchsuchen …" data-index="../assets/search-de.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Hell oder dunkel" title="Hell oder dunkel"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../en/profiles-series.html" hreflang="en" lang="en" data-lang="en">English</a>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Inhalt der Hilfe">
+    <h2>Start</h2><ul><li><a href="index.html">Übersicht</a></li><li><a href="getting-started.html">Erste Schritte</a></li><li><a href="tours.html">Geführte Touren</a></li></ul><h2>Anleitungen</h2><ul><li><a href="first-series.html">Die erste Serie</a></li><li><a href="choose-area.html">Bereich wählen <span class="badge new">Neu</span></a></li><li><a href="fixed-area.html">Fester Bereich</a></li><li><a href="switch-profiles.html">Zwischen Kunden wechseln</a></li><li><a href="mark-up.html">Markieren und schwärzen</a></li><li><a href="find-again.html">Screenshots wiederfinden</a></li><li><a href="record-video.html">Video aufnehmen</a></li><li><a href="mac-keys.html">Die Mac-Tasten verwenden <span class="badge new">Neu</span></a></li></ul><h2>Funktionen</h2><ul><li><a href="capture.html">Aufnehmen</a></li><li><a href="bar.html">Die Leiste</a></li><li><a href="profiles-series.html" aria-current="page">Profile und Serien</a></li><li><a href="ai-metadata.html">KI und Metadaten</a></li><li><a href="settings.html">Einstellungen</a></li></ul><h2>Nachschlagen</h2><ul><li><a href="pro.html">Free und Pro <span class="badge new">Neu</span></a></li><li><a href="shortcuts.html">Tastenkürzel</a></li><li><a href="faq.html">Häufige Fragen</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+
+<span class="eyebrow">Funktion</span>
+<h1>Profile und Serien</h1>
+<p class="lead">Ein <b>Profil</b> steht für einen Kunden oder ein Projekt: wohin die Bilder gehen, wie sie heißen und wie aufgenommen wird. Eine <b>Serie</b> sammelt die nächsten Bilder eines Profils in einem eigenen Ordner – für ein Ticket, einen Testlauf oder eine Anleitung.</p>
+
+<h2 id="profile">Profile<a class="anchor" href="#profile" aria-hidden="true" tabindex="-1">#</a></h2>
+<figure><img src="../assets/img/de/settings-profiles.png" alt="Einstellungen › Profile: eine Liste von Profilen mit je einem Schalter" width="720" height="560" loading="lazy"></figure>
+<ul>
+  <li><b>Anlegen:</b> unter <span class="path">Einstellungen › Profile</span> auf <b>+</b> (Neues Profil …), oder im Profilmenü auf <b>Neues Profil …</b>. Das neue Profil übernimmt die aktuellen Einstellungen und wird aktiv. Sein Ordner liegt im Standard-Ordner – oder du wählst einen eigenen.</li>
+  <li><b>Immer genau eins ist aktiv.</b> Einschalten schaltet die anderen aus; Ausschalten geht zurück zu „Standard“.</li>
+  <li><b>Bearbeiten, ohne zu wechseln:</b> ⓘ oder Doppelklick öffnet die Seite des Profils. So bereitest du das Profil für morgen vor, ohne das von heute zu verlassen.</li>
+  <li><b>Löschen:</b> das Profil in der Liste auswählen und auf <b>−</b> klicken. Ordner und Bilder bleiben, wo sie sind.</li>
+  <li><b>Ohne Profile</b> geht alles in „Standard“ – auch das ist in Ordnung.</li>
+</ul>
+
+<h3 id="die-seite-eines-profils">Die Seite eines Profils<a class="anchor" href="#die-seite-eines-profils" aria-hidden="true" tabindex="-1">#</a></h3>
+<div class="table-wrap"><table>
+  <thead><tr><th>Reiter</th><th>Was dort steht</th></tr></thead>
+  <tbody>
+    <tr><td>Allgemein</td><td>Name, Farbe, Symbol oder Initialen, Ordner und Serie</td></tr>
+    <tr><td>Dateinamen</td><td>Anfang, Datum oder fortlaufende Nummer, Format – siehe <a href="capture.html#dateinamen-und-formate">Dateinamen und Formate</a></td></tr>
+    <tr><td>Aufnahme</td><td>Timer, Bildschirm, Mauszeiger, Fensterschatten, Zwischenablage, Markieren nach jedem Bild, fester Bereich</td></tr>
+    <tr><td>Video</td><td>Ganzer Bildschirm oder fester Bereich, Ton, Mausklicks, Countdown, roter Rahmen</td></tr>
+    <tr><td>KI &amp; Metadaten</td><td>Apple Intelligence, Titel im Dateinamen, Metadaten-Datei und ihr Name – siehe <a href="ai-metadata.html">KI und Metadaten</a></td></tr>
+  </tbody>
+</table></div>
+<div class="tour" data-title="Tour: Die Seite eines Profils">
+  <div class="tour-stage"><img src="../assets/img/de/profile-general.png" alt="Die Seite des Profils „Kunde Müller“ in den Einstellungen" width="720" height="560"></div>
+  <ol class="tour-steps">
+    <li data-px="238,36,110,24"><b>Alle Profile</b> – Zurück zur Liste. Dort hat jedes Profil ein ⓘ, das diese Seite öffnet – auch für Profile, die gerade nicht aktiv sind. So bereitest du das Profil für morgen vor, ohne heute zu wechseln.</li>
+    <li data-px="243,62,290,56"><b>Name, Symbol und Ordner</b> – So erscheint das Profil in der Leiste und in den Menüs, darunter der Ordner, in den seine Bilder kommen.</li>
+    <li data-px="596,72,104,34"><b>Aktiv</b> – Es ist immer genau ein Profil aktiv. Einschalten macht dieses Profil zum aktiven, Ausschalten geht zurück zu „Standard“.</li>
+    <li data-px="243,120,457,30"><b>Die fünf Bereiche</b> – Allgemein, Dateinamen (Anfang, Datum oder Nummer, Format), Aufnahme (Timer, Zeiger, Schatten, Zwischenablage, Markieren nach jedem Bild), Video und KI &amp; Metadaten.</li>
+    <li data-px="243,166,457,132"><b>Farbe und Symbol</b> – Zehn Farben, dazu Initialen, eine Person oder ein Symbol. Daran erkennst du in der Leiste auf einen Blick, für wen du gerade aufnimmst.</li>
+    <li data-px="243,326,457,190"><b>Ordner und Serie</b> – Der Ordner dieses Profils, seine laufende Serie und „Serie in einem Ordner …“, um direkt in einen vorhandenen Ordner aufzunehmen, z. B. auf einem Netzlaufwerk.</li>
+  </ol>
+</div>
+
+
+<h3 id="wechseln">Wechseln<a class="anchor" href="#wechseln" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>Von überall: <kbd>ctrl+shift+7</kbd> zeigt deine Profile am Mauszeiger, dein Programm bleibt vorne. Oder ein Klick auf das Profil-Abzeichen in der Leiste, das Symbol in der Menüleiste oder <span class="path">Einstellungen › Profile</span>. Jeder Wechsel wird neben der Leiste bestätigt: Ordner, laufende Serie, ob die KI an ist und die Metadaten-Datei.</p>
+<p>Das Abzeichen zeigt Farbe und Symbol oder Initialen des aktiven Profils – du siehst immer, für wen du gerade aufnimmst. Schritt für Schritt: <a href="switch-profiles.html">Zwischen Kunden wechseln</a>.</p>
+
+<h3 id="was-mit-dem-profil-wechselt">Was mit dem Profil wechselt<a class="anchor" href="#was-mit-dem-profil-wechselt" aria-hidden="true" tabindex="-1">#</a></h3>
+<ul>
+  <li>der <b>Ordner</b> und die <b>laufende Serie</b> – zurück beim Profil, bist du wieder in derselben Serie</li>
+  <li>die <b>Dateinamen</b>, mit der Nummer, wo sie aufgehört hat</li>
+  <li>der <b>feste Bereich</b></li>
+  <li>die Einstellungen für <b>Aufnahme</b>, <b>Video</b> und <b>KI &amp; Metadaten</b></li>
+</ul>
+<p>Für alle Profile gleich sind dagegen die Leiste, das Aussehen, die Tastenkürzel, die Sprache und der Auslöser-Ton.</p>
+<div class="callout"><div><p><b>Eine Aufnahme gehört zu dem Profil, in dem sie begann.</b> Wechselst du während eines Timers oder Videos, bleiben Datei und Metadaten beim alten Profil.</p></div></div>
+
+<h2 id="serien">Serien<a class="anchor" href="#serien" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Eine Serie legt die nächsten Bilder in ihren eigenen Ordner, bis du sie beendest. Starten kannst du sie über den Serien-Knopf in der Leiste, das Symbol in der Menüleiste oder <span class="path">Einstellungen › Aufnehmen › Serie</span>.</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>So startest du</th><th>Die Bilder kommen nach</th></tr></thead>
+  <tbody>
+    <tr><td><b>Neue Serie …</b> mit Namen</td><td>einen neuen Ordner mit dem Namen im Ordner des Profils, z. B. <code>Acme/Ticket 4711</code></td></tr>
+    <tr><td><b>Neue Serie …</b> ohne Namen</td><td>einen Ordner mit Datum und Uhrzeit, z. B. <code>Serie 2026-11-23 09.41</code></td></tr>
+    <tr><td><b>Serie in einem Ordner …</b></td><td>direkt in den Ordner, den du wählst – auch auf einem Netzlaufwerk</td></tr>
+    <tr><td>eine <b>frühere Serie</b> aus der Liste</td><td>wieder in deren Ordner, mit der nächsten Nummer</td></tr>
+  </tbody>
+</table></div>
+<ul>
+  <li><b>Gleicher Name, neuer Ordner:</b> gibt es „Ticket 4711“ schon mit Bildern, heißt die neue Serie „Ticket 4711 (2)“. Zwei Serien mischen sich nie.</li>
+  <li><b>Serie beenden</b> im Menü des Serien-Knopfs oder in den Einstellungen: die Bilder gehen wieder in den Ordner des Profils.</li>
+  <li><b>Jedes Profil hat seine eigenen Serien.</b></li>
+  <li><b>Die Metadaten-Datei</b> einer benannten Serie trägt ihren Namen, z. B. <code>CaptureBar_Ticket 4711.json</code>.</li>
+</ul>
+<p>Schritt für Schritt: <a href="first-series.html">Die erste Serie</a>.</p>
+
+<h2 id="wenn-ein-ordner-nicht-nutzbar-ist">Wenn ein Ordner nicht nutzbar ist<a class="anchor" href="#wenn-ein-ordner-nicht-nutzbar-ist" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Ein Laufwerk ist nicht angeschlossen, ein Cloud-Ordner offline, eine Berechtigung fehlt? Dann landet das Bild in <span class="path">Bilder › CaptureBar › Nicht abgelegt</span>, und eine rote Meldung sagt, warum und wo. Nichts geht verloren.</p>
+
+    </article>
+    <nav class="pager" aria-label="Weitere Seiten"><a class="prev" href="bar.html"><small>Zurück</small><b>Die Leiste</b></a><a class="next" href="ai-metadata.html"><small>Weiter</small><b>KI und Metadaten</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="Auf dieser Seite"><h2>Auf dieser Seite</h2><ul><li><a href="#profile">Profile</a></li><li><a href="#serien">Serien</a></li><li><a href="#wenn-ein-ordner-nicht-nutzbar-ist">Wenn ein Ordner nicht nutzbar ist</a></li></ul></aside>
+</div>
+<footer class="site">CaptureBar-Hilfe für Version 1.0.3 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest/download/CaptureBar.dmg">CaptureBar laden</a> · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Versionshinweise</a><br>Diese Seiten laden nichts von anderen Servern: keine Cookies, kein Tracking.</footer>
+</body>
+</html>

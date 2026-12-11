@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geführte Touren – CaptureBar-Hilfe</title>
+<meta name="description" content="Interaktive Touren durch die CaptureBar-Leiste, die Einstellungen, die Seite eines Profils, neue Serien, das Vorschaubild, das Markieren und die Suche.">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="en" href="../en/tours.html">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Zurück", "next": "Weiter", "again": "Von vorn", "allSteps": "Alle Schritte", "hideSteps": "Liste ausblenden", "progress": "%1 von %2 erledigt", "cancelled": "Abgebrochen – nichts aufgenommen.", "captured": "Aufgenommen: %1 × %2 Pixel", "shots": "Bilder: %1", "nothing": "Nichts gefunden."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Zum Inhalt springen</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Inhalt der Hilfe" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureBar</b> <span>Hilfe</span></a>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Hilfe durchsuchen …" aria-label="Hilfe durchsuchen …" data-index="../assets/search-de.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Hell oder dunkel" title="Hell oder dunkel"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../en/tours.html" hreflang="en" lang="en" data-lang="en">English</a>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Inhalt der Hilfe">
+    <h2>Start</h2><ul><li><a href="index.html">Übersicht</a></li><li><a href="getting-started.html">Erste Schritte</a></li><li><a href="tours.html" aria-current="page">Geführte Touren</a></li></ul><h2>Anleitungen</h2><ul><li><a href="first-series.html">Die erste Serie</a></li><li><a href="choose-area.html">Bereich wählen <span class="badge new">Neu</span></a></li><li><a href="fixed-area.html">Fester Bereich</a></li><li><a href="switch-profiles.html">Zwischen Kunden wechseln</a></li><li><a href="mark-up.html">Markieren und schwärzen</a></li><li><a href="find-again.html">Screenshots wiederfinden</a></li><li><a href="record-video.html">Video aufnehmen</a></li><li><a href="mac-keys.html">Die Mac-Tasten verwenden <span class="badge new">Neu</span></a></li></ul><h2>Funktionen</h2><ul><li><a href="capture.html">Aufnehmen</a></li><li><a href="bar.html">Die Leiste</a></li><li><a href="profiles-series.html">Profile und Serien</a></li><li><a href="ai-metadata.html">KI und Metadaten</a></li><li><a href="settings.html">Einstellungen</a></li></ul><h2>Nachschlagen</h2><ul><li><a href="pro.html">Free und Pro <span class="badge new">Neu</span></a></li><li><a href="shortcuts.html">Tastenkürzel</a></li><li><a href="faq.html">Häufige Fragen</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+
+<span class="eyebrow">Interaktiv · je 1–2 Minuten</span>
+<h1>Geführte Touren</h1>
+<p class="lead">Jede Tour zeigt ein echtes Bild aus CaptureBar und erklärt Schritt für Schritt, was du wo findest.</p>
+
+<div class="callout"><div><p><b>So bedienst du die Touren:</b> „Weiter“ und „Zurück“ oder die Pfeiltasten <kbd>←</kbd> <kbd>→</kbd>. Fahr mit der Maus über das Bild, um alle Stellen zu sehen, und klick eine an, um direkt dorthin zu springen. „Alle Schritte“ zeigt die Tour als Liste.</p></div></div>
+
+<p>Die Tastenkürzel in den Touren zeigen die Standard-Kürzel. Wenn du die Mac-Tasten verwendest, stell sie hier um: <span class="keyset" role="group" aria-label="Tastenkürzel anzeigen"><button type="button" data-keys="std" aria-pressed="true">ctrl+shift</button><button type="button" data-keys="mac" aria-pressed="false">Mac-Tasten</button></span></p>
+
+<h2 id="die-leiste">Die Leiste<a class="anchor" href="#die-leiste" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Dreizehn Knöpfe, von links nach rechts: sechs Aufnahme-Arten, dann Zähler, Markieren, Serie, Suche, Profil, Statuslicht und Einstellungen.</p>
+<div class="tour" data-title="Tour: Die Leiste">
+  <div class="tour-stage"><img src="../assets/img/bar-large.png" alt="Die CaptureBar-Leiste mit allen Knöpfen" width="640" height="86"></div>
+  <ol class="tour-steps">
+    <li data-px="19,19,48,48"><b>Bereich</b> – Klick und mit der Maus einen Rahmen aufziehen. Ein feines Fadenkreuz zeigt dabei die Position und Größe in Pixeln, wie mit ⇧⌘4 auf dem Mac. Kürzel: <span data-std><kbd>ctrl+shift+1</kbd></span><span data-mac><kbd>⇧⌘4</kbd></span></li>
+    <li data-px="64,19,48,48"><b>Fester Bereich</b> – Nimmt immer denselben Rahmen auf, sofort und ohne Ziehen. Beim ersten Klick ziehst du ihn einmal auf; Rechtsklick: „Festen Bereich neu aufziehen …“. Kürzel: <span data-std><kbd>ctrl+shift+2</kbd></span><span data-mac><kbd>⇧⌘5</kbd></span></li>
+    <li data-px="109,19,48,48"><b>Fenster</b> – Danach ein Fenster anklicken; der Mauszeiger wird zur Kamera. Kürzel: <kbd>ctrl+shift+3</kbd></li>
+    <li data-px="154,19,48,48"><b>Bildschirm</b> – Der ganze Bildschirm, sofort: der unter der Maus oder der Hauptbildschirm. Kürzel: <span data-std><kbd>ctrl+shift+4</kbd></span><span data-mac><kbd>⇧⌘3</kbd></span></li>
+    <li data-px="199,19,48,48"><b>Text</b> – Rahmen um einen Text ziehen: der erkannte Text kommt in die Zwischenablage, es wird kein Bild gesichert. Kürzel: <kbd>ctrl+shift+6</kbd></li>
+    <li data-px="244,19,48,48"><b>Video</b> – Klick startet (nach 3-2-1), nochmal Klick stoppt. Aufgenommen wird der ganze Bildschirm oder der feste Bereich. Kürzel: <kbd>ctrl+shift+5</kbd></li>
+    <li data-px="302,19,48,48"><b>Zähler</b> – So viele Bilder liegen im Ordner, in den das nächste kommt. Klick öffnet den Ordner, Rechtsklick zeigt die letzte Aufnahme: öffnen, im Finder zeigen, kopieren, in den Papierkorb.</li>
+    <li data-px="347,19,48,48"><b>Letztes Bild markieren</b> – Öffnet das neueste Bild zum Markieren: Pfeile, Rahmen, Text, nummerierte Schritte und Schwärzen. Kürzel: <kbd>ctrl+shift+9</kbd></li>
+    <li data-px="392,19,48,48"><b>Serie</b> – „Neue Serie …“ legt einen Ordner für die nächsten Bilder an, z. B. „Ticket 4711“. Frühere Serien lassen sich hier wieder wählen.</li>
+    <li data-px="437,19,48,48"><b>Suche</b> – Findet jedes Bild wieder: nach Text im Bild, Titel, App, Namen, Datum. Kürzel: <kbd>ctrl+shift+8</kbd></li>
+    <li data-px="482,19,48,48"><b>Profil</b> – Farbe und Initialen zeigen, für welchen Kunden oder welches Projekt du gerade aufnimmst. Klick zeigt deine Profile zum Wechseln. Kürzel: <kbd>ctrl+shift+7</kbd></li>
+    <li data-px="527,19,48,48"><b>Statuslicht</b> – Grün: bereit. Orange: es arbeitet oder der Timer zählt herunter (Klick bricht ab). Rot: etwas ging schief; Klick zeigt die Meldung noch einmal. Während eines Videos steht hier die Laufzeit.</li>
+    <li data-px="572,19,48,48"><b>Einstellungen</b> – Öffnet die Einstellungen, ein zweiter Klick schließt sie. Mit gedrückter ⌘-Taste lässt sich die ganze Leiste an einen anderen Rand oder auf einen anderen Bildschirm ziehen.</li>
+  </ol>
+</div>
+
+
+<h2 id="die-einstellungen">Die Einstellungen<a class="anchor" href="#die-einstellungen" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Zu öffnen mit dem Zahnrad in der Leiste oder über das Symbol in der Menüleiste › „Einstellungen …“.</p>
+<div class="tour" data-title="Tour: Die Einstellungen">
+  <div class="tour-stage"><img src="../assets/img/de/settings-capture.png" alt="Das Einstellungsfenster von CaptureBar auf der Seite „Aufnehmen“" width="720" height="560"></div>
+  <ol class="tour-steps">
+    <li data-px="18,52,195,32"><b>Aufnehmen</b> – Die wichtigste Seite: hier nimmst du auf, siehst, wohin die Bilder gehen, und startest Serien. Die Einstellungen öffnest du mit dem Zahnrad in der Leiste oder über das Symbol in der Menüleiste.</li>
+    <li data-px="243,78,457,194"><b>Jetzt aufnehmen</b> – Alle sechs Aufnahme-Arten als große Knöpfe, mit ihrem Tastenkürzel darunter. Das Fenster tritt beim Aufnehmen beiseite und ist nie mit auf dem Bild.</li>
+    <li data-px="243,340,457,150"><b>Ordner</b> – Welches Profil aktiv ist und wohin seine Bilder kommen. „Ändern …“ wählt einen anderen Ordner, „Im Finder zeigen“ öffnet ihn.</li>
+    <li data-px="243,512,457,48"><b>Serie</b> – Darunter startest und beendest du Serien, siehst die laufende und wählst frühere wieder. Weiter unten: der feste Bereich und die letzten Aufnahmen. Timer, Mauszeiger und Format stellt jedes Profil selbst ein.</li>
+    <li data-px="18,84,195,32"><b>Profile</b> – Ein Profil pro Kunde oder Projekt, jedes mit eigenem Ordner, eigenen Dateinamen, Serien und KI-Einstellungen. ⓘ öffnet die Seite eines Profils.</li>
+    <li data-px="18,130,195,32"><b>Allgemein</b> – Sprache, Start beim Anmelden, Auslöser-Ton und die Erlaubnis zur Bildschirmaufnahme.</li>
+    <li data-px="18,175,195,32"><b>Leiste</b> – Rand, Position und Bildschirm der Leiste, ihre Größe (75–150 %), welche Knöpfe sie zeigt, das Namensfeld für neue Serien und was nach jeder Aufnahme passiert (Effekt, Vorschaubild).</li>
+    <li data-px="18,207,195,32"><b>Aussehen</b> – Sechs Looks für die Leiste: Standard, Liquid Glass, Papier, Terminal, Synthwave und Alien, mit Vorschau.</li>
+    <li data-px="18,238,195,32"><b>Tastenkürzel</b> – Jedes Kürzel lässt sich ändern. Hier übernimmt CaptureBar auf Wunsch auch die Bildschirmfoto-Tasten des Mac (⇧⌘3, ⇧⌘4, ⇧⌘5, ⌃⇧⌘3, ⌃⇧⌘4).</li>
+    <li data-px="18,284,195,32"><b>Info &amp; Hilfe</b> – Version, eine kurze Anleitung, die Suche nach Updates und der Weg zu dieser Hilfe.</li>
+  </ol>
+</div>
+
+
+<h2 id="die-seite-eines-profils">Die Seite eines Profils<a class="anchor" href="#die-seite-eines-profils" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Unter <span class="path">Einstellungen › Profile</span> hat jedes Profil eine eigene Seite: ⓘ anklicken oder doppelklicken.</p>
+<div class="tour" data-title="Tour: Die Seite eines Profils">
+  <div class="tour-stage"><img src="../assets/img/de/profile-general.png" alt="Die Seite des Profils „Kunde Müller“ in den Einstellungen" width="720" height="560"></div>
+  <ol class="tour-steps">
+    <li data-px="238,36,110,24"><b>Alle Profile</b> – Zurück zur Liste. Dort hat jedes Profil ein ⓘ, das diese Seite öffnet – auch für Profile, die gerade nicht aktiv sind. So bereitest du das Profil für morgen vor, ohne heute zu wechseln.</li>
+    <li data-px="243,62,290,56"><b>Name, Symbol und Ordner</b> – So erscheint das Profil in der Leiste und in den Menüs, darunter der Ordner, in den seine Bilder kommen.</li>
+    <li data-px="596,72,104,34"><b>Aktiv</b> – Es ist immer genau ein Profil aktiv. Einschalten macht dieses Profil zum aktiven, Ausschalten geht zurück zu „Standard“.</li>
+    <li data-px="243,120,457,30"><b>Die fünf Bereiche</b> – Allgemein, Dateinamen (Anfang, Datum oder Nummer, Format), Aufnahme (Timer, Zeiger, Schatten, Zwischenablage, Markieren nach jedem Bild), Video und KI &amp; Metadaten.</li>
+    <li data-px="243,166,457,132"><b>Farbe und Symbol</b> – Zehn Farben, dazu Initialen, eine Person oder ein Symbol. Daran erkennst du in der Leiste auf einen Blick, für wen du gerade aufnimmst.</li>
+    <li data-px="243,326,457,190"><b>Ordner und Serie</b> – Der Ordner dieses Profils, seine laufende Serie und „Serie in einem Ordner …“, um direkt in einen vorhandenen Ordner aufzunehmen, z. B. auf einem Netzlaufwerk.</li>
+  </ol>
+</div>
+
+
+<h2 id="eine-neue-serie">Eine neue Serie<a class="anchor" href="#eine-neue-serie" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="tour" data-title="Tour: Eine neue Serie">
+  <div class="tour-stage"><img src="../assets/img/de/series-prompt-named.png" alt="Das Feld „Neue Serie“ neben der Leiste, mit dem Namen „Ticket 4711“" width="338" height="156"></div>
+  <ol class="tour-steps">
+    <li data-px="28,29,116,24"><b>Neue Serie</b> – Öffnet sich neben der Leiste, wenn du im Menü des Serien-Knopfs „Neue Serie …“ wählst. Dein Programm bleibt dabei vorne.</li>
+    <li data-px="30,55,278,28"><b>Name</b> – Tipp einen Namen, z. B. die Ticketnummer, und drück Return. Die nächsten Bilder kommen in einen Ordner mit genau diesem Namen.</li>
+    <li data-px="28,85,232,20"><b>Wo der Ordner entsteht</b> – Im Ordner des aktiven Profils. Gibt es dort schon einen Ordner mit Bildern unter diesem Namen, bekommt die Serie einen neuen („Ticket 4711 (2)“).</li>
+    <li data-px="28,110,210,20"><b>Return oder Esc</b> – Return startet, Esc startet keine Serie. Ohne Eingabe startet die Serie nach ein paar Sekunden ohne Namen, mit Datum und Uhrzeit.</li>
+  </ol>
+</div>
+
+
+<h2 id="das-vorschaubild">Das Vorschaubild<a class="anchor" href="#das-vorschaubild" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="tour" data-title="Tour: Das Vorschaubild">
+  <div class="tour-stage"><img src="../assets/img/thumbnail.png" alt="Das Vorschaubild nach einer Aufnahme, mit Knöpfen oben" width="252" height="170"></div>
+  <ol class="tour-steps">
+    <li data-px="16,16,220,138"><b>Ziehen</b> – Nach jeder Aufnahme erscheint das Bild in der Ecke. Zieh es direkt in Mail, Slack, ein Dokument oder den Finder. Ein Klick öffnet es. Nach 6 Sekunden verschwindet es von selbst.</li>
+    <li data-px="23,23,22,22"><b>Schließen</b> – Blendet das Vorschaubild sofort aus. Das Bild bleibt natürlich gesichert.</li>
+    <li data-px="116,23,22,22"><b>Markieren</b> – Öffnet das Bild zum Markieren und Schwärzen.</li>
+    <li data-px="146,23,22,22"><b>Im Finder zeigen</b> – Zeigt die Datei in ihrem Ordner.</li>
+    <li data-px="176,23,22,22"><b>Kopieren</b> – Legt das Bild in die Zwischenablage.</li>
+    <li data-px="205,23,22,22"><b>In den Papierkorb</b> – Für den Fehlschuss: Bild weg, sein Eintrag in der Metadaten-Datei auch. Die Nummer wird trotzdem nicht noch einmal vergeben.</li>
+  </ol>
+</div>
+
+
+<h2 id="markieren">Markieren<a class="anchor" href="#markieren" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Öffnen mit <kbd>ctrl+shift+9</kbd>, dem Stift in der Leiste oder im Vorschaubild.</p>
+<div class="tour" data-title="Tour: Markieren">
+  <div class="tour-stage"><img src="../assets/img/de/markup.png" alt="Das Fenster „Markieren“ mit einem Beispielbild, Pfeil, Rahmen, Schritten und einer Schwärzung" width="1000" height="674"></div>
+  <ol class="tour-steps">
+    <li data-px="12,38,252,30"><b>Werkzeuge</b> – Auswählen <kbd>V</kbd>, Pfeil <kbd>A</kbd>, Rahmen <kbd>R</kbd>, Textmarker <kbd>H</kbd>, Text <kbd>T</kbd>, nummerierter Schritt <kbd>N</kbd>, Schwärzen <kbd>B</kbd> und Verpixeln <kbd>P</kbd>. Die Buchstaben wählen das Werkzeug direkt.</li>
+    <li data-px="192,39,28,28"><b>Schwärzen</b> – Ein deckender schwarzer Balken, der beim Sichern in die Pixel eingebrannt wird. Danach wird der Text des Bildes neu gelesen, damit Geschwärztes auch aus der Metadaten-Datei verschwindet. Für Passwörter und persönliche Daten immer dieses Werkzeug nehmen.</li>
+    <li data-px="268,38,168,30"><b>Farben</b> – Sechs Farben: Rot, Orange, Gelb, Grün, Blau und Schwarz.</li>
+    <li data-px="452,38,80,30"><b>Linienstärke</b> – Dünn, mittel oder dick. Die Größen richten sich nach dem Bild, damit sie auf jedem Bildschirm gleich wirken.</li>
+    <li data-px="548,38,96,30"><b>Widerrufen und Wiederholen</b> – <kbd>⌘Z</kbd> und <kbd>⇧⌘Z</kbd>.</li>
+    <li data-px="812,36,180,34"><b>Kopieren und Sichern</b> – Kopieren <kbd>⌘C</kbd>, als Kopie sichern <kbd>⇧⌘S</kbd> („… – markiert.png“) und Sichern <kbd>⌘S</kbd>, das das Original ersetzt. Es wird erst in eine Zwischendatei geschrieben, damit das Original nie verloren geht.</li>
+    <li data-px="0,76,1000,24"><b>Hinweis zum Verpixeln</b> – Verpixeln ist nur eine Optik. CaptureBar erinnert daran, für Geheimes „Schwärzen“ zu verwenden.</li>
+    <li data-px="190,236,318,110"><b>Rahmen und nummerierte Schritte</b> – Schritte zählen von selbst 1, 2, 3 … – ideal für Anleitungen.</li>
+    <li data-px="222,426,212,32"><b>So sieht Schwärzen aus</b> – Darunter ist nichts mehr zu erkennen, auch nicht mit Bildbearbeitung.</li>
+  </ol>
+</div>
+
+
+<h2 id="die-suche">Die Suche<a class="anchor" href="#die-suche" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Öffnen mit <kbd>ctrl+shift+8</kbd> oder der Lupe in der Leiste.</p>
+<div class="tour" data-title="Tour: Die Suche">
+  <div class="tour-stage"><img src="../assets/img/de/search.png" alt="Das Fenster „Bildschirmfotos durchsuchen“ mit Treffern für „login“" width="940" height="652"></div>
+  <ol class="tour-steps">
+    <li data-px="12,44,916,46"><b>Suchfeld</b> – Gesucht wird beim Tippen. Jedes Wort muss irgendwo vorkommen: im Text des Bildes, im KI-Titel, in der Beschreibung, bei den Namen, der App, dem Fenster, dem Profil, der Serie oder im Dateinamen. Groß und klein, Akzente sowie ä/ae und ß/ss spielen keine Rolle.</li>
+    <li data-px="12,97,654,28"><b>Filter</b> – Profil, Zeitraum (heute, 7 oder 30 Tage), Bilder oder Videos und die KI-Kategorie, z. B. „Fehlermeldung“ oder „Rechnung“.</li>
+    <li data-px="12,130,164,20"><b>Wie viel durchsucht wird</b> – Alle Bilder und Videos der Profile; wie viele davon Text haben.</li>
+    <li data-px="8,174,462,218"><b>Treffer</b> – Die besten zuerst: ein Wort im Titel oder Dateinamen zählt mehr als eines im Text. Doppelklick öffnet, Ziehen legt das Bild in Mail, Slack oder den Finder, Rechtsklick zeigt, kopiert, markiert oder löscht.</li>
+    <li data-px="8,402,232,214"><b>Ähnlich formuliert</b> – Bilder, die mit anderen Worten dasselbe meinen: „anmelden problem“ findet auch „Login error in Safari“. Das rechnet Apples Sprachmodell auf dem Mac, nichts wird gesendet.</li>
+  </ol>
+</div>
+
+
+<h2 id="lieber-selbst-ausprobieren">Lieber selbst ausprobieren?<a class="anchor" href="#lieber-selbst-ausprobieren" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Auf der Seite <a href="choose-area.html">Bereich wählen wie mit ⇧⌘4</a> gibt es eine Übungsfläche: Fadenkreuz, Pixelangaben und die Tasten Shift, Option und Leertaste – direkt im Browser.</p>
+
+    </article>
+    <nav class="pager" aria-label="Weitere Seiten"><a class="prev" href="getting-started.html"><small>Zurück</small><b>Erste Schritte</b></a><a class="next" href="first-series.html"><small>Weiter</small><b>Die erste Serie: ein Ticket dokumentieren</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="Auf dieser Seite"><h2>Auf dieser Seite</h2><ul><li><a href="#die-leiste">Die Leiste</a></li><li><a href="#die-einstellungen">Die Einstellungen</a></li><li><a href="#die-seite-eines-profils">Die Seite eines Profils</a></li><li><a href="#eine-neue-serie">Eine neue Serie</a></li><li><a href="#das-vorschaubild">Das Vorschaubild</a></li><li><a href="#markieren">Markieren</a></li><li><a href="#die-suche">Die Suche</a></li><li><a href="#lieber-selbst-ausprobieren">Lieber selbst ausprobieren?</a></li></ul></aside>
+</div>
+<footer class="site">CaptureBar-Hilfe für Version 1.0.3 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest/download/CaptureBar.dmg">CaptureBar laden</a> · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Versionshinweise</a><br>Diese Seiten laden nichts von anderen Servern: keine Cookies, kein Tracking.</footer>
+</body>
+</html>

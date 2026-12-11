@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Einen Bereich wählen wie mit ⇧⌘4 – CaptureBar-Hilfe</title>
+<meta name="description" content="Fadenkreuz mit Pixelposition, Breite und Höhe beim Ziehen, Shift hält eine Seite fest, Option zieht aus der Mitte, die Leertaste verschiebt den Rahmen – mit Übungsfläche.">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="en" href="../en/choose-area.html">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Zurück", "next": "Weiter", "again": "Von vorn", "allSteps": "Alle Schritte", "hideSteps": "Liste ausblenden", "progress": "%1 von %2 erledigt", "cancelled": "Abgebrochen – nichts aufgenommen.", "captured": "Aufgenommen: %1 × %2 Pixel", "shots": "Bilder: %1", "nothing": "Nichts gefunden."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Zum Inhalt springen</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Inhalt der Hilfe" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureBar</b> <span>Hilfe</span></a>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Hilfe durchsuchen …" aria-label="Hilfe durchsuchen …" data-index="../assets/search-de.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Hell oder dunkel" title="Hell oder dunkel"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../en/choose-area.html" hreflang="en" lang="en" data-lang="en">English</a>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Inhalt der Hilfe">
+    <h2>Start</h2><ul><li><a href="index.html">Übersicht</a></li><li><a href="getting-started.html">Erste Schritte</a></li><li><a href="tours.html">Geführte Touren</a></li></ul><h2>Anleitungen</h2><ul><li><a href="first-series.html">Die erste Serie</a></li><li><a href="choose-area.html" aria-current="page">Bereich wählen <span class="badge new">Neu</span></a></li><li><a href="fixed-area.html">Fester Bereich</a></li><li><a href="switch-profiles.html">Zwischen Kunden wechseln</a></li><li><a href="mark-up.html">Markieren und schwärzen</a></li><li><a href="find-again.html">Screenshots wiederfinden</a></li><li><a href="record-video.html">Video aufnehmen</a></li><li><a href="mac-keys.html">Die Mac-Tasten verwenden <span class="badge new">Neu</span></a></li></ul><h2>Funktionen</h2><ul><li><a href="capture.html">Aufnehmen</a></li><li><a href="bar.html">Die Leiste</a></li><li><a href="profiles-series.html">Profile und Serien</a></li><li><a href="ai-metadata.html">KI und Metadaten</a></li><li><a href="settings.html">Einstellungen</a></li></ul><h2>Nachschlagen</h2><ul><li><a href="pro.html">Free und Pro <span class="badge new">Neu</span></a></li><li><a href="shortcuts.html">Tastenkürzel</a></li><li><a href="faq.html">Häufige Fragen</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+
+<span class="eyebrow">Anleitung · 2 Minuten · <span class="badge new">Neu in 1.0.3</span></span>
+<h1>Einen Bereich wählen wie mit ⇧⌘4</h1>
+<p class="lead">Wenn du einen Bereich aufnimmst, verhält sich CaptureBar wie das Werkzeug des Mac: ein feines Fadenkreuz mit Pixelangaben und die Tasten, die du von ⇧⌘4 kennst.</p>
+
+<div class="summary">
+  <div><b>Starten</b>Knopf „Bereich“ oder <span data-std><kbd>ctrl+shift+1</kbd></span><span data-mac><kbd>⇧⌘4</kbd></span></div>
+  <div><b>Abbrechen</b><kbd>Esc</kbd> oder Rechtsklick</div>
+  <div><b>Gilt auch für</b>Text, festen Bereich aufziehen, Bereich in die Zwischenablage</div>
+</div>
+
+<h2 id="gleich-hier-ausprobieren">Gleich hier ausprobieren<a class="anchor" href="#gleich-hier-ausprobieren" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Die Fläche unten verhält sich wie CaptureBar auf einem Retina-Bildschirm mit 1512 × 982 Punkten. Zieh einen Rahmen auf und probier die Tasten aus, während du ziehst.</p>
+<div class="practice">
+  <div class="practice-head"><b>Übungsfläche</b><span>Gedrückt halten:</span><span class="mods"><kbd data-key="shift">Shift</kbd><kbd data-key="option">Option</kbd><kbd data-key="space">Leertaste</kbd></span></div>
+  <div class="desk" tabindex="0" role="application" aria-label="Übungsfläche: mit der Maus einen Rahmen aufziehen">
+    <div class="menubar"></div>
+    <div class="win" style="left:7%;top:12%;width:47%;height:60%"><i class="blue" style="left:7%;top:16%;width:58%;height:13%"></i><i style="left:7%;top:38%;width:84%;height:5%"></i><i style="left:7%;top:48%;width:70%;height:5%"></i><i style="left:7%;top:58%;width:78%;height:5%"></i><i style="left:7%;top:68%;width:52%;height:5%"></i></div>
+    <div class="win" style="left:49%;top:30%;width:44%;height:58%"><i class="orange" style="left:8%;top:14%;width:84%;height:52%"></i><i style="left:8%;top:74%;width:60%;height:6%"></i></div>
+    <div class="hint">Bereich aufziehen  ·  Shift hält eine Seite fest, Option zieht aus der Mitte, Leertaste verschiebt  ·  Esc bricht ab</div>
+  </div>
+  <div class="practice-foot"><output aria-live="polite">Zieh mit der Maus einen Rahmen auf.</output><span class="shots">Bilder: 0</span></div>
+  <p class="touch-note">Auf dem Handy oder Tablet ziehst du mit dem Finger. Shift, Option und die Leertaste gibt es nur mit Tastatur.</p>
+</div>
+
+
+<h2 id="schritt-fuer-schritt">Schritt für Schritt<a class="anchor" href="#schritt-fuer-schritt" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol class="steps">
+  <li>
+    <h3 id="bereich-aufnahme-starten">Bereich-Aufnahme starten<a class="anchor" href="#bereich-aufnahme-starten" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Klick in der Leiste auf <b>Bereich</b> (das gestrichelte Rechteck) oder drück <span data-std><kbd>ctrl+shift+1</kbd></span><span data-mac><kbd>⇧⌘4</kbd></span>. Der Bildschirm wird leicht abgedunkelt, und oben erscheint ein kurzer Hinweis.</p>
+  </li>
+  <li>
+    <h3 id="mit-dem-fadenkreuz-zielen">Mit dem Fadenkreuz zielen<a class="anchor" href="#mit-dem-fadenkreuz-zielen" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Der Mauszeiger wird zu einem feinen Fadenkreuz, dessen Mitte frei bleibt – so siehst du genau, welches Pixel darunter liegt. Daneben stehen zwei Zahlen: wie weit der Zeiger vom linken und vom oberen Rand entfernt ist, in Pixeln.</p>
+  </li>
+  <li>
+    <h3 id="rahmen-aufziehen">Rahmen aufziehen<a class="anchor" href="#rahmen-aufziehen" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Maustaste drücken und ziehen. Jetzt zeigen die Zahlen Breite und Höhe des Rahmens in Pixeln – genau die Größe, die das Bild bekommt.</p>
+  </li>
+  <li>
+    <h3 id="beim-ziehen-feinsteuern">Beim Ziehen feinsteuern<a class="anchor" href="#beim-ziehen-feinsteuern" aria-hidden="true" tabindex="-1">#</a></h3>
+    <ul>
+      <li><kbd>Shift</kbd> hält eine Seite fest: zieh nach dem Drücken seitwärts, bleibt die Höhe; zieh hoch oder runter, bleibt die Breite.</li>
+      <li><kbd>Option</kbd> zieht den Rahmen aus der Mitte: der Startpunkt ist dann das Zentrum.</li>
+      <li><kbd>Leertaste</kbd> gedrückt halten verschiebt den ganzen Rahmen, ohne seine Größe zu ändern. Loslassen, und du ziehst wieder an der Ecke.</li>
+    </ul>
+    <p>Alle drei lassen sich während des Ziehens drücken und wieder loslassen.</p>
+  </li>
+  <li>
+    <h3 id="loslassen">Loslassen<a class="anchor" href="#loslassen" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Das Bild ist aufgenommen und gesichert. Der Fokus geht sofort zurück zu dem Programm, in dem du warst. Ein Rahmen, der kleiner als 4 Punkte ist, zählt nicht – dann kannst du einfach neu ansetzen.</p>
+  </li>
+</ol>
+
+<h2 id="was-die-zahlen-bedeuten">Was die Zahlen bedeuten<a class="anchor" href="#was-die-zahlen-bedeuten" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="table-wrap"><table>
+  <tr><th>Wann</th><th>Oben</th><th>Unten</th></tr>
+  <tr><td>Beim Zielen</td><td>Abstand vom linken Rand</td><td>Abstand vom oberen Rand</td></tr>
+  <tr><td>Beim Ziehen</td><td>Breite des Rahmens</td><td>Höhe des Rahmens</td></tr>
+</table></div>
+<p>Alles in <b>Pixeln</b>, wie im fertigen Bild. Auf einem Retina-Bildschirm sind das doppelt so viele wie Punkte: ein Rahmen von 400 × 300 Punkten ergibt ein Bild mit 800 × 600 Pixeln. Die Zahlen rücken an den Rändern auf die andere Seite des Zeigers, damit sie immer zu sehen sind.</p>
+
+<h2 id="ein-fenster-waehlen">Ein Fenster wählen<a class="anchor" href="#ein-fenster-waehlen" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Bei der Aufnahme <b>Fenster</b> (<kbd>ctrl+shift+3</kbd>) wird der Zeiger zur Kamera. Das Fenster unter dem Zeiger leuchtet auf; ein Klick nimmt es auf, mit oder ohne Schatten (<span class="path">Einstellungen › Profile › ⓘ › Aufnahme</span>). <kbd>Esc</kbd> oder ein Rechtsklick bricht ab.</p>
+
+<div class="callout"><div><p><b>Der Zeiger erscheint auch, wenn ein anderes Programm vorne bleibt.</b> CaptureBar zeigt Fadenkreuz und Kamera, selbst wenn macOS ein anderes Programm im Vordergrund lässt. Nach der Aufnahme bekommt dein Programm den Fokus zurück.</p></div></div>
+
+<h2 id="wo-du-das-gleiche-wiederfindest">Wo du das Gleiche wiederfindest<a class="anchor" href="#wo-du-das-gleiche-wiederfindest" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>Text</b> (<kbd>ctrl+shift+6</kbd>): Rahmen um einen Text ziehen – der erkannte Text kommt in die Zwischenablage.</li>
+  <li><b>Fester Bereich</b>: den Rahmen einmal genauso aufziehen, danach nimmt eine Taste ihn immer wieder auf. Siehe <a href="fixed-area.html">Fester Bereich</a>.</li>
+  <li><b>Bereich in die Zwischenablage</b> (<kbd>⌃⇧⌘4</kbd> mit den <a href="mac-keys.html">Mac-Tasten</a>): wie oben, aber das Bild kommt nur in die Zwischenablage, ohne Datei.</li>
+</ul>
+
+    </article>
+    <nav class="pager" aria-label="Weitere Seiten"><a class="prev" href="first-series.html"><small>Zurück</small><b>Die erste Serie: ein Ticket dokumentieren</b></a><a class="next" href="fixed-area.html"><small>Weiter</small><b>Fester Bereich: dieselbe Stelle immer wieder</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="Auf dieser Seite"><h2>Auf dieser Seite</h2><ul><li><a href="#gleich-hier-ausprobieren">Gleich hier ausprobieren</a></li><li><a href="#schritt-fuer-schritt">Schritt für Schritt</a></li><li><a href="#was-die-zahlen-bedeuten">Was die Zahlen bedeuten</a></li><li><a href="#ein-fenster-waehlen">Ein Fenster wählen</a></li><li><a href="#wo-du-das-gleiche-wiederfindest">Wo du das Gleiche wiederfindest</a></li></ul></aside>
+</div>
+<footer class="site">CaptureBar-Hilfe für Version 1.0.3 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest/download/CaptureBar.dmg">CaptureBar laden</a> · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Versionshinweise</a><br>Diese Seiten laden nichts von anderen Servern: keine Cookies, kein Tracking.</footer>
+</body>
+</html>

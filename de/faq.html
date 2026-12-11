@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Häufige Fragen – CaptureBar-Hilfe</title>
+<meta name="description" content="Antworten auf häufige Fragen und Probleme – Berechtigung, verschwundene Leiste, belegte Tastenkürzel, leere KI-Felder, Updates und Deinstallieren.">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="en" href="../en/faq.html">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Zurück", "next": "Weiter", "again": "Von vorn", "allSteps": "Alle Schritte", "hideSteps": "Liste ausblenden", "progress": "%1 von %2 erledigt", "cancelled": "Abgebrochen – nichts aufgenommen.", "captured": "Aufgenommen: %1 × %2 Pixel", "shots": "Bilder: %1", "nothing": "Nichts gefunden."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Zum Inhalt springen</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Inhalt der Hilfe" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureBar</b> <span>Hilfe</span></a>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Hilfe durchsuchen …" aria-label="Hilfe durchsuchen …" data-index="../assets/search-de.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Hell oder dunkel" title="Hell oder dunkel"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../en/faq.html" hreflang="en" lang="en" data-lang="en">English</a>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Inhalt der Hilfe">
+    <h2>Start</h2><ul><li><a href="index.html">Übersicht</a></li><li><a href="getting-started.html">Erste Schritte</a></li><li><a href="tours.html">Geführte Touren</a></li></ul><h2>Anleitungen</h2><ul><li><a href="first-series.html">Die erste Serie</a></li><li><a href="choose-area.html">Bereich wählen <span class="badge new">Neu</span></a></li><li><a href="fixed-area.html">Fester Bereich</a></li><li><a href="switch-profiles.html">Zwischen Kunden wechseln</a></li><li><a href="mark-up.html">Markieren und schwärzen</a></li><li><a href="find-again.html">Screenshots wiederfinden</a></li><li><a href="record-video.html">Video aufnehmen</a></li><li><a href="mac-keys.html">Die Mac-Tasten verwenden <span class="badge new">Neu</span></a></li></ul><h2>Funktionen</h2><ul><li><a href="capture.html">Aufnehmen</a></li><li><a href="bar.html">Die Leiste</a></li><li><a href="profiles-series.html">Profile und Serien</a></li><li><a href="ai-metadata.html">KI und Metadaten</a></li><li><a href="settings.html">Einstellungen</a></li></ul><h2>Nachschlagen</h2><ul><li><a href="pro.html">Free und Pro <span class="badge new">Neu</span></a></li><li><a href="shortcuts.html">Tastenkürzel</a></li><li><a href="faq.html" aria-current="page">Häufige Fragen</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+
+<span class="eyebrow">Nachschlagen</span>
+<h1>Häufige Fragen</h1>
+<p class="lead">Etwas klappt nicht wie erwartet? Hier stehen die häufigsten Fragen mit Antwort. Die Suche oben findet auch Wörter aus den Antworten.</p>
+
+<h2 id="erste-schritte">Erste Schritte<a class="anchor" href="#erste-schritte" aria-hidden="true" tabindex="-1">#</a></h2>
+<details>
+  <summary>Was braucht CaptureBar?</summary>
+  <div><p>macOS 26. Für die KI-Funktionen zusätzlich einen Mac mit Apple Silicon und eingeschaltetes Apple Intelligence. Alles andere – Aufnehmen, Profile, Serien, Markieren, Suche, Video, Texterkennung – geht auch ohne.</p></div>
+</details>
+<details>
+  <summary>Ich klicke auf die Leiste, aber es entsteht kein Bild.</summary>
+  <div><p>Fast immer fehlt die Berechtigung <b>Bildschirmaufnahme</b>. Unter <span class="path">Systemeinstellungen › Datenschutz &amp; Sicherheit › Bildschirm- &amp; Systemaudioaufnahme</span> CaptureBar einschalten und dann <b>Beenden &amp; erneut öffnen</b> wählen. Ob es erlaubt ist, zeigt <span class="path">Einstellungen › Allgemein › Berechtigung</span>.</p></div>
+</details>
+<details>
+  <summary>CaptureBar hat kein Symbol im Dock. Ist das richtig?</summary>
+  <div><p>Ja. CaptureBar wohnt in der Menüleiste und in seiner Leiste. Das Symbol in der Menüleiste öffnet die Einstellungen und kann CaptureBar beenden.</p></div>
+</details>
+<details>
+  <summary>Wo sind meine Bilder?</summary>
+  <div><p>Klick auf den <b>Zähler</b> in der Leiste: der Finder öffnet den Ordner, in den das nächste Bild geht. Ohne eigene Profile ist das <code>Bilder/CaptureBar</code>. War ein Ordner nicht nutzbar, liegt das Bild in <span class="path">Bilder › CaptureBar › Nicht abgelegt</span>. Und die <a href="find-again.html">Suche</a> findet jedes Bild über alle Profile.</p></div>
+</details>
+
+<h2 id="die-leiste">Die Leiste<a class="anchor" href="#die-leiste" aria-hidden="true" tabindex="-1">#</a></h2>
+<details>
+  <summary>Die Leiste ist verschwunden.</summary>
+  <div><p>Im Symbol in der Menüleiste auf <b>Leiste einblenden</b>. Sitzt sie auf einem anderen Bildschirm, holst du sie mit <b>Leiste auf Bildschirm</b> zurück. War ihr Bildschirm abgesteckt, wartet sie auf dem Hauptbildschirm.</p></div>
+</details>
+<details>
+  <summary>Wie bekomme ich die Leiste an einen anderen Rand oder auf einen anderen Bildschirm?</summary>
+  <div><p>Halte <kbd>⌘</kbd> gedrückt und zieh sie dorthin – sie rastet ein. Oder unter <span class="path">Einstellungen › Leiste › Wo die Leiste sitzt</span>. Siehe <a href="bar.html">Die Leiste</a>.</p></div>
+</details>
+<details>
+  <summary>Die Leiste ist mir zu groß oder zu klein.</summary>
+  <div><p><span class="path">Einstellungen › Leiste › Größe</span>: von 75 % bis 150 %. Oder schalte Knöpfe aus, die du nicht brauchst – ihre Kürzel funktionieren weiter.</p></div>
+</details>
+<details>
+  <summary>Ist die Leiste auf meinen Bildern zu sehen?</summary>
+  <div><p>Nein. Die Leiste, die Einstellungen, Meldungen und beim Video der Countdown und der rote Rahmen landen nie im Bild.</p></div>
+</details>
+
+<h2 id="tastenkuerzel">Tastenkürzel<a class="anchor" href="#tastenkuerzel" aria-hidden="true" tabindex="-1">#</a></h2>
+<details>
+  <summary>Ein Tastenkürzel tut nichts.</summary>
+  <div><p>Vielleicht hat ein anderes Programm die Kombination schon belegt. CaptureBar sagt das beim Start, unter <span class="path">Einstellungen › Tastenkürzel</span> und im Tooltip der Leiste. Gib dem Kürzel dort eine andere Kombination.</p></div>
+</details>
+<details>
+  <summary>Mein Programm braucht ctrl+shift+1 selbst.</summary>
+  <div><p>CaptureBars Kürzel gewinnen gegen dieselbe Kombination in einem Programm. Gib CaptureBar unter <span class="path">Einstellungen › Tastenkürzel</span> eine andere Kombination.</p></div>
+</details>
+<details>
+  <summary>⇧⌘4 öffnet noch das Werkzeug von macOS.</summary>
+  <div><p>Dann sind die Tasten von macOS noch an. Unter <span class="path">Einstellungen › Tastenkürzel › Die Bildschirmfoto-Tasten des Mac</span> siehst du, welche, und kannst sie mit <b>Bildschirmfoto-Tasten des Mac verwenden</b> übernehmen. Behält macOS sie, hilft einmal ab- und wieder anmelden. Siehe <a href="mac-keys.html">Die Mac-Tasten verwenden</a>.</p></div>
+</details>
+
+<h2 id="dateien-und-ordner">Dateien und Ordner<a class="anchor" href="#dateien-und-ordner" aria-hidden="true" tabindex="-1">#</a></h2>
+<details>
+  <summary>Warum fehlt eine Nummer, z. B. 007?</summary>
+  <div><p>Dieses Bild hast du weggeworfen. Nummern werden nie noch einmal vergeben, damit nie zwei Bilder gleich heißen und keine Datei überschrieben wird.</p></div>
+</details>
+<details>
+  <summary>Wie bekomme ich durchnummerierte Bilder statt Datum und Uhrzeit?</summary>
+  <div><p>Unter <span class="path">Einstellungen › Profile › ⓘ › Dateinamen</span> bei <b>Danach</b> <b>Fortlaufende Nummer</b> wählen.</p></div>
+</details>
+<details>
+  <summary>Kann ich in einen Ordner auf einem Netzlaufwerk oder in der Cloud aufnehmen?</summary>
+  <div><p>Ja – als Ordner eines Profils oder mit <b>Serie in einem Ordner …</b>. Ist er gerade nicht erreichbar, landet das Bild in <span class="path">Bilder › CaptureBar › Nicht abgelegt</span>, und eine rote Meldung sagt es.</p></div>
+</details>
+<details>
+  <summary>Was ist die .json-Datei in meinen Ordnern?</summary>
+  <div><p>Die Metadaten-Datei: pro Bild Zeit, App, Fenster, der erkannte Text und – mit Apple Intelligence – Titel, Beschreibung und Stichwörter. Die Suche braucht sie. Ausschalten kannst du sie pro Profil. Siehe <a href="ai-metadata.html">KI und Metadaten</a>.</p></div>
+</details>
+
+<h2 id="ki-und-datenschutz">KI und Datenschutz<a class="anchor" href="#ki-und-datenschutz" aria-hidden="true" tabindex="-1">#</a></h2>
+<details>
+  <summary>Die KI-Felder bleiben leer.</summary>
+  <div><ul>
+    <li>Ist die KI für dieses Profil an? <span class="path">Einstellungen › Profile › ⓘ › KI &amp; Metadaten</span>.</li>
+    <li>Was sagt dort die Statuszeile? Lädt macOS das Modell noch, wird sie von selbst grün.</li>
+    <li>Hat das Bild Text? Das Modell liest nur den erkannten Text, nicht die Pixel.</li>
+  </ul></div>
+</details>
+<details>
+  <summary>Wird irgendetwas ins Internet gesendet?</summary>
+  <div><p>Nein. Texterkennung und KI laufen auf dem Mac. CaptureBar baut von sich aus keine Verbindung auf. Einzige Ausnahme: die Suche nach Updates, wenn du sie einschaltest oder auf <b>Jetzt suchen</b> klickst – dann wird eine kleine Datei mit der Versionsnummer gelesen, ohne etwas über dich oder deine Bilder zu senden.</p></div>
+</details>
+<details>
+  <summary>Ist Verpixeln sicher genug für Passwörter?</summary>
+  <div><p>Nein. Nimm dafür <b>Schwärzen</b> <kbd>B</kbd>: der Balken wird in die Pixel eingebrannt, und der Text in der Metadaten-Datei wird neu gelesen. Siehe <a href="mark-up.html">Markieren und schwärzen</a>.</p></div>
+</details>
+
+<h2 id="updates-und-deinstallieren">Updates und Deinstallieren<a class="anchor" href="#updates-und-deinstallieren" aria-hidden="true" tabindex="-1">#</a></h2>
+<details>
+  <summary>Wie bekomme ich eine neue Version?</summary>
+  <div><p>Unter <span class="path">Einstellungen › Info &amp; Hilfe › Updates</span> auf <b>Jetzt suchen</b>, oder im Symbol in der Menüleiste <b>Nach Updates suchen …</b>. Gibt es eine neue Version, lädt CaptureBar sie und öffnet das Fenster; zieh CaptureBar in „Programme“ und starte es neu. Alle Versionen stehen auch auf der <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Download-Seite</a>.</p></div>
+</details>
+<details>
+  <summary>Wie entferne ich CaptureBar?</summary>
+  <div><ol>
+    <li>Wenn du die Mac-Tasten verwendest: <span class="path">Einstellungen › Tastenkürzel</span> › <b>Zurück zu ctrl+shift</b>. Sonst bleiben die Bildschirmfoto-Tasten von macOS aus.</li>
+    <li><b>Beim Anmelden starten</b> ausschalten, CaptureBar beenden und aus „Programme“ in den Papierkorb legen.</li>
+  </ol>
+  <p>Deine Bilder und Metadaten-Dateien bleiben in ihren Ordnern.</p></div>
+</details>
+
+<p>Keine Antwort gefunden? Schau in die <a href="tours.html">geführten Touren</a> oder die <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Versionshinweise</a>.</p>
+
+    </article>
+    <nav class="pager" aria-label="Weitere Seiten"><a class="prev" href="shortcuts.html"><small>Zurück</small><b>Tastenkürzel</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="Auf dieser Seite"><h2>Auf dieser Seite</h2><ul><li><a href="#erste-schritte">Erste Schritte</a></li><li><a href="#die-leiste">Die Leiste</a></li><li><a href="#tastenkuerzel">Tastenkürzel</a></li><li><a href="#dateien-und-ordner">Dateien und Ordner</a></li><li><a href="#ki-und-datenschutz">KI und Datenschutz</a></li><li><a href="#updates-und-deinstallieren">Updates und Deinstallieren</a></li></ul></aside>
+</div>
+<footer class="site">CaptureBar-Hilfe für Version 1.0.3 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest/download/CaptureBar.dmg">CaptureBar laden</a> · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Versionshinweise</a><br>Diese Seiten laden nichts von anderen Servern: keine Cookies, kein Tracking.</footer>
+</body>
+</html>
