@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://capturerama.korvira.app/sitemap.xml

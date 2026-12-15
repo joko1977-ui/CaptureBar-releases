@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CaptureRama · Screenshots, projects and guides · Mac &amp; Windows</title>
+<meta name="description" content="Screenshots, reports and guides on macOS 26. Windows 11 preview. · Screenshots, Berichte und Anleitungen für macOS 26. Vorschau für Windows 11.">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="de" href="https://capturerama.korvira.app/de/index.html">
+<link rel="alternate" hreflang="en" href="https://capturerama.korvira.app/en/index.html">
+<link rel="alternate" hreflang="x-default" href="https://capturerama.korvira.app/">
+<link rel="icon" type="image/png" href="assets/favicon-32.png">
+<link rel="stylesheet" href="assets/help.css">
+<script>
+(function () {
+  var lang = null;
+  try { lang = localStorage.getItem("capturebar-help:lang"); } catch (e) {}
+  if (lang !== "de" && lang !== "en") {
+    var list = navigator.languages || [navigator.language || "en"];
+    lang = list.some(function (l) { return /^de/i.test(l); }) ? "de" : "en";
+  }
+  var page = (location.search.match(/[?&]page=([\w-]+)/) || [])[1] || "index";
+  location.replace(lang + "/" + page + ".html" + location.hash);
+})();
+</script>
+</head>
+<body>
+<main style="max-width:520px;margin:15vh auto;padding:0 16px;text-align:center">
+  <img src="assets/icon-64.png" alt="" width="64" height="64">
+  <h1>CaptureRama</h1>
+  <p><a class="button" href="de/index.html" hreflang="de">Auf Deutsch</a>
+     <a class="button secondary" href="en/index.html" hreflang="en">In English</a></p>
+  <p><a href="de/help.html" hreflang="de">Hilfe</a> · <a href="en/help.html" hreflang="en">Help</a></p>
+  <p><small><a href="de/legal.html" hreflang="de">Impressum</a> · <a href="de/privacy.html" hreflang="de">Datenschutz</a> ·
+     <a href="en/legal.html" hreflang="en">Legal notice</a> · <a href="en/privacy.html" hreflang="en">Privacy</a></small></p>
+</main>
+</body>
+</html>

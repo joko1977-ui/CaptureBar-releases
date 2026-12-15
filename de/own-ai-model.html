@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eigenes KI-Modell anbinden – CaptureRama-Hilfe</title>
+<meta name="description" content="Ein Modell, das du selbst betreibst, ordnet die Bilder ein – mit Ollama, LM Studio oder llama.cpp auf diesem Mac, in deinem Netzwerk oder auf einem Server mit OpenAI-kompatibler Schnittstelle. Statt Apple Intelligence oder wenn es nicht kann.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://capturerama.korvira.app/de/own-ai-model.html">
+<link rel="alternate" hreflang="de" href="https://capturerama.korvira.app/de/own-ai-model.html">
+<link rel="alternate" hreflang="en" href="https://capturerama.korvira.app/en/own-ai-model.html">
+<link rel="alternate" hreflang="x-default" href="https://capturerama.korvira.app/en/own-ai-model.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CaptureRama">
+<meta property="og:title" content="Eigenes KI-Modell anbinden – CaptureRama-Hilfe">
+<meta property="og:description" content="Ein Modell, das du selbst betreibst, ordnet die Bilder ein – mit Ollama, LM Studio oder llama.cpp auf diesem Mac, in deinem Netzwerk oder auf einem Server mit OpenAI-kompatibler Schnittstelle. Statt Apple Intelligence oder wenn es nicht kann.">
+<meta property="og:url" content="https://capturerama.korvira.app/de/own-ai-model.html">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://capturerama.korvira.app/assets/og-de.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CaptureRama: die schmale Leiste für Bildschirmfotos auf dem Mac, daneben ein Vorschaubild">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Zurück", "next": "Weiter", "again": "Von vorn", "allSteps": "Alle Schritte", "hideSteps": "Liste ausblenden", "progress": "%1 von %2 erledigt", "cancelled": "Abgebrochen – nichts aufgenommen.", "captured": "Aufgenommen: %1 × %2 Pixel", "shots": "Bilder: %1", "nothing": "Nichts gefunden."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body class="help-page">
+<a class="skip" href="#content">Zum Inhalt springen</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Inhalt der Hilfe" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureRama</b></a>
+  <nav class="site-nav" aria-label="Website"><a href="index.html">Start</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Preise</a><a href="help.html" aria-current="true">Hilfe</a></nav>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Hilfe durchsuchen …" aria-label="Hilfe durchsuchen …" data-index="../assets/search-de.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Hell oder dunkel" title="Hell oder dunkel"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../en/own-ai-model.html" hreflang="en" lang="en" data-lang="en">English</a>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Inhalt der Hilfe">
+    <div class="sidebar-site"><a href="index.html">Start</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Preise</a><a href="help.html" aria-current="true">Hilfe</a></div><h2>Start</h2><ul><li><a href="help.html">Übersicht</a></li><li><a href="getting-started.html">Erste Schritte</a></li><li><a href="windows.html">Windows-Vorschau</a></li><li><a href="workspace.html">Arbeitsbereich</a></li><li><a href="workflow.html">Aufnahmeablauf</a></li><li><a href="tours.html">Geführte Touren</a></li></ul><h2>Anleitungen</h2><ul><li><a href="first-series.html">Die erste Serie</a></li><li><a href="choose-area.html">Bereich wählen</a></li><li><a href="fixed-area.html">Fester Bereich</a></li><li><a href="switch-profiles.html">Zwischen Kunden wechseln</a></li><li><a href="mark-up.html">Markieren und schwärzen</a></li><li><a href="find-again.html">Screenshots wiederfinden</a></li><li><a href="own-ai-model.html" aria-current="page">Eigenes KI-Modell anbinden</a></li><li><a href="record-video.html">Video aufnehmen</a></li><li><a href="trim-gif.html">Video kürzen und als GIF sichern</a></li><li><a href="mac-keys.html">Die Mac-Tasten verwenden</a></li></ul><h2>Funktionen</h2><ul><li><a href="capture.html">Aufnehmen</a></li><li><a href="scrolling-capture.html">Scrollende Aufnahme</a></li><li><a href="pin-measure.html">Anheften und messen</a></li><li><a href="bar.html">Die Leiste</a></li><li><a href="profiles-series.html">Profile und Serien</a></li><li><a href="guide-export.html">Serie als Anleitung</a></li><li><a href="ai-metadata.html">KI und Metadaten</a></li><li><a href="speech.html">Untertitel und Sprachnotizen</a></li><li><a href="shortcuts-app.html">Kurzbefehle-App und Links</a></li><li><a href="settings.html">Einstellungen</a></li></ul><h2>Nachschlagen</h2><ul><li><a href="pro.html">Konto, Free, Basic und Pro</a></li><li><a href="shortcuts.html">Tastenkürzel</a></li><li><a href="faq.html">Häufige Fragen</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+<p class="page-platform">macOS 26 · <a href="windows.html">Windows-Hilfe</a></p>
+
+<span class="eyebrow">Anleitung · 5 Minuten</span>
+<h1>Eigenes KI-Modell anbinden</h1>
+<p class="lead">Apple Intelligence ordnet die Bilder auf deinem Mac ein. Dein eigenes Modell kann das auch: auf einem Mac ohne Apple Intelligence (etwa einem Intel-Mac), mit einem größeren Modell als Apples, oder für Bilder ohne Text, die nur ein Modell versteht, das Bilder sehen kann. Jeder Server mit OpenAI-kompatibler Schnittstelle geht&nbsp;– auf diesem Mac, in deinem Netzwerk oder anderswo.</p>
+
+<div class="summary">
+  <div><b>Wo</b><span class="path">Einstellungen › KI</span>, für alle Profile</div>
+  <div><b>Server</b>Ollama, LM Studio, llama.cpp, jede andere Adresse mit OpenAI-kompatibler Schnittstelle</div>
+  <div><b>Pro Profil</b>„Bilder mit KI einordnen“, „Nur mit einem Modell auf diesem Mac“</div>
+  <div><b>Edition</b>Pro</div>
+</div>
+<p>Bilder mit KI einordnen gehört zu <span class="badge pro">Pro</span>&nbsp;– mit Apples Modell genauso wie mit deinem eigenen. Siehe <a href="pro.html">Konto, Free, Basic und Pro</a>.</p>
+
+<h2 id="schritt-fuer-schritt-mit-ollama-auf-diesem-mac">Schritt für Schritt, mit Ollama auf diesem Mac<a class="anchor" href="#schritt-fuer-schritt-mit-ollama-auf-diesem-mac" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol class="steps">
+  <li>
+    <h3 id="ollama-installieren-und-ein-modell-laden">Ollama installieren und ein Modell laden<a class="anchor" href="#ollama-installieren-und-ein-modell-laden" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Installiere Ollama von <code>ollama.com</code> (oder mit <code>brew install ollama</code>) und starte es. Dann lädst du im Terminal ein Modell, zum Beispiel mit <code>ollama pull dein-modell</code>&nbsp;– statt <code>dein-modell</code> den Namen des Modells, das du ausgesucht hast. Welches passt, steht unter <a href="#welches-modell">Welches Modell?</a></p>
+  </li>
+  <li>
+    <h3 id="das-modell-in-capturerama-waehlen">Das Modell in CaptureRama wählen<a class="anchor" href="#das-modell-in-capturerama-waehlen" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Öffne <span class="path">Einstellungen › KI</span>. Bei <b>Einordnen mit</b> wählst du <b>Externes Modell</b>&nbsp;– oder <b>Apple Intelligence, sonst das externe Modell</b>, wenn Apples Modell zuerst drankommen soll. Bei <b>Server</b> wählst du <b>Ollama</b>: Die Adresse <code>http://localhost:11434/v1</code> steht dann schon da, und das Schild neben <b>Wo</b> sagt grün <b>Auf diesem Mac</b>.</p>
+  </li>
+  <li>
+    <h3 id="modell-aussuchen-und-testen">Modell aussuchen und testen<a class="anchor" href="#modell-aussuchen-und-testen" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Der Listen-Knopf neben <b>Modell</b> zeigt die Modelle, die Ollama hat; wähl deins (oder tipp seinen Namen ein und drück <kbd>Return</kbd>). Dann klick auf <b>Verbindung testen</b>: CaptureRama schickt ein erfundenes Beispiel&nbsp;– „Your password has expired“ aus dem Acme Portal&nbsp;– und zeigt, wie lange die Antwort gedauert hat und welchen Titel das Modell vergeben hat, z. B. <b>Antwort nach 1,4 s: „Abgelaufenes Passwort im Acme Portal“</b>.</p>
+    <figure><img src="../assets/img/de/settings-ai.png" alt="Einstellungen › KI: Einordnen mit „Apple Intelligence, sonst das externe Modell“; beim externen Modell der Server Ollama, die Adresse http://localhost:11434/v1, grün „Auf diesem Mac“ und das Modell your-model:latest; nach „Verbindung testen“ grün die Antwort nach 1,4 s mit dem Titel „Abgelaufenes Passwort im Acme Portal“; darunter API-Schlüssel, „Was das Modell bekommt“ und „Mehr“" width="720" height="985" loading="lazy"></figure>
+  </li>
+  <li>
+    <h3 id="pro-profil-einschalten">Pro Profil einschalten<a class="anchor" href="#pro-profil-einschalten" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Unter <span class="path">Einstellungen › Profile › ⓘ › KI &amp; Metadaten</span> schaltest du <b>Bilder mit KI einordnen</b> ein. Die Zeile darunter nennt das Modell, das antwortet, mit seinem Namen, z. B. grün <b>„dein-modell:latest&nbsp;– Ollama auf diesem Mac“</b>. Ab jetzt bekommt jedes Bild dieses Profils Titel, Beschreibung, Kategorie, Stichwörter und Namen&nbsp;– siehe <a href="ai-metadata.html">KI und Metadaten</a>.</p>
+  </li>
+</ol>
+
+<h2 id="die-drei-moeglichkeiten">Die drei Möglichkeiten<a class="anchor" href="#die-drei-moeglichkeiten" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>Einordnen mit</th><th>Was passiert</th><th>Gut für</th></tr></thead>
+  <tbody>
+    <tr><td><b>Apple Intelligence</b></td><td>Apples Modell auf diesem Mac. Nichts verlässt den Mac.</td><td>Macs mit Apple Intelligence</td></tr>
+    <tr><td><b>Externes Modell</b></td><td>Nur dein Modell antwortet.</td><td>Macs ohne Apple Intelligence, ein größeres Modell, Bilder ohne Text</td></tr>
+    <tr><td><b>Apple Intelligence, sonst das externe Modell</b></td><td>Zuerst Apples Modell. Dein Modell antwortet, wenn Apples nicht kann: Es ist ausgeschaltet oder wird noch geladen, die Sprache des Bilds wird nicht unterstützt, der Text ist ihm zu lang (über 3500 Zeichen, wenn dein Modell unter <b>Mehr</b> mehr bekommen darf)&nbsp;– oder es lehnt ab, das Bild zu beschreiben.</td><td>Apples Modell für den Alltag, deins für den Rest</td></tr>
+  </tbody>
+</table></div>
+<p>Auf einem Mac, auf dem Apple Intelligence nicht laufen kann, stehen die beiden Apple-Möglichkeiten mit „(nicht auf diesem Mac)“ da, und wenn du in einem Profil KI einschaltest, wählt CaptureRama <b>Externes Modell</b> für dich.</p>
+
+<h2 id="andere-server">Andere Server<a class="anchor" href="#andere-server" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>LM Studio:</b> Lade ein Modell, starte den lokalen Server von LM Studio und wähl bei <b>Server</b> <b>LM Studio</b> (<code>http://localhost:1234/v1</code>).</li>
+  <li><b>llama.cpp:</b> Starte <code>llama-server -m dein-modell.gguf --port 8080</code> und wähl <b>llama.cpp-Server</b> (<code>http://localhost:8080/v1</code>). Er bietet genau ein Modell an; CaptureRama nimmt es von selbst.</li>
+  <li><b>Jede andere Adresse:</b> Wähl <b>Andere Adresse</b> und tipp sie ein, z. B. <code>http://192.168.1.20:11434/v1</code> für einen Computer in deinem Netzwerk oder <code>https://ai.example.com/v1</code> für einen Server anderswo. Die meisten Server erwarten <code>/v1</code> am Ende; fehlt es und hat der Server dort keine Modell-Liste, bietet CaptureRama <b>Meintest du … /v1?</b> an. Will der Server einen Schlüssel, gehört er in <b>API-Schlüssel (optional)</b>.</li>
+</ul>
+<p>Die Adresse gilt, sobald du <kbd>Return</kbd> drückst oder das Feld verlässt&nbsp;– nicht während du tippst, also wird auch keine halb getippte Adresse angefragt.</p>
+
+<h2 id="bilder-nicht-nur-text">Bilder, nicht nur Text<a class="anchor" href="#bilder-nicht-nur-text" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Normalerweise bekommt das Modell den erkannten Text, die App und den Fenstertitel. Mit <b>Auch das Bild senden</b> (unter <b>Was das Modell bekommt</b>) bekommt es auch das Bild, als JPEG mit höchstens 1024 Pixeln an der langen Seite. Dafür braucht es ein Modell, das Bilder lesen kann (ein Vision-Modell); dann bekommt auch ein Foto oder ein Diagramm ohne Text eine Beschreibung. Ein Modell, das keine Bilder lesen kann, meldet sich einmal&nbsp;– CaptureRama schickt ihm dann nur den Text. Apples Modell bekommt das Bild nie.</p>
+
+<h2 id="datenschutz">Datenschutz: Was wohin geht<a class="anchor" href="#datenschutz" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Das Schild neben <b>Wo</b> zeigt es auf einen Blick:</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Schild</th><th>Wo das Modell ist</th><th>Was den Mac verlässt</th></tr></thead>
+  <tbody>
+    <tr><td><b>Auf diesem Mac</b> (grün)</td><td><code>localhost</code>, <code>127.0.0.1</code></td><td>Nichts&nbsp;– CaptureRama sendet nur an diesen Mac.</td></tr>
+    <tr><td><b>In deinem lokalen Netzwerk</b> (orange)</td><td>ein Computer zu Hause oder im Büro, z. B. <code>192.168.1.20</code> oder <code>mac-studio.local</code></td><td>Der erkannte Text, App- und Fenstertitel&nbsp;– und das Bild, wenn eingeschaltet. Über <code>http</code> unverschlüsselt: Das Schild sagt dann „unverschlüsselt“ dazu.</td></tr>
+    <tr><td><b>Verlässt diesen Mac</b> (rot)</td><td>ein Server im Internet&nbsp;– nur über <code>https</code></td><td>Dasselbe, an diesen Server und seinen Betreiber, dessen Bedingungen gelten.</td></tr>
+  </tbody>
+</table></div>
+<ul>
+  <li><b>Nichts, bevor du zustimmst.</b> Für ein Modell außerhalb dieses Macs fragt CaptureRama zuerst: <b>„Bildschirmfotos an … senden?“</b> nennt, was dorthin geht&nbsp;– den erkannten Text (bis zu der Menge, die unter <b>Mehr</b> eingestellt ist, anfangs 3500 Zeichen), App- und Fenstertitel, das Bild, wenn eingeschaltet. Bis du auf <b>An … senden</b> klickst, geht nichts hin, nicht einmal die Frage nach der Modell-Liste. Es fragt wieder bei einer anderen Adresse und wenn du das Bild einschaltest.</li>
+  <li><b>Kundenarbeit bleibt auf dem Mac.</b> In einem Profil hält <b>Nur mit einem Modell auf diesem Mac</b> seine Bilder von einem Modell anderswo fern&nbsp;– sie ordnet dann Apple Intelligence oder ein Modell auf diesem Mac ein, oder keins. Der Schalter erscheint, solange dein Modell außerhalb dieses Macs ist.</li>
+  <li><b>Server, die weitergeben.</b> Manche Server reichen Anfragen an einen anderen Dienst weiter&nbsp;– zum Beispiel die Cloud-Modelle von Ollama (ihr Name endet auf <code>-cloud</code> oder <code>:cloud</code>). CaptureRama zählt sie als „verlässt diesen Mac“: rotes Schild, erst die Frage, und „Nur mit einem Modell auf diesem Mac“ hält sie zurück.</li>
+  <li><b>https außerhalb deines Netzwerks.</b> Adressen im Internet gehen nur mit <code>https</code> und einem Zertifikat, dem der Mac vertraut; selbst signierte Zertifikate gehen nicht. Tailscale-Adressen (<code>100.64.0.0</code> bis <code>100.127.255.255</code>) zählen auch als Internet&nbsp;– nimm <code>https</code>, z. B. mit <code>tailscale serve</code>.</li>
+  <li><b>Der Schlüssel bleibt im Schlüsselbund</b> („CaptureRama&nbsp;– AI model“), gebunden an diese Adresse: Er geht nie an eine andere, und CaptureRama folgt keinen Umleitungen. Über <code>http</code> in deinem Netzwerk geht er unverschlüsselt mit, wie der Text. Er bleibt für seine Adresse gespeichert, bis du ihn entfernst&nbsp;– auch wenn du zu einer anderen Adresse oder zu Apple Intelligence wechselst: Wähl die Adresse wieder und klick auf <b>Schlüssel entfernen</b>, oder lösch ihn in der Schlüsselbundverwaltung.</li>
+  <li><b>Gesprochenes bleibt auf dem Mac.</b> Untertitel, Transkripte und Sprachnotizen macht das Sprachmodell von macOS; sie gehen nie an ein externes Modell, und CaptureRama schickt die Aufnahmen nirgendwohin. Siehe <a href="speech.html">Untertitel und Sprachnotizen</a>.</li>
+  <li><b>Die Metadaten sagen, wer geantwortet hat:</b> <code>provider</code> (<code>apple</code> oder <code>openai-compatible</code>), <code>server</code> (z. B. <code>localhost:11434</code>), <code>model</code> und <code>imageSent</code>.</li>
+  <li><b>Lokales Netzwerk:</b> Wenn CaptureRama zum ersten Mal einen Computer in deinem Netzwerk anfragt, fragt macOS, ob es das lokale Netzwerk nutzen darf. Erlaube es&nbsp;– oder später unter <span class="path">Systemeinstellungen › Datenschutz &amp; Sicherheit › Lokales Netzwerk</span>.</li>
+</ul>
+<div class="callout warn"><div><p><b>„Apple Intelligence, sonst das externe Modell“</b> schickt auch die Bilder, die Apples Modell nicht beschreiben will&nbsp;– das können genau die heiklen sein. Schalt für das Profil eines Kunden <b>Nur mit einem Modell auf diesem Mac</b> ein.</p></div></div>
+
+<h2 id="welches-modell">Welches Modell?<a class="anchor" href="#welches-modell" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>Klein reicht.</b> Ein kompaktes Instruktionsmodell mit 3 bis 8 Milliarden Parametern gibt gute Titel, Kategorien und Stichwörter&nbsp;– und antwortet auf einem aktuellen Mac in wenigen Sekunden.</li>
+  <li><b>Für Bilder ohne Text</b> brauchst du ein Modell, das Bilder lesen kann (ein Vision-Modell).</li>
+  <li><b>Denkende Modelle</b> denken vor der Antwort nach und haben dann oft keinen Platz mehr&nbsp;– nimm eins, das gleich antwortet.</li>
+  <li><b>Die Sprache:</b> Das Modell antwortet in der Sprache von CaptureRama. Sehr kleine Modelle rutschen manchmal ins Englische.</li>
+</ul>
+
+<h2 id="gut-zu-wissen">Gut zu wissen<a class="anchor" href="#gut-zu-wissen" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>Ein Bild nach dem anderen.</b> Das Modell beantwortet die Bilder der Reihe nach, im Hintergrund. Aufnehmen wartet nie darauf: Bild und Text sind sofort gesichert, die KI-Felder kommen danach.</li>
+  <li><b>Späte Antworten benennen nicht um.</b> Kommt eine Antwort mehr als 5 Minuten nach dem Bild, behält die Datei ihren Namen&nbsp;– vielleicht hast du sie da schon verschickt. Titel, Beschreibung und der Rest kommen trotzdem in die Metadaten-Datei, und die Suche findet sie.</li>
+  <li><b>„Verbindung testen“ wartet, bis es dran ist:</b> Ist das Modell gerade mit einem Bild beschäftigt, kommt der Test als Nächstes und sagt, wie lange er gewartet hat.</li>
+  <li><b>Mehr</b> stellt ein, wie lange CaptureRama auf eine Antwort wartet (30 Sekunden bis 5 Minuten) und wie viel Text es höchstens schickt.</li>
+</ul>
+
+<h2 id="wenn-etwas-nicht-klappt">Wenn etwas nicht klappt<a class="anchor" href="#wenn-etwas-nicht-klappt" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>„Keine Modelle gefunden&nbsp;– läuft Ollama?“</b> Starte den Server. Prüf die Adresse: Die meisten Server wollen <code>/v1</code> am Ende.</li>
+  <li><b>„Das KI-Modell unter … antwortet nicht&nbsp;– läuft es?“</b> CaptureRama sagt das einmal, nicht bei jedem Bild; bis der Server wieder antwortet, werden Bilder ohne KI-Felder gesichert, dann heißt es „Das KI-Modell antwortet wieder.“</li>
+  <li><b>„… hat länger als 60 Sekunden gebraucht.“</b> Die erste Anfrage lädt das Modell, das kann dauern. Nimm ein kleineres Modell oder mehr Zeit unter <b>Mehr</b>.</li>
+  <li><b>„… kann keine Bilder lesen&nbsp;– es bekommt nur den Text.“</b> Schalt <b>Auch das Bild senden</b> aus oder nimm ein Vision-Modell.</li>
+  <li><b>„… denkt vor dem Antworten nach und hatte dann keinen Platz mehr.“</b> Nimm ein Modell, das ohne Nachdenken antwortet.</li>
+  <li><b>„macOS lässt CaptureRama nicht ins lokale Netzwerk.“</b> Erlaube es unter <span class="path">Systemeinstellungen › Datenschutz &amp; Sicherheit › Lokales Netzwerk</span>.</li>
+  <li><b>„Dieser Mac vertraut dem Zertifikat von … nicht.“</b> Der Server braucht ein Zertifikat einer vertrauenswürdigen Stelle; selbst signierte gehen nicht.</li>
+  <li><b>Antworten brechen bei langen Texten ab (Ollama):</b> Gib Ollama mehr Kontext, z. B. indem du es mit <code>OLLAMA_CONTEXT_LENGTH=8192</code> startest, oder wähl unter <b>Mehr</b> weniger Text.</li>
+</ul>
+
+    </article>
+    <nav class="pager" aria-label="Weitere Seiten"><a class="prev" href="find-again.html"><small>Zurück</small><b>Screenshots wiederfinden</b></a><a class="next" href="record-video.html"><small>Weiter</small><b>Video aufnehmen</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="Auf dieser Seite"><h2>Auf dieser Seite</h2><ul><li><a href="#schritt-fuer-schritt-mit-ollama-auf-diesem-mac">Schritt für Schritt, mit Ollama auf diesem Mac</a></li><li><a href="#die-drei-moeglichkeiten">Die drei Möglichkeiten</a></li><li><a href="#andere-server">Andere Server</a></li><li><a href="#bilder-nicht-nur-text">Bilder, nicht nur Text</a></li><li><a href="#datenschutz">Datenschutz: Was wohin geht</a></li><li><a href="#welches-modell">Welches Modell?</a></li><li><a href="#gut-zu-wissen">Gut zu wissen</a></li><li><a href="#wenn-etwas-nicht-klappt">Wenn etwas nicht klappt</a></li></ul></aside>
+</div>
+<footer class="site"><nav class="foot-nav" aria-label="Website"><a href="index.html">Start</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Preise</a><a href="help.html">Hilfe</a><a href="tours.html">Touren</a><a href="https://konto.korvira.app">Konto</a><a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Versionshinweise</a><a href="legal.html">Impressum</a><a href="privacy.html">Datenschutz</a></nav><p>CaptureRama für macOS 26 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest">Für Mac laden</a> · <a href="windows.html">Windows-Vorschau</a></p><p>Diese Seiten laden nichts von anderen Servern: keine Cookies, kein Tracking.</p></footer>
+</body>
+</html>
