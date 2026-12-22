@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings – CaptureRama Help</title>
+<meta name="description" content="All settings pages at a glance – General, Capture, Profiles, Looks, Bar, Shortcuts, AI, Account, About &amp; Help – and which of them apply per profile.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://capturerama.korvira.app/en/settings.html">
+<link rel="alternate" hreflang="de" href="https://capturerama.korvira.app/de/settings.html">
+<link rel="alternate" hreflang="en" href="https://capturerama.korvira.app/en/settings.html">
+<link rel="alternate" hreflang="x-default" href="https://capturerama.korvira.app/en/settings.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CaptureRama">
+<meta property="og:title" content="Settings – CaptureRama Help">
+<meta property="og:description" content="All settings pages at a glance – General, Capture, Profiles, Looks, Bar, Shortcuts, AI, Account, About &amp; Help – and which of them apply per profile.">
+<meta property="og:url" content="https://capturerama.korvira.app/en/settings.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:image" content="https://capturerama.korvira.app/assets/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CaptureRama: the slim bar for screenshots on the Mac, next to a thumbnail">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Back", "next": "Next", "again": "Start again", "allSteps": "All steps", "hideSteps": "Hide list", "progress": "%1 of %2 done", "cancelled": "Cancelled – nothing captured.", "captured": "Captured: %1 × %2 pixels", "shots": "Pictures: %1", "nothing": "Nothing found."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body class="help-page">
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Contents of the help" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureRama</b></a>
+  <nav class="site-nav" aria-label="Website"><a href="index.html">Home</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Prices</a><a href="help.html" aria-current="true">Help</a></nav>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Search the help …" aria-label="Search the help …" data-index="../assets/search-en.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Light or dark" title="Light or dark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../de/settings.html" hreflang="de" lang="de" data-lang="de" aria-label="Deutsch" title="Deutsch">DE</a>
+  <button class="icon-button account" type="button" popovertarget="account-menu" aria-label="Account" title="Account"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></button><nav class="account-menu" id="account-menu" aria-label="Account" popover><a href="https://konto.korvira.app/?lang=en"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><span>Sign in or open the account</span></a><a href="https://konto.korvira.app/macs?lang=en"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="5" width="15" height="10.5" rx="1.5"/><path d="M2.5 18.5h19"/></svg><span>Macs</span></a><a href="https://konto.korvira.app/licences?lang=en"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5V5A1.5 1.5 0 0 1 5 3.5h7.5L21 12l-8.5 8.5z"/><circle cx="8" cy="8" r="1.4"/></svg><span>Licences and invoices</span></a><a href="https://konto.korvira.app/team?lang=en"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5"/><circle cx="17" cy="9.5" r="2.4"/><path d="M15.5 14.6c2.5-.3 4.4.9 5 3.9"/></svg><span>Manage the team</span></a><a href="https://konto.korvira.app/support?lang=en"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.7M12 17h.01"/></svg><span>Help &amp; support</span></a></nav>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Contents of the help">
+    <div class="sidebar-site"><a href="index.html">Home</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Prices</a><a href="help.html" aria-current="true">Help</a></div><h2>Start</h2><ul><li><a href="help.html">Overview</a></li><li><a href="getting-started.html">Getting started</a></li><li><a href="windows.html">Windows preview</a></li><li><a href="workspace.html">Workspace</a></li><li><a href="workflow.html">Capture workflow</a></li><li><a href="tours.html">Guided tours</a></li></ul><h2>Tutorials</h2><ul><li><a href="first-series.html">Your first series</a></li><li><a href="choose-area.html">Choosing an area</a></li><li><a href="fixed-area.html">Fixed area</a></li><li><a href="switch-profiles.html">Switching customers</a></li><li><a href="mark-up.html">Marking up and redacting</a></li><li><a href="find-again.html">Finding screenshots again</a></li><li><a href="own-ai-model.html">Connecting your own AI model</a></li><li><a href="record-video.html">Recording a video</a></li><li><a href="trim-gif.html">Trimming a video and saving it as a GIF</a></li><li><a href="mac-keys.html">Using the Mac&#x27;s keys</a></li></ul><h2>Features</h2><ul><li><a href="capture.html">Capturing</a></li><li><a href="scrolling-capture.html">Scrolling capture</a></li><li><a href="pin-measure.html">Pin and measure</a></li><li><a href="bar.html">The bar</a></li><li><a href="profiles-series.html">Profiles and series</a></li><li><a href="guide-export.html">Series as a guide</a></li><li><a href="ai-metadata.html">AI and metadata</a></li><li><a href="speech.html">Subtitles and voice notes</a></li><li><a href="shortcuts-app.html">Shortcuts app and links</a></li><li><a href="settings.html" aria-current="page">Settings</a></li></ul><h2>Reference</h2><ul><li><a href="pro.html">Account, Free, Basic and Pro</a></li><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="faq.html">FAQ</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+<p class="page-platform">macOS 26 · <a href="windows.html">Windows help</a></p>
+
+<span class="eyebrow">Feature</span>
+<h1>Settings</h1>
+<p class="lead">The gear on the bar opens Settings; a second click or <kbd>Esc</kbd> closes them. The menu bar icon has <b>Settings …</b> too. The window opens on the bar's screen.</p>
+
+<p>On the left, the pages come in this order: <b>General</b>, <b>Capture</b>, <b>Profiles</b>, <b>Looks</b>, <b>Bar</b>, <b>Shortcuts</b>, <b>AI</b>, <b>Account</b> and <b>About &amp; Help</b>. What belongs to Basic or Pro carries a mark in CaptureRama and here&nbsp;– see <a href="pro.html">Account, Free, Basic and Pro</a>.</p>
+
+<div class="callout"><div><p><b>Per profile or for all?</b> Folder, file names, format, timer, pointer, video and whether AI classifies the pictures belong to the <b>profile</b>&nbsp;– you find them under <span class="path">Profiles › ⓘ</span>. Looks, the bar, shortcuts, the AI model, language, sound and updates apply to <b>all</b>.</p></div></div>
+
+<div class="tour" data-title="Tour: The settings">
+  <div class="tour-stage"><img src="../assets/img/en/settings-capture.png" alt="CaptureRama's settings window on the Capture page" width="720" height="560"></div>
+  <ol class="tour-steps">
+    <li data-px="18,52,195,32"><b>General</b>&nbsp;– The first page in the list: language, open at login, the shutter sound, the permissions&nbsp;– Screen Recording, with Pro also Camera and Input Monitoring for videos&nbsp;– and the update check. Open the settings with the gear on the bar or from the menu bar icon.</li>
+    <li data-px="18,97,195,32"><b>Capture</b>&nbsp;– The page for every day, and the one the settings open on: capture from here, see where the pictures go, and start series.</li>
+    <li data-px="239,50,465,318"><b>Capture now</b>&nbsp;– All seven capture modes as big buttons, with their shortcut below. Fixed area, Text and Video belong to Basic, the scrolling capture to Pro. The window steps aside while capturing and is never in the picture.</li>
+    <li data-px="239,432,465,128"><b>Folder</b>&nbsp;– Which profile is active and where its pictures go. “Change …” picks another folder, “Show in Finder” opens it. Below, in <b>Series</b>, you start and end series, see the running one and choose earlier ones again. Further down: the fixed area, “After each capture” with the floating thumbnail, “Pin and measure” and the recent captures. Timer, pointer and format are set by each profile.</li>
+    <li data-px="18,129,195,32"><b>Profiles</b>&nbsp;– One profile per customer or project, each with its own folder, file names, series and AI settings. ⓘ opens a profile's page. More profiles belong to Pro.</li>
+    <li data-px="18,174,195,32"><b>Looks</b>&nbsp;– Everything you see of the bar: preview, eleven looks, the size (75–150 %), where the bar sits&nbsp;– edge, position, screen, hiding automatically or completely&nbsp;– and the capture effect.</li>
+    <li data-px="18,206,195,32"><b>Bar</b>&nbsp;– Which buttons the bar shows, and “New series from the bar”: how long the field for a new series' name waits.</li>
+    <li data-px="18,238,195,32"><b>Shortcuts</b>&nbsp;– Every shortcut can be changed. If you like, CaptureRama also takes over the Mac's screenshot keys here (⇧⌘3, ⇧⌘4, ⇧⌘5, ⌃⇧⌘3, ⌃⇧⌘4).</li>
+    <li data-px="18,283,195,32"><b>AI</b>&nbsp;– Pro: which model classifies the pictures&nbsp;– Apple Intelligence, your own model on a server with an OpenAI-compatible API (Ollama, LM Studio, llama.cpp), or Apple first and yours when it can't. With “Test connection”.</li>
+    <li data-px="18,328,195,32"><b>Account</b>&nbsp;– Your edition, the address you are signed in with, “Check the account”, buying or upgrading, the customer area and signing out.</li>
+    <li data-px="18,360,195,32"><b>About &amp; Help</b>&nbsp;– The version and “Quick help” with the link to this online help.</li>
+  </ol>
+</div>
+
+
+<p class="related-work">Choose projects and templates in <a href="workspace.html">Workspace</a>. <a href="workflow.html">Capture workflow</a> includes fixed masks, watermarks, file names and intervals.</p>
+
+<h2 id="general">General<a class="anchor" href="#general" aria-hidden="true" tabindex="-1">#</a></h2>
+<figure><img src="../assets/img/en/settings-general.png" alt="Settings › General: language, open at login, sound, permission – Screen Recording and Input Monitoring allowed, Camera not allowed yet with “Open Privacy &amp; Security …” – and updates with “Check now”" width="720" height="920" loading="lazy"></figure>
+<ul>
+  <li><b>Language:</b> Like macOS, English or German. The new language is used after a restart&nbsp;– <b>Restart now</b> does that.</li>
+  <li><b>Open at login.</b> If macOS wants a confirmation, <b>Open Login Items …</b> takes you there.</li>
+  <li><b>Sound:</b> the shutter sound, for all profiles.</li>
+  <li><b>Permission:</b> whether screen recording is allowed. With <span class="badge pro">Pro</span>, <b>Camera</b> and <b>Input Monitoring</b> are listed below it too&nbsp;– for videos with the camera picture and with pressed keys, see <a href="faq.html#input-monitoring">Why does CaptureRama want Input Monitoring?</a>. Where something isn't allowed yet, <b>Open Privacy &amp; Security …</b> leads to System Settings.</li>
+  <li><b>Updates</b>: <b>Check for updates once a day</b> (off at first) or <b>Check now</b>. When there is a new version, <b>Download CaptureRama … and open it</b> fetches it; then you drag CaptureRama into Applications as the first time and start it again. <b>Downloads and release notes</b> lead to the page with all versions.</li>
+</ul>
+<p>The update check only connects when you switch it on or click <b>Check now</b>. It reads a small file with the newest version number from github.com. GitHub sees your IP address and the version of CaptureRama, but no ID and nothing about your pictures is sent (see the <a href="privacy.html#updates">privacy policy</a>).</p>
+
+<h2 id="capture">Capture<a class="anchor" href="#capture" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>The page for every day:</p>
+<ul>
+  <li><b>Capture now:</b> the seven capture modes as buttons. “Fixed area” and “Text” belong to <span class="badge basic">Basic</span>, and so does “Video”; the <a href="scrolling-capture.html">scrolling capture</a> belongs to <span class="badge pro">Pro</span>.</li>
+  <li><b>Folder:</b> where the active profile's pictures go, with <b>Change …</b>.</li>
+  <li><b>Series:</b> the running series, a field for a new one's name <span class="badge basic">Basic</span>, earlier series <span class="badge basic">Basic</span> and <b>Series in a folder …</b> <span class="badge pro">Pro</span>; <b>Export as guide …</b> <span class="badge pro">Pro</span> turns the series into a <a href="guide-export.html">guide</a>.</li>
+  <li><b>Fixed area</b> <span class="badge basic">Basic</span>: the current frame, with <b>Draw the fixed area …</b>.</li>
+  <li><b>After each capture</b>: <b>Floating thumbnail</b>&nbsp;– the picture that shows up in the corner for a moment after each capture, to drag into Mail, Slack or the Finder. Switch it on or off here. See <a href="capture.html#after-each-capture">After each capture</a>.</li>
+  <li><b>Pin and measure</b> <span class="badge basic">Basic</span>: <b>Pin an area …</b> and <b>Measure …</b>, the switch <b>Pinned pictures appear in captures</b> and the switch <b>Magnifier with the colour while choosing an area</b> (both on at first). See <a href="pin-measure.html">Pin and measure</a>.</li>
+  <li><b>Recent captures</b> with a preview; a right-click on a picture also has <b>Pin to screen</b> <span class="badge basic">Basic</span>, on a video <b>Trim or save as GIF …</b> <span class="badge basic">Basic</span>.</li>
+</ul>
+<figure><img src="../assets/img/en/settings-capture-pin-measure.png" alt="Settings › Capture, section “Pin and measure”: the buttons “Pin an area …” and “Measure …” and the two switches, both on" width="496" height="270" loading="lazy"></figure>
+
+<h2 id="profiles">Profiles<a class="anchor" href="#profiles" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>With Basic or higher, choose a retention period under <b>General › Automatic cleanup</b>. Cleanup starts out off. <b>Check storage</b> counts recorded pictures directly in the profile folder. Each day the app moves old, unchanged pictures to the Trash. It skips series, edits, pictures with Finder tags, pins and voice notes. Turning off metadata pauses cleanup.</p>
+<p>The list of your profiles, each with a switch and ⓘ for its own page (General, File names, Capturing, Video, AI &amp; metadata). Every edition has the profile “Default”; more profiles belong to <span class="badge pro">Pro</span>. See <a href="profiles-series.html">Profiles and series</a>.</p>
+<p>On a profile's <b>Capturing</b> page, in the section <b>Personal data</b> <span class="badge pro">Pro</span>, the row <b>Personal data after each picture</b> sets what happens with e-mail addresses, phone numbers, IBANs, card numbers, links with tokens, codes and PINs, customer and order numbers, names and custom terms in every picture: <b>Off</b> (you search the picture yourself in the markup editor), <b>Suggest in the markup editor</b> or <b>Redact without asking</b>. <b>Look for</b> chooses the nine kinds. See <a href="mark-up.html#personal-data-after-each-picture">Personal data after each picture</a>.</p>
+<figure><img src="../assets/img/en/profile-capture-personal-data.png" alt="A profile's page, tab “Capturing”, section “Personal data”: “Personal data after each picture” set to “Suggest in the markup editor”, with “Look for” and eight ticked kinds below" width="496" height="266" loading="lazy"></figure>
+<p>On a profile's <b>Video</b> page, <b>Open the trim window after each video</b> <span class="badge basic">Basic</span> opens <a href="trim-gif.html">the trim window</a> as soon as a video is saved (off at first). Below <b>Sound</b> follow three sections <span class="badge pro">Pro</span>: <b>Subtitles and transcript</b> with the switch and the files to write (see <a href="speech.html#subtitles">Subtitles and voice notes</a>); <b>Camera</b> with <b>Camera in the video</b>, the camera, <b>Size</b>, <b>Mirror the picture</b> and <b>Back to the corner</b>; and <b>Pressed keys</b> with <b>Show pressed keys</b>, <b>Shows</b> and the state of <b>Input Monitoring</b>. See <a href="record-video.html#camera-in-the-video">Camera in the video</a> and <a href="record-video.html#show-pressed-keys">Show pressed keys</a>.</p>
+<figure><img src="../assets/img/en/profile-video-camera-keys.png" alt="The “Camera” and “Pressed keys” sections on a profile's “Video” tab, both switched on: Default camera, size Medium, Mirror the picture on; Shows “Shortcuts (with ⌘ or ⌃) and Esc, Return, Tab, arrows”, Input Monitoring allowed" width="496" height="513" loading="lazy"></figure>
+<p>At the bottom of the <b>AI &amp; metadata</b> tab is <b>Voice notes and speech</b> <span class="badge pro">Pro</span>: the spoken language of the profile's videos and voice notes and whether its speech model is ready&nbsp;– see <a href="speech.html#language">Language and speech model</a>.</p>
+
+<h2 id="looks">Looks<a class="anchor" href="#looks" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>With Team, use <b>Team look</b> to choose colours, a dot pattern and a logo. Export the look as a JSON file and import it on each Mac in the team.</p>
+<p>The team owner can share or remove the exported file in the customer area. Select <b>Follow the look in the customer area</b> on each participating Mac. Account checks and “Refresh team look” fetch the look. Your own settings apply if the team look is unavailable.</p>
+<figure><img src="../assets/img/en/settings-looks.png" alt="Settings › Looks: the preview of the bar and the first looks" width="720" height="560" loading="lazy"></figure>
+<figure><img src="../assets/img/en/settings-looks-all.png" alt="Settings › Looks: all eleven looks" width="560" height="655" loading="lazy"></figure>
+<p>Everything you see of the bar:</p>
+<ul>
+  <li><b>Preview of the bar:</b> your bar with its buttons, in the chosen look.</li>
+  <li><b>Look:</b> Standard, Liquid Glass, Paper, Terminal, Synthwave, Alien, Comic, Mecha, Retro Space, Sumi and Gothic Kawaii. Every edition has “Standard”; “Liquid Glass” and “Paper” belong to <span class="badge basic">Basic</span>, the other eight to <span class="badge pro">Pro</span>. The last five have patterns of their own: halftone dots, brushed steel with plates, a star field, a stroke of ink, hearts and stars. The windows keep following macOS's light or dark mode.</li>
+  <li><b>Size</b> <span class="badge basic">Basic</span>: from 75 % to 150 %, see <a href="bar.html#size">Size</a>.</li>
+  <li><b>Where the bar sits:</b> screen edge, position, screen <span class="badge pro">Pro</span>, <b>Automatically hide and show the bar</b> (see <a href="bar.html#auto-hide">Hide and show automatically</a>) and <b>Hide the bar</b>. See <a href="bar.html#where-the-bar-sits">Where the bar sits</a>.</li>
+  <li><b>Capture effect:</b> the picture flashes and flies into the bar.</li>
+</ul>
+
+<h2 id="bar">Bar<a class="anchor" href="#bar" aria-hidden="true" tabindex="-1">#</a></h2>
+<figure><img src="../assets/img/en/settings-bar.png" alt="Settings › Bar: which buttons the bar shows" width="720" height="560" loading="lazy"></figure>
+<ul>
+  <li><b>Buttons on the bar</b> <span class="badge basic">Basic</span>: every button except the gear can be switched off. Switched-off captures still work with their shortcuts and from the menu bar.</li>
+  <li><b>New series from the bar</b> <span class="badge basic">Basic</span>: how long the field for a new series' name waits before the series starts without a name&nbsp;– or <b>Off</b>, then it starts at once. In Free this is “Off”: the series starts at once, named after the date and time.</li>
+</ul>
+<p>More in <a href="bar.html">The bar</a>.</p>
+
+<h2 id="shortcuts">Shortcuts<a class="anchor" href="#shortcuts" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Assign your own shortcuts for <b>Repeat last area</b> and <b>Focus the bar</b>. The app remembers the last area for each profile until you quit. Use Tab or the arrow keys to move between buttons and Esc to return focus.</p>
+<figure><img src="../assets/img/en/settings-shortcuts.png" alt="Settings › Shortcuts: the top of the list of shortcuts" width="720" height="560" loading="lazy"></figure>
+<figure><img src="../assets/img/en/settings-shortcuts-all.png" alt="All shortcuts, including “Repeat last area” and “Focus the bar”" width="496" height="714" loading="lazy"></figure>
+<ul>
+  <li><b>Change one:</b> click a shortcut and press the new key combination. <kbd>Esc</kbd> cancels, <kbd>⌫</kbd> removes the shortcut. Combinations need ctrl, option or cmd, plus a letter, a digit or F1–F12.</li>
+  <li><b>Without a shortcut:</b> “Screen to the clipboard (no file)”, “Area to the clipboard (no file)”, “Pin an area” and “Measure and pick colours” (the last two <span class="badge basic">Basic</span>) have none at first&nbsp;– give them one if you use them often.</li>
+  <li><b>Voice note to the last picture</b> <span class="badge pro">Pro</span>: <kbd>ctrl+shift+0</kbd>, at the end of the list. It records a voice note for the picture in the markup editor in front, else for the last picture; pressed again, it saves the note. See <a href="speech.html#voice-notes">Voice notes for pictures</a>.</li>
+  <li><b>Taken?</b> If another app already holds the combination, CaptureRama says so&nbsp;– at start, here and in the bar's tooltip.</li>
+  <li><b>The Mac's screenshot keys:</b> see <a href="mac-keys.html">Using the Mac's screenshot keys</a>.</li>
+  <li><b>Restore standard shortcuts</b> sets everything back to ctrl+shift.</li>
+  <li><b>Shortcuts app and links</b> <span class="badge pro">Pro</span>, at the end: “Allow capturerama:// links” lets scripts, other apps and the Shortcuts app start captures, videos and series&nbsp;– see <a href="shortcuts-app.html">Shortcuts app and links</a>.</li>
+</ul>
+<p>All shortcuts at a glance: <a href="shortcuts.html">Shortcuts</a>.</p>
+
+<h2 id="ai">AI <span class="badge pro">Pro</span><a class="anchor" href="#ai" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>When switching AI servers, you can keep or remove the previous key. It stays bound to its original address.</p>
+<p>Which model classifies the pictures&nbsp;– for every profile that has <b>Classify pictures with AI</b> switched on:</p>
+<ul>
+  <li><b>Classify with:</b> <b>Apple Intelligence</b> (Apple's model on this Mac), <b>External model</b> (your own, on a server with an OpenAI-compatible API) or <b>Apple Intelligence, else the external model</b>. Below it, a line says whether Apple's model is ready on this Mac.</li>
+  <li><b>Server</b>, <b>Address</b> and <b>Model</b> for the external model: Ollama, LM Studio, llama.cpp or another address. The badge next to <b>Where</b> shows whether the model is <b>On this Mac</b>, <b>In your local network</b> or <b>Leaves this Mac</b>. <b>Test connection</b> sends a made-up sample and shows the answer.</li>
+  <li><b>API key (optional)</b>, only if the server asks for one&nbsp;– stored in the Keychain.</li>
+  <li><b>What the model gets:</b> the recognized text, the app and window title&nbsp;– and, with <b>Send the picture too</b>, the picture.</li>
+  <li><b>More:</b> how long to wait for an answer and how much text is sent at most.</li>
+</ul>
+<p>Nothing goes to a model outside this Mac before you confirm it. See <a href="own-ai-model.html">Connecting your own AI model</a>.</p>
+
+<h2 id="account">Account<a class="anchor" href="#account" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>In Free, the menu offers a Basic tip once there are ten recent captures. Snooze it for 30 days or turn it off here.</p>
+<p>The page for your Korvira account:</p>
+<ul>
+  <li><b>Your edition:</b> Free, Basic, Pro or Team&nbsp;– during the trial with the days that are left.</li>
+  <li><b>Signed in as:</b> the address your licence belongs to.</li>
+  <li><b>Check the account</b> asks right away, for example straight after a purchase.</li>
+  <li><b>Buy Basic …</b> and <b>Buy Pro …</b>&nbsp;– with Basic, <b>Upgrade to Pro …</b>&nbsp;– and <b>Prices and editions …</b> open the <a href="pricing.html">Prices</a> page in your language, where you buy once buying opens.</li>
+  <li><b>Customer area …</b> opens <a href="https://konto.korvira.app">konto.korvira.app</a>: licences, Macs, team and invoices.</li>
+  <li><b>Sign out …</b> frees this Mac's seat; profiles, settings and pictures stay.</li>
+  <li>Below: what Free, Basic and Pro include.</li>
+</ul>
+<p>More in <a href="pro.html">Account, Free, Basic and Pro</a>; the prices are under <a href="pricing.html">Prices</a>.</p>
+
+<h2 id="about-help">About &amp; Help<a class="anchor" href="#about-help" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><b>Performance</b> shows the time to display the bar, the first and most recent menu times and the time to process and save a screenshot. A dash means there is no measurement yet for this session. CaptureRama discards the readings when you quit.</p>
+<figure><img src="../assets/img/en/settings-about.png" alt="About and Help with timing for startup, menus and screenshots" width="720" height="560" loading="lazy"></figure>
+<p>Use <b>Save support report …</b> to save versions, permission states and selected settings in a JSON file. You can review it before sharing. CaptureRama never sends it automatically.</p>
+<ul>
+  <li>The <b>version</b> of CaptureRama.</li>
+  <li><b>Quick help:</b> the most important moves in a few lines&nbsp;– and the link to this <a href="help.html">online help</a> with tutorials, guided tours and answers.</li>
+</ul>
+
+    </article>
+    <nav class="pager" aria-label="More pages"><a class="prev" href="shortcuts-app.html"><small>Previous</small><b>Shortcuts app and links</b></a><a class="next" href="pro.html"><small>Next</small><b>Account, Free, Basic and Pro</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#general">General</a></li><li><a href="#capture">Capture</a></li><li><a href="#profiles">Profiles</a></li><li><a href="#looks">Looks</a></li><li><a href="#bar">Bar</a></li><li><a href="#shortcuts">Shortcuts</a></li><li><a href="#ai">AI</a></li><li><a href="#account">Account</a></li><li><a href="#about-help">About &amp; Help</a></li></ul></aside>
+</div>
+<footer class="site"><nav class="foot-nav" aria-label="Website"><a href="index.html">Home</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Prices</a><a href="help.html">Help</a><a href="tours.html">Tours</a><a href="https://konto.korvira.app/?lang=en">Account</a><a href="https://konto.korvira.app/support?lang=en">Support</a><a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Release notes</a><a href="terms.html">Terms</a><a href="terms.html#refunds">Refunds</a><a href="legal.html">Legal notice</a><a href="privacy.html">Privacy</a></nav><p>CaptureRama for macOS 26 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest">Download for Mac</a> · <a href="windows.html">Windows preview</a></p><p>These pages load nothing from other servers: no cookies, no tracking.</p></footer>
+</body>
+</html>

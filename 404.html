@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Not found – CaptureRama</title>
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<style>
+  body { font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; margin: 0; background: #fff; color: #1d1d1f; }
+  @media (prefers-color-scheme: dark) { body { background: #111114; color: #f1f1f4; } a { color: #5aa2ff; } }
+  main { max-width: 520px; margin: 15vh auto; padding: 0 16px; text-align: center; }
+  a { color: #0a66e8; }
+</style>
+</head>
+<body>
+<main>
+  <h1>404</h1>
+  <p>Diese Seite gibt es nicht (mehr). · This page doesn't exist (any more).</p>
+  <p><a data-page="de/index.html" href="de/index.html">CaptureRama</a> · <a data-page="de/help.html" href="de/help.html">Hilfe</a> · <a data-page="de/pricing.html" href="de/pricing.html">Preise</a></p>
+  <p><a data-page="en/index.html" href="en/index.html">CaptureRama</a> · <a data-page="en/help.html" href="en/help.html">Help</a> · <a data-page="en/pricing.html" href="en/pricing.html">Prices</a></p>
+  <p><small><a data-page="de/terms.html" href="de/terms.html">AGB</a> · <a data-page="de/legal.html" href="de/legal.html">Impressum</a> · <a data-page="de/privacy.html" href="de/privacy.html">Datenschutz</a> · <a data-page="en/terms.html" href="en/terms.html">Terms</a> · <a data-page="en/legal.html" href="en/legal.html">Legal notice</a> · <a data-page="en/privacy.html" href="en/privacy.html">Privacy</a></small></p>
+</main>
+<script>
+  // GitHub Pages shows this page for any missing address: find the site's own folder.
+  var p = location.pathname, i = p.search(/\/(de|en)\//);
+  var base = i >= 0 ? p.slice(0, i + 1) : p.replace(/[^/]*$/, "");
+  document.querySelectorAll("a[data-page]").forEach(function (a) { a.href = base + a.getAttribute("data-page"); });
+</script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kurzbefehle-App und Links – CaptureRama-Hilfe</title>
+<meta name="description" content="Aufnahmen, Videos und Serien mit capturerama://-Links starten – aus „URLs öffnen“ in der Kurzbefehle-App, dem Terminal, Stream Deck, Raycast oder Alfred.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://capturerama.korvira.app/de/shortcuts-app.html">
+<link rel="alternate" hreflang="de" href="https://capturerama.korvira.app/de/shortcuts-app.html">
+<link rel="alternate" hreflang="en" href="https://capturerama.korvira.app/en/shortcuts-app.html">
+<link rel="alternate" hreflang="x-default" href="https://capturerama.korvira.app/en/shortcuts-app.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CaptureRama">
+<meta property="og:title" content="Kurzbefehle-App und Links – CaptureRama-Hilfe">
+<meta property="og:description" content="Aufnahmen, Videos und Serien mit capturerama://-Links starten – aus „URLs öffnen“ in der Kurzbefehle-App, dem Terminal, Stream Deck, Raycast oder Alfred.">
+<meta property="og:url" content="https://capturerama.korvira.app/de/shortcuts-app.html">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://capturerama.korvira.app/assets/og-de.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CaptureRama: die schmale Leiste für Bildschirmfotos auf dem Mac, daneben ein Vorschaubild">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Zurück", "next": "Weiter", "again": "Von vorn", "allSteps": "Alle Schritte", "hideSteps": "Liste ausblenden", "progress": "%1 von %2 erledigt", "cancelled": "Abgebrochen – nichts aufgenommen.", "captured": "Aufgenommen: %1 × %2 Pixel", "shots": "Bilder: %1", "nothing": "Nichts gefunden."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body class="help-page">
+<a class="skip" href="#content">Zum Inhalt springen</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Inhalt der Hilfe" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureRama</b></a>
+  <nav class="site-nav" aria-label="Website"><a href="index.html">Start</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Preise</a><a href="help.html" aria-current="true">Hilfe</a></nav>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Hilfe durchsuchen …" aria-label="Hilfe durchsuchen …" data-index="../assets/search-de.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Hell oder dunkel" title="Hell oder dunkel"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../en/shortcuts-app.html" hreflang="en" lang="en" data-lang="en" aria-label="English" title="English">EN</a>
+  <button class="icon-button account" type="button" popovertarget="account-menu" aria-label="Konto" title="Konto"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></button><nav class="account-menu" id="account-menu" aria-label="Konto" popover><a href="https://konto.korvira.app/?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><span>Anmelden oder Konto öffnen</span></a><a href="https://konto.korvira.app/macs?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="5" width="15" height="10.5" rx="1.5"/><path d="M2.5 18.5h19"/></svg><span>Macs</span></a><a href="https://konto.korvira.app/licences?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5V5A1.5 1.5 0 0 1 5 3.5h7.5L21 12l-8.5 8.5z"/><circle cx="8" cy="8" r="1.4"/></svg><span>Lizenzen und Rechnungen</span></a><a href="https://konto.korvira.app/team?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5"/><circle cx="17" cy="9.5" r="2.4"/><path d="M15.5 14.6c2.5-.3 4.4.9 5 3.9"/></svg><span>Team verwalten</span></a><a href="https://konto.korvira.app/support?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.7M12 17h.01"/></svg><span>Hilfe &amp; Support</span></a></nav>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Inhalt der Hilfe">
+    <div class="sidebar-site"><a href="index.html">Start</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Preise</a><a href="help.html" aria-current="true">Hilfe</a></div><h2>Start</h2><ul><li><a href="help.html">Übersicht</a></li><li><a href="getting-started.html">Erste Schritte</a></li><li><a href="windows.html">Windows-Vorschau</a></li><li><a href="workspace.html">Arbeitsbereich</a></li><li><a href="workflow.html">Aufnahmeablauf</a></li><li><a href="tours.html">Geführte Touren</a></li></ul><h2>Anleitungen</h2><ul><li><a href="first-series.html">Die erste Serie</a></li><li><a href="choose-area.html">Bereich wählen</a></li><li><a href="fixed-area.html">Fester Bereich</a></li><li><a href="switch-profiles.html">Zwischen Kunden wechseln</a></li><li><a href="mark-up.html">Markieren und schwärzen</a></li><li><a href="find-again.html">Screenshots wiederfinden</a></li><li><a href="own-ai-model.html">Eigenes KI-Modell anbinden</a></li><li><a href="record-video.html">Video aufnehmen</a></li><li><a href="trim-gif.html">Video kürzen und als GIF sichern</a></li><li><a href="mac-keys.html">Die Mac-Tasten verwenden</a></li></ul><h2>Funktionen</h2><ul><li><a href="capture.html">Aufnehmen</a></li><li><a href="scrolling-capture.html">Scrollende Aufnahme</a></li><li><a href="pin-measure.html">Anheften und messen</a></li><li><a href="bar.html">Die Leiste</a></li><li><a href="profiles-series.html">Profile und Serien</a></li><li><a href="guide-export.html">Serie als Anleitung</a></li><li><a href="ai-metadata.html">KI und Metadaten</a></li><li><a href="speech.html">Untertitel und Sprachnotizen</a></li><li><a href="shortcuts-app.html" aria-current="page">Kurzbefehle-App und Links</a></li><li><a href="settings.html">Einstellungen</a></li></ul><h2>Nachschlagen</h2><ul><li><a href="pro.html">Konto, Free, Basic und Pro</a></li><li><a href="shortcuts.html">Tastenkürzel</a></li><li><a href="faq.html">Häufige Fragen</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+<p class="page-platform">macOS 26 · <a href="windows.html">Windows-Hilfe</a></p>
+
+<span class="eyebrow">Funktion · <span class="badge pro">Pro</span></span>
+<h1>Kurzbefehle-App und Links</h1>
+<p class="lead">Ein <code>capturerama://</code>-Link startet eine Aktion von CaptureRama: ein Bild, ein Video, eine neue Serie, die Suche. Alles, was einen Link öffnen kann, kann sie nutzen&nbsp;– die Aktion „URLs öffnen“ in der Kurzbefehle-App, ein Skript im Terminal, eine Taste am Stream Deck, Raycast oder Alfred.</p>
+
+<div class="summary">
+  <div><b>Einschalten</b><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg> <span class="path">Einstellungen › Tastenkürzel</span>, „capturerama://-Links erlauben“&nbsp;– anfangs aus</div>
+  <div><b>Beispiel</b><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 9V6.5A2.5 2.5 0 1 0 6.5 9H9zm0 0h6m-6 0v6m6-6V6.5A2.5 2.5 0 1 1 17.5 9H15zm0 0v6m0 0H9m6 0v2.5a2.5 2.5 0 1 0 2.5-2.5H15zm-6 0v2.5A2.5 2.5 0 1 1 6.5 15H9z"/></svg> <code>capturerama://capture?mode=window</code></div>
+  <div><b>Kurzbefehle-App</b><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> die Aktion „URLs öffnen“ mit einem oder mehreren Links</div>
+  <div><b>Edition</b>Pro</div>
+</div>
+
+<h2 id="kurzbefehle-und-spotlight">Kurzbefehle und Spotlight<a class="anchor" href="#kurzbefehle-und-spotlight" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Öffne „Kurzbefehle“, erstelle einen Kurzbefehl und suche unter „Apps“ nach CaptureRama. Wähle zum Beispiel <b>Screenshot aufnehmen</b> und den Modus „Fenster“. Übergib das Bild direkt an die nächste Aktion. Die Einstellung für Links kann dabei ausgeschaltet bleiben.</p>
+<p>Die neun Aktionen nehmen Screenshots und Scrollaufnahmen auf, lesen Bildschirmtext, starten und stoppen Videos, starten und beenden Serien, wechseln das Profil und öffnen die Suche. Bei Aktionen mit Profil kannst du ein Ziel auswählen. In Spotlight findest du nach der Indizierung die Vorschläge für Screenshot, Videostart und -stopp, Serienstart und Suche.</p>
+
+<h2 id="einschalten">Links einschalten<a class="anchor" href="#einschalten" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol class="steps">
+  <li>
+    <h3 id="links-erlauben">Links erlauben<a class="anchor" href="#links-erlauben" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Unter <span class="path">Einstellungen › Tastenkürzel</span>, ganz unten im Abschnitt <b>Kurzbefehle-App und Links</b>: schalte <b>capturerama://-Links erlauben</b> ein. Solange es aus ist, sagt ein Link nur „Links zu CaptureRama sind aus&nbsp;– schalte sie unter Einstellungen › Tastenkürzel ein.“ und tut nichts.</p>
+  </li>
+  <li>
+    <h3 id="einen-ausprobieren">Einen ausprobieren<a class="anchor" href="#einen-ausprobieren" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p><b>Beispiel-Link kopieren</b> legt <code>capturerama://capture?mode=area</code> in die Zwischenablage. Füg ihn in die Adresszeile von Safari ein und drück Return: Safari fragt, ob es CaptureRama öffnen darf, dann wählst du einen Bereich wie mit der Leiste.</p>
+  </li>
+</ol>
+<p>Jede Aktion, die ein Link startet, sagt das in einer Meldung neben der Leiste&nbsp;– „Durch einen Link gestartet: Fenster“&nbsp;–, damit ein Bild, das ein Skript aufnimmt, nie unbemerkt bleibt. Die Links gehören wie die Aktionen in der Kurzbefehle-App zu <span class="badge pro">Pro</span>&nbsp;– siehe <a href="pro.html">Konto, Free, Basic und Pro</a>.</p>
+
+<h2 id="alle-links">Alle Links<a class="anchor" href="#alle-links" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>Link</th><th>Was er tut</th></tr></thead>
+  <tbody>
+    <tr><td><code>capturerama://capture?mode=area</code></td><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2" stroke-dasharray="3 2.4"/></svg> Ein Bereich, gewählt wie mit der Leiste. Ohne <code>mode</code> ist es auch ein Bereich.</td></tr>
+    <tr><td><code>capturerama://capture?mode=fixedArea</code></td><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 8h6l-1 4h-4zM12 12v4"/></svg> Der feste Bereich&nbsp;– siehe <a href="fixed-area.html">Fester Bereich</a></td></tr>
+    <tr><td><code>capturerama://capture?mode=window</code></td><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 9h18M6 7h.01M8.5 7h.01"/></svg> Ein Fenster, gewählt mit einem Klick</td></tr>
+    <tr><td><code>capturerama://capture?mode=screen</code></td><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 20h6M12 16v4"/></svg> Der ganze Bildschirm</td></tr>
+    <tr><td><code>capturerama://capture?mode=text</code></td><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4H5a1 1 0 0 0-1 1v2M17 4h2a1 1 0 0 1 1 1v2M7 20H5a1 1 0 0 1-1-1v-2M17 20h2a1 1 0 0 0 1-1v-2M8 9h8M8 12h8M8 15h5"/></svg> Der Text in einem Bereich, in die Zwischenablage</td></tr>
+    <tr><td><code>…?mode=area&amp;clipboard=1</code>, <code>…?mode=screen&amp;clipboard=1</code></td><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4.5V3h6v1.5"/></svg> Bereich oder Bildschirm nur in die Zwischenablage, keine Datei&nbsp;– wie <kbd>⌃⇧⌘4</kbd> und <kbd>⌃⇧⌘3</kbd></td></tr>
+    <tr><td><code>capturerama://scrolling</code></td><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="11" height="18" rx="2"/><path d="M7 8h5M7 12h5M7 16h3M19.5 5v13M17.5 16l2 2 2-2"/></svg> Eine scrollende Aufnahme einer langen Seite oder Liste</td></tr>
+    <tr><td><code>capturerama://video/start</code></td><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg> Startet ein Video, mit Countdown und Rahmen wie gewohnt</td></tr>
+    <tr><td><code>capturerama://video/stop</code></td><td>Stoppt das Video und sichert es (im Countdown: bricht ihn ab)</td></tr>
+    <tr><td><code>capturerama://video/toggle</code></td><td>Startet oder stoppt, wie der Aufnahme-Knopf&nbsp;– gut für eine einzige Taste am Stream Deck</td></tr>
+    <tr><td><code>capturerama://series/new?name=Ticket%204711</code></td><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7.5A1.5 1.5 0 0 1 4.5 6H9l2 2h8.5A1.5 1.5 0 0 1 21 9.5v8a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/><path d="M12 11v5M9.5 13.5h5"/></svg> Eine neue Serie „Ticket 4711“; mit leerem <code>name=</code> heißt sie nach dem Datum</td></tr>
+    <tr><td><code>capturerama://series/end</code></td><td>Beendet die laufende Serie: Die Bilder gehen wieder in den Ordner des Profils</td></tr>
+    <tr><td><code>capturerama://search?q=Rechnung</code></td><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg> Öffnet die Suche, mit den Wörtern nach <code>q=</code></td></tr>
+    <tr><td><code>capturerama://profile?name=Acme</code></td><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5"/><circle cx="17" cy="9.5" r="2.4"/><path d="M15.5 14.6c2.5-.3 4.4.9 5 3.9"/></svg> Wechselt zum Profil „Acme“</td></tr>
+  </tbody>
+</table></div>
+<p><b>Für ein anderes Profil:</b> häng <code>&amp;profile=Acme</code> an (oder <code>?profile=Acme</code>, wenn der Link noch kein <code>?</code> hat)&nbsp;– bei <code>capture</code>, <code>scrolling</code>, <code>video/start</code>, <code>series/new</code> und <code>series/end</code>. Das Bild entsteht dann mit den Einstellungen dieses Profils und kommt in seinen Ordner oder seine laufende Serie&nbsp;– das aktive Profil bleibt, wie es ist. Beispiel: <code>capturerama://capture?mode=window&amp;profile=Acme</code>.</p>
+<p><b>Profilnamen</b> achten nicht auf Groß- und Kleinschreibung und Akzente, und „ue“ findet „ü“: <code>name=buero</code> findet „Büro“. Es zählt der ganze Name&nbsp;– „Acm“ findet „Acme“ nicht. Das erste Profil heißt im Link <code>Standard</code> (oder <code>Default</code>).</p>
+<p><b>Leerzeichen und Sonderzeichen</b> schreibst du im Link mit <code>%</code>: Ein Leerzeichen ist <code>%20</code>, „Ä“ ist <code>%C3%84</code>. Aus <code>Ticket%204711</code> wird „Ticket 4711“.</p>
+<p>Die älteren Links mit <code>capturebar://</code> funktionieren weiter, mit denselben Pfaden.</p>
+
+<h2 id="verwenden">Wo du sie verwendest<a class="anchor" href="#verwenden" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>Kurzbefehle-App:</b> Füg die Aktion <b>URLs öffnen</b> hinzu und schreib den Link hinein. Gib jedem Link ein eigenes „URLs öffnen“; sie laufen der Reihe nach&nbsp;– zum Beispiel eine neue Serie für ein Ticket, dann ein Bild eines Fensters:
+    <pre><code>capturerama://series/new?name=Ticket%204711&amp;profile=Acme
+capturerama://capture?mode=window&amp;profile=Acme</code></pre>
+  Eigene Aktionen in der Kurzbefehle-App hat CaptureRama noch nicht; „URLs öffnen“ führt jeden Link dieser Seite aus.</li>
+  <li><b>Terminal und Skripte:</b> <code>open "capturerama://video/toggle"</code>&nbsp;– die Anführungszeichen halten die Shell von <code>?</code> und <code>&amp;</code> fern.</li>
+  <li><b>Stream Deck, Raycast, Alfred und Ähnliche:</b> Nimm ihre Aktion zum Öffnen einer Website oder URL mit einem <code>capturerama://</code>-Link.</li>
+</ul>
+<p>Läuft CaptureRama nicht, startet der Link es; die Aktion folgt, sobald es bereit ist.</p>
+
+<h2 id="sicherheit">Was Links können&nbsp;– und was nicht<a class="anchor" href="#sicherheit" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Jedes Programm und jede Webseite kann einen Link öffnen. Darum sind Links <b>aus, bis du sie einschaltest</b>, und darum zeigt jede Aktion „Durch einen Link gestartet“.</p>
+<ul>
+  <li>Ein Link kann ein Bild aufnehmen, ein Video oder eine Serie starten, die Suche öffnen und das Profil wechseln&nbsp;– auf diesem Mac, in deine eigenen Ordner.</li>
+  <li>Ein Link kann keinen Ordner und keine Datei angeben, nichts lesen und bekommt nichts zurück. Ein Serienname verlässt nie den Ordner des Profils: <code>name=../x</code> wird einfach zu einem Ordnernamen.</li>
+  <li>Safari fragt, bevor eine Webseite CaptureRama öffnet. Manche Browser bieten an, es für eine Website „immer zu erlauben“&nbsp;– sag nur bei Websites Ja, denen du vertraust.</li>
+</ul>
+
+<h2 id="wenn-etwas-nicht-geht">Wenn etwas nicht geht<a class="anchor" href="#wenn-etwas-nicht-geht" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>„Links zu CaptureRama sind aus …“</b> Schalte <b>capturerama://-Links erlauben</b> unter <span class="path">Einstellungen › Tastenkürzel</span> ein. Ohne Pro bleibt der Schalter aus.</li>
+  <li><b>„Unbekannter Link: …“</b> Ein Tippfehler im Pfad oder im Modus, ein <code>clipboard=1</code> bei einem anderen Modus als Bereich oder Bildschirm, ein fehlendes <code>name=</code> nach <code>series/new</code> oder ein Zeilenumbruch in einem Namen. Vergleich ihn mit der Tabelle <a href="#alle-links">oben</a>.</li>
+  <li><b>„Kein Profil mit dem Namen „…“.“</b> Prüf den Namen unter <span class="path">Einstellungen › Profile</span>; Leerzeichen als <code>%20</code>.</li>
+  <li><b>„CaptureRama ist gerade mit einer anderen Aufnahme beschäftigt.“</b> Eine Aufnahme wird noch gewählt oder zählt herunter, oder ein Video läuft. Versuch es wieder, wenn sie fertig ist.</li>
+  <li><b>„… gehört zu CaptureRama Pro“</b>&nbsp;– siehe <a href="pro.html">Konto, Free, Basic und Pro</a>.</li>
+  <li><b>Es passiert gar nichts:</b> Liegt CaptureRama in „Programme“? Ein Link erreicht es nur, wenn macOS das Programm kennt.</li>
+</ul>
+<p>Die Tastenkürzel haben eine eigene Seite: <a href="shortcuts.html">Tastenkürzel</a>.</p>
+
+    </article>
+    <nav class="pager" aria-label="Weitere Seiten"><a class="prev" href="speech.html"><small>Zurück</small><b>Untertitel und Sprachnotizen</b></a><a class="next" href="settings.html"><small>Weiter</small><b>Die Einstellungen</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="Auf dieser Seite"><h2>Auf dieser Seite</h2><ul><li><a href="#kurzbefehle-und-spotlight">Kurzbefehle und Spotlight</a></li><li><a href="#einschalten">Links einschalten</a></li><li><a href="#alle-links">Alle Links</a></li><li><a href="#verwenden">Wo du sie verwendest</a></li><li><a href="#sicherheit">Was Links können – und was nicht</a></li><li><a href="#wenn-etwas-nicht-geht">Wenn etwas nicht geht</a></li></ul></aside>
+</div>
+<footer class="site"><nav class="foot-nav" aria-label="Website"><a href="index.html">Start</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Preise</a><a href="help.html">Hilfe</a><a href="tours.html">Touren</a><a href="https://konto.korvira.app/?lang=de">Konto</a><a href="https://konto.korvira.app/support?lang=de">Support</a><a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Versionshinweise</a><a href="terms.html">AGB</a><a href="terms.html#erstattung">Erstattung</a><a href="legal.html">Impressum</a><a href="privacy.html">Datenschutz</a></nav><p>CaptureRama für macOS 26 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest">Für Mac laden</a> · <a href="windows.html">Windows-Vorschau</a></p><p>Diese Seiten laden nichts von anderen Servern: keine Cookies, kein Tracking.</p></footer>
+</body>
+</html>

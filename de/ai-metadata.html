@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KI und Metadaten – CaptureRama-Hilfe</title>
+<meta name="description" content="Texterkennung und ein KI-Modell – Apples auf dem Mac oder dein eigenes – geben jedem Bild Titel, Beschreibung, Kategorie, Stichwörter und Namen. Alles steht in einer JSON-Datei pro Ordner.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://capturerama.korvira.app/de/ai-metadata.html">
+<link rel="alternate" hreflang="de" href="https://capturerama.korvira.app/de/ai-metadata.html">
+<link rel="alternate" hreflang="en" href="https://capturerama.korvira.app/en/ai-metadata.html">
+<link rel="alternate" hreflang="x-default" href="https://capturerama.korvira.app/en/ai-metadata.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CaptureRama">
+<meta property="og:title" content="KI und Metadaten – CaptureRama-Hilfe">
+<meta property="og:description" content="Texterkennung und ein KI-Modell – Apples auf dem Mac oder dein eigenes – geben jedem Bild Titel, Beschreibung, Kategorie, Stichwörter und Namen. Alles steht in einer JSON-Datei pro Ordner.">
+<meta property="og:url" content="https://capturerama.korvira.app/de/ai-metadata.html">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://capturerama.korvira.app/assets/og-de.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CaptureRama: die schmale Leiste für Bildschirmfotos auf dem Mac, daneben ein Vorschaubild">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Zurück", "next": "Weiter", "again": "Von vorn", "allSteps": "Alle Schritte", "hideSteps": "Liste ausblenden", "progress": "%1 von %2 erledigt", "cancelled": "Abgebrochen – nichts aufgenommen.", "captured": "Aufgenommen: %1 × %2 Pixel", "shots": "Bilder: %1", "nothing": "Nichts gefunden."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body class="help-page">
+<a class="skip" href="#content">Zum Inhalt springen</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Inhalt der Hilfe" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureRama</b></a>
+  <nav class="site-nav" aria-label="Website"><a href="index.html">Start</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Preise</a><a href="help.html" aria-current="true">Hilfe</a></nav>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Hilfe durchsuchen …" aria-label="Hilfe durchsuchen …" data-index="../assets/search-de.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Hell oder dunkel" title="Hell oder dunkel"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../en/ai-metadata.html" hreflang="en" lang="en" data-lang="en" aria-label="English" title="English">EN</a>
+  <button class="icon-button account" type="button" popovertarget="account-menu" aria-label="Konto" title="Konto"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></button><nav class="account-menu" id="account-menu" aria-label="Konto" popover><a href="https://konto.korvira.app/?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><span>Anmelden oder Konto öffnen</span></a><a href="https://konto.korvira.app/macs?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="5" width="15" height="10.5" rx="1.5"/><path d="M2.5 18.5h19"/></svg><span>Macs</span></a><a href="https://konto.korvira.app/licences?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5V5A1.5 1.5 0 0 1 5 3.5h7.5L21 12l-8.5 8.5z"/><circle cx="8" cy="8" r="1.4"/></svg><span>Lizenzen und Rechnungen</span></a><a href="https://konto.korvira.app/team?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5"/><circle cx="17" cy="9.5" r="2.4"/><path d="M15.5 14.6c2.5-.3 4.4.9 5 3.9"/></svg><span>Team verwalten</span></a><a href="https://konto.korvira.app/support?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.7M12 17h.01"/></svg><span>Hilfe &amp; Support</span></a></nav>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Inhalt der Hilfe">
+    <div class="sidebar-site"><a href="index.html">Start</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Preise</a><a href="help.html" aria-current="true">Hilfe</a></div><h2>Start</h2><ul><li><a href="help.html">Übersicht</a></li><li><a href="getting-started.html">Erste Schritte</a></li><li><a href="windows.html">Windows-Vorschau</a></li><li><a href="workspace.html">Arbeitsbereich</a></li><li><a href="workflow.html">Aufnahmeablauf</a></li><li><a href="tours.html">Geführte Touren</a></li></ul><h2>Anleitungen</h2><ul><li><a href="first-series.html">Die erste Serie</a></li><li><a href="choose-area.html">Bereich wählen</a></li><li><a href="fixed-area.html">Fester Bereich</a></li><li><a href="switch-profiles.html">Zwischen Kunden wechseln</a></li><li><a href="mark-up.html">Markieren und schwärzen</a></li><li><a href="find-again.html">Screenshots wiederfinden</a></li><li><a href="own-ai-model.html">Eigenes KI-Modell anbinden</a></li><li><a href="record-video.html">Video aufnehmen</a></li><li><a href="trim-gif.html">Video kürzen und als GIF sichern</a></li><li><a href="mac-keys.html">Die Mac-Tasten verwenden</a></li></ul><h2>Funktionen</h2><ul><li><a href="capture.html">Aufnehmen</a></li><li><a href="scrolling-capture.html">Scrollende Aufnahme</a></li><li><a href="pin-measure.html">Anheften und messen</a></li><li><a href="bar.html">Die Leiste</a></li><li><a href="profiles-series.html">Profile und Serien</a></li><li><a href="guide-export.html">Serie als Anleitung</a></li><li><a href="ai-metadata.html" aria-current="page">KI und Metadaten</a></li><li><a href="speech.html">Untertitel und Sprachnotizen</a></li><li><a href="shortcuts-app.html">Kurzbefehle-App und Links</a></li><li><a href="settings.html">Einstellungen</a></li></ul><h2>Nachschlagen</h2><ul><li><a href="pro.html">Konto, Free, Basic und Pro</a></li><li><a href="shortcuts.html">Tastenkürzel</a></li><li><a href="faq.html">Häufige Fragen</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+<p class="page-platform">macOS 26 · <a href="windows.html">Windows-Hilfe</a></p>
+
+<span class="eyebrow">Funktion</span>
+<h1>KI und Metadaten</h1>
+<p class="lead">Bildschirmfotos gehören zu den heikelsten Dateien auf einem Computer: Kundendaten, Mails, Verträge, manchmal ein Passwort. Deshalb läuft die KI von CaptureRama <b>auf deinem Mac</b>: Mit Apple Intelligence oder deinem eigenen Modell auf diesem Mac bleiben die Bilder, ihr Text und die Antworten der KI dort. Dein eigenes Modell darf auch in deinem Netzwerk oder auf einem Server anderswo laufen&nbsp;– dann erst, wenn du zustimmst, und nie für ein Profil, das seine Bilder auf diesem Mac behält.</p>
+<p>Texterkennung und die Metadaten-Datei gehören zu <span class="badge basic">Basic</span>, die Einordnung mit KI&nbsp;– mit Apple Intelligence oder deinem eigenen Modell&nbsp;– gehört zu <span class="badge pro">Pro</span>. In den ersten 7 Tagen hast du beides. Siehe <a href="pro.html">Konto, Free, Basic und Pro</a>.</p>
+
+<h2 id="was-fuer-jedes-bild-entsteht">Was für jedes Bild entsteht<a class="anchor" href="#was-fuer-jedes-bild-entsteht" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>Feld</th><th>Beispiel</th><th>Woher</th></tr></thead>
+  <tbody>
+    <tr><td>Zeit, App, Fenster, Größe, Bereich</td><td>Safari, „Acme Portal“, 1280 × 824 Pixel</td><td>CaptureRama</td></tr>
+    <tr><td>Erkannter Text und Sprache</td><td>„Acme Portal · Anmelden · Ihr Passwort ist abgelaufen.“</td><td>Texterkennung (Apple Vision) <span class="badge basic">Basic</span></td></tr>
+    <tr><td>Titel, 2–5 Wörter</td><td>Anmeldefehler in Safari</td><td>Apple Intelligence oder dein Modell <span class="badge pro">Pro</span></td></tr>
+    <tr><td>Beschreibung</td><td>Das Kundenportal von Acme lehnt eine Anmeldung ab, weil das Passwort abgelaufen ist.</td><td>Apple Intelligence oder dein Modell <span class="badge pro">Pro</span></td></tr>
+    <tr><td>Kategorie</td><td>Fehlermeldung</td><td>Apple Intelligence oder dein Modell <span class="badge pro">Pro</span></td></tr>
+    <tr><td>Stichwörter, App oder Website, Namen</td><td>anmelden, passwort, portal · Safari · Acme</td><td>Apple Intelligence oder dein Modell <span class="badge pro">Pro</span></td></tr>
+  </tbody>
+</table></div>
+<p>Die Kategorien: Fehlermeldung, Dialog, Website, Dokument, Rechnung, Chat, E-Mail, Code, Terminal, Tabelle, Diagramm, Einstellungen, Formular, Kalender, Karte, Foto und Sonstiges.</p>
+<p>Auf Wunsch kommt der Titel in den Dateinamen: aus <code>Acme 014.png</code> wird <code>Acme 014 – Anmeldefehler in Safari.png</code>. Das Bild ist dabei sofort gesichert; die KI arbeitet danach im Hintergrund.</p>
+
+<h2 id="einschalten">Einschalten<a class="anchor" href="#einschalten" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol class="steps">
+  <li>
+    <h3 id="ein-modell-apples-oder-dein-eigenes">Ein Modell: Apples oder dein eigenes<a class="anchor" href="#ein-modell-apples-oder-dein-eigenes" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Apple Intelligence braucht einen Mac mit Apple Silicon, macOS 26 und eingeschaltetes Apple Intelligence (unter <span class="path">Systemeinstellungen › Apple Intelligence &amp; Siri</span>). Auf einem Mac ohne&nbsp;– oder für ein größeres Modell oder Bilder ohne Text&nbsp;– ordnet dein eigenes Modell die Bilder ein: siehe <a href="own-ai-model.html">Eigenes KI-Modell anbinden</a>. Welches antwortet, wählst du unter <span class="path">Einstellungen › KI</span>.</p>
+  </li>
+  <li>
+    <h3 id="fuer-ein-profil-einschalten">Für ein Profil einschalten<a class="anchor" href="#fuer-ein-profil-einschalten" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Unter <span class="path">Einstellungen › Profile › ⓘ › KI &amp; Metadaten</span> auf <b>Bilder mit KI einordnen</b>. Anfangs ist das aus. Möchtest du den Titel im Dateinamen, schalt auch <b>Kurze Beschreibung an den Dateinamen anhängen</b> ein.</p>
+    <figure><img src="../assets/img/de/profile-ai.png" alt="Die Seite eines Profils, Reiter „KI &amp; Metadaten“: die Metadaten-Datei, „Bilder mit KI einordnen“ und „Kurze Beschreibung an den Dateinamen anhängen“ an, grün die Zeile „Apple Intelligence, sonst your-model:latest – Ollama auf diesem Mac“ mit „Einstellungen › KI …“, darunter der Abschnitt „Sprachnotizen und Spracherkennung“" width="720" height="830" loading="lazy"></figure>
+  </li>
+  <li>
+    <h3 id="auf-die-zeile-darunter-schauen">Auf die Zeile darunter schauen<a class="anchor" href="#auf-die-zeile-darunter-schauen" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Sie nennt das Modell, das antwortet: <b>„Apple Intelligence auf diesem Mac“</b> oder zum Beispiel <b>„Apple Intelligence, sonst your-model:latest&nbsp;– Ollama auf diesem Mac“</b> (grün). Sonst sagt sie, was fehlt&nbsp;– Apple Intelligence ist ausgeschaltet, mit Knopf zu den Systemeinstellungen, sein Modell wird noch geladen (dann wird die Zeile von selbst grün, sobald macOS fertig ist), oder ein externes Modell ist noch nicht eingerichtet oder bestätigt. <b>Einstellungen › KI …</b> führt zum Modell.</p>
+  </li>
+  <li>
+    <h3 id="fuer-kundenarbeit-nur-auf-diesem-mac">Für Kundenarbeit: nur auf diesem Mac<a class="anchor" href="#fuer-kundenarbeit-nur-auf-diesem-mac" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Solange dein eigenes Modell außerhalb dieses Macs läuft, zeigt der Reiter auch <b>Nur mit einem Modell auf diesem Mac</b>. Eingeschaltet gehen die Bilder dieses Profils nie dorthin&nbsp;– sie ordnet dann Apple Intelligence oder ein Modell auf diesem Mac ein, oder keins.</p>
+  </li>
+</ol>
+<p>Ganz unten im Reiter steht <b>Sprachnotizen und Spracherkennung</b> <span class="badge pro">Pro</span>: die <b>Gesprochene Sprache</b> der Videos und Sprachnotizen dieses Profils und ob ihr Sprachmodell bereit ist. Der Text entsteht auf diesem Mac und geht nie an ein externes Modell. Siehe <a href="speech.html#sprachnotizen">Sprachnotizen zu Bildern</a> und <a href="speech.html#sprache">Sprache und Sprachmodell</a>.</p>
+<figure><img src="../assets/img/de/profile-ai-speech.png" alt="Der Abschnitt „Sprachnotizen und Spracherkennung“: Gesprochene Sprache „Automatisch (Deutsch)“, grün „Sprachmodell für Deutsch: bereit“ und darunter der Hinweis, wo du eine Sprachnotiz startest – „…“ im Vorschaubild, das Mikrofon beim Markieren, ein Rechtsklick auf den Zähler oder ctrl+shift+0" width="496" height="246" loading="lazy"></figure>
+
+<h2 id="die-metadaten-datei">Die Metadaten-Datei <span class="badge basic">Basic</span><a class="anchor" href="#die-metadaten-datei" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Eine JSON-Datei pro Ordner&nbsp;– im Ordner des Profils oder der Serie&nbsp;–, mit einem Eintrag pro Bild. Mit Basic ist sie an, auch ohne KI: dann stehen Zeit, App, Fenster und der erkannte Text drin, nur die KI-Felder fehlen.</p>
+<ul>
+  <li><b>Name:</b> <code>CaptureRama.json</code>, oder der Name, den du unter <b>Name der Metadaten-Datei</b> einstellst. Eine benannte Serie hängt ihren Namen an: <code>CaptureRama_Ticket 4711.json</code>.</li>
+  <li><b>Ausschalten:</b> <b>Metadaten-Datei in jedem Ordner führen</b> auf der Seite des Profils.</li>
+  <li><b>Wofür:</b> die <a href="find-again.html">Suche</a> findet jedes Bild darüber, und deine eigenen Skripte und Werkzeuge können sie lesen.</li>
+  <li><b>Aufgeräumt:</b> wirft CaptureRama ein Bild weg, verschwindet auch sein Eintrag. Nach dem <a href="mark-up.html">Schwärzen</a> wird der Text neu gelesen.</li>
+  <li><b>Gekürzte Videos und GIFs:</b> Eine gekürzte Kopie oder ein GIF bekommt einen eigenen Eintrag gleich nach seinem Video, mit einem Feld <code>clip</code>&nbsp;– die Datei, aus der es entstand (<code>source</code>), und die Sekunden daraus (<code>start</code>, <code>end</code>; bei einem GIF auch <code>framesPerSecond</code> und <code>frames</code>). Ein Video, das mit <b>Sichern</b> gekürzt wurde, behält seinen Eintrag, mit der neuen Länge und einem Feld <code>clip</code>, das in Sekunden der ursprünglichen Aufnahme zählt. Siehe <a href="trim-gif.html">Video kürzen und als GIF sichern</a>.</li>
+  <li><b>Das Gesagte</b> <span class="badge pro">Pro</span>: Der Eintrag eines Videos kann ein Feld <code>transcript</code> bekommen, der eines Bildes ein Feld <code>voiceNote</code>&nbsp;– der Text, die Sprache und die Dateien daneben. Siehe <a href="speech.html#finden">Untertitel und Sprachnotizen</a>.</li>
+</ul>
+
+<details>
+  <summary>Beispiel-Eintrag (gekürzt)</summary>
+  <div>
+<pre><code>{
+  "formatVersion" : 1,
+  "generator" : "CaptureRama 1.0",
+  "items" : [
+    {
+      "ai" : {
+        "application" : "Safari",
+        "category" : "errorMessage",
+        "description" : "Das Kundenportal von Acme lehnt eine Anmeldung ab, weil das Passwort abgelaufen ist.",
+        "keywords" : [ "anmelden", "passwort", "abgelaufen", "portal" ],
+        "model" : "Apple Foundation Model (on-device)",
+        "names" : [ "Acme" ],
+        "provider" : "apple",
+        "title" : "Anmeldefehler in Safari"
+      },
+      "area" : { "height" : 412, "width" : 640, "x" : 220, "y" : 180 },
+      "capturedAt" : "2026-11-23T08:41:07Z",
+      "file" : "Acme 014 – Anmeldefehler in Safari.png",
+      "format" : "png",
+      "frontApp" : "Safari",
+      "language" : "de",
+      "mode" : "area",
+      "originalFile" : "Acme 014.png",
+      "pixelHeight" : 824,
+      "pixelWidth" : 1280,
+      "profile" : "Acme",
+      "scale" : 2,
+      "series" : "Ticket 4711",
+      "text" : "Acme Portal\nAnmelden\nIhr Passwort ist abgelaufen."
+    }
+  ]
+}</code></pre>
+  </div>
+</details>
+
+<h2 id="datenschutz">Datenschutz<a class="anchor" href="#datenschutz" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="cards">
+  <div class="card"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg></span><b>Nichts wird gesendet</b><span>Texterkennung mit Apple Vision, Einordnung mit Apples Modell auf dem Mac. Kein KI-Konto, kein API-Schlüssel, keine Kosten pro Bild.</span></div>
+  <div class="card"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.4-3 8-7 9.5-4-1.5-7-5.1-7-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></span><b>Kein KI-Anbieter beteiligt</b><span>Mit Apples Modell oder deinem eigenen auf diesem Mac braucht es keinen Auftragsverarbeitungsvertrag und keine Übermittlung in ein Drittland (DSGVO).</span></div>
+  <div class="card"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><b>Auch offline</b><span>Im Flugzeug, beim Kunden, in einem abgeschotteten Netz&nbsp;– Texterkennung und KI funktionieren überall; die Lizenz hält 30 Tage ohne Verbindung.</span></div>
+  <div class="card"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.4-3 8-7 9.5-4-1.5-7-5.1-7-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></span><b>Dein eigenes Modell</b><span>Auf diesem Mac sendet CaptureRama nur an den Mac selbst (ein Modell, das der Server weitergibt, zählt als „verlässt den Mac“). Im Netzwerk oder anderswo: nur der erkannte Text, App- und Fenstertitel (und auf Wunsch das Bild)&nbsp;– erst nach deiner Zustimmung, nie Gesprochenes, nie für Profile „Nur mit einem Modell auf diesem Mac“. <a href="own-ai-model.html#datenschutz">Was wohin geht</a></span></div>
+</div>
+<p><b>Nur Konto, Updates und dein eigenes Modell gehen ins Netz.</b> Keine Cloud, keine Telemetrie. CaptureRama verbindet sich nur für diese Dinge:</p>
+<ul>
+  <li><b>Konto und Lizenz:</b> beim Anmelden, beim Start und einmal am Tag mit <code>konto.korvira.app</code>, unserem Server; er läuft bei Cloudflare, die Datenbank liegt in der EU. Dabei gehen vor allem deine E-Mail-Adresse, eine Geräte-Kennung (ein Pseudonym), Name und Modell des Macs sowie die Version von CaptureRama und macOS mit&nbsp;– nie Bilder, Texte oder Metadaten. Siehe <a href="pro.html">Konto, Free, Basic und Pro</a> und die <a href="privacy.html#konto">Datenschutzerklärung</a>.</li>
+  <li><b>Updates:</b> nur wenn du die Suche unter <span class="path">Einstellungen › Allgemein</span> einschaltest oder auf <b>Jetzt suchen</b> klickst. Dann wird eine kleine Datei mit der neuesten Versionsnummer von github.com gelesen; GitHub sieht dabei deine IP-Adresse und die Version von CaptureRama, eine Kennung oder etwas über deine Bilder geht nicht mit.</li>
+  <li><b>Dein eigenes KI-Modell</b>: nur, wenn du eins unter <span class="path">Einstellungen › KI</span> einrichtest&nbsp;– und nur an die Adresse, die du eingetragen hast. Siehe <a href="own-ai-model.html">Eigenes KI-Modell anbinden</a>.</li>
+</ul>
+<p>Ein Netzwerkmonitor wie LuLu oder Little Snitch zeigt genau diese Verbindungen. Die Texterkennung und Apples Modell kommen ohne Netz aus.</p>
+<div class="callout warn"><div><p><b>Einen Ordner weitergeben?</b> Die Metadaten-Datei enthält den erkannten Text, Fenstertitel, Namen und Beschreibungen&nbsp;– lesbar und durchsuchbar. Das ist mehr, als man beim Anschauen der Bilder bemerkt. Willst du nur die Bilder weitergeben, lass die <code>.json</code>-Datei weg oder schalte sie für dieses Profil aus.</p></div></div>
+
+<h2 id="ehrliche-grenzen">Ehrliche Grenzen<a class="anchor" href="#ehrliche-grenzen" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>Nur Text&nbsp;– außer dein Modell sieht Bilder:</b> Apples Modell liest den erkannten Text, nicht die Pixel. Ein Bild ohne Text&nbsp;– ein Foto, ein unbeschriftetes Diagramm&nbsp;– bekommt von ihm keine Beschreibung. Dein eigenes Modell kann auch das Bild bekommen, mit <b>Auch das Bild senden</b> unter <span class="path">Einstellungen › KI</span>.</li>
+  <li><b>Ein kompaktes Modell:</b> Apples ist gut für kurze Titel, Kategorien und Stichwörter, nicht für lange Analysen.</li>
+  <li><b>Ohne Apple Intelligence</b> und ohne eigenes Modell gibt es die Metadaten-Datei trotzdem&nbsp;– nur ohne KI-Felder.</li>
+  <li><b>Gesprochenes bleibt auf diesem Mac:</b> Untertitel, Transkripte und Sprachnotizen macht das Sprachmodell von macOS, und sie gehen nie an ein externes Modell; die Aufnahmen der Sprachnotizen verlassen den Mac nie. Siehe <a href="speech.html#berechtigungen">Untertitel und Sprachnotizen</a>.</li>
+</ul>
+
+    </article>
+    <nav class="pager" aria-label="Weitere Seiten"><a class="prev" href="guide-export.html"><small>Zurück</small><b>Serie als Anleitung</b></a><a class="next" href="speech.html"><small>Weiter</small><b>Untertitel und Sprachnotizen</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="Auf dieser Seite"><h2>Auf dieser Seite</h2><ul><li><a href="#was-fuer-jedes-bild-entsteht">Was für jedes Bild entsteht</a></li><li><a href="#einschalten">Einschalten</a></li><li><a href="#die-metadaten-datei">Die Metadaten-Datei</a></li><li><a href="#datenschutz">Datenschutz</a></li><li><a href="#ehrliche-grenzen">Ehrliche Grenzen</a></li></ul></aside>
+</div>
+<footer class="site"><nav class="foot-nav" aria-label="Website"><a href="index.html">Start</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Preise</a><a href="help.html">Hilfe</a><a href="tours.html">Touren</a><a href="https://konto.korvira.app/?lang=de">Konto</a><a href="https://konto.korvira.app/support?lang=de">Support</a><a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Versionshinweise</a><a href="terms.html">AGB</a><a href="terms.html#erstattung">Erstattung</a><a href="legal.html">Impressum</a><a href="privacy.html">Datenschutz</a></nav><p>CaptureRama für macOS 26 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest">Für Mac laden</a> · <a href="windows.html">Windows-Vorschau</a></p><p>Diese Seiten laden nichts von anderen Servern: keine Cookies, kein Tracking.</p></footer>
+</body>
+</html>

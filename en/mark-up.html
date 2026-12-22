@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marking up and redacting – CaptureRama Help</title>
+<meta name="description" content="Put arrows, frames, highlights, text and numbered steps on a picture – and black out passwords or customer data so they are really gone.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://capturerama.korvira.app/en/mark-up.html">
+<link rel="alternate" hreflang="de" href="https://capturerama.korvira.app/de/mark-up.html">
+<link rel="alternate" hreflang="en" href="https://capturerama.korvira.app/en/mark-up.html">
+<link rel="alternate" hreflang="x-default" href="https://capturerama.korvira.app/en/mark-up.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CaptureRama">
+<meta property="og:title" content="Marking up and redacting – CaptureRama Help">
+<meta property="og:description" content="Put arrows, frames, highlights, text and numbered steps on a picture – and black out passwords or customer data so they are really gone.">
+<meta property="og:url" content="https://capturerama.korvira.app/en/mark-up.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:image" content="https://capturerama.korvira.app/assets/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CaptureRama: the slim bar for screenshots on the Mac, next to a thumbnail">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Back", "next": "Next", "again": "Start again", "allSteps": "All steps", "hideSteps": "Hide list", "progress": "%1 of %2 done", "cancelled": "Cancelled – nothing captured.", "captured": "Captured: %1 × %2 pixels", "shots": "Pictures: %1", "nothing": "Nothing found."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body class="help-page">
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Contents of the help" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureRama</b></a>
+  <nav class="site-nav" aria-label="Website"><a href="index.html">Home</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Prices</a><a href="help.html" aria-current="true">Help</a></nav>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Search the help …" aria-label="Search the help …" data-index="../assets/search-en.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Light or dark" title="Light or dark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../de/mark-up.html" hreflang="de" lang="de" data-lang="de" aria-label="Deutsch" title="Deutsch">DE</a>
+  <button class="icon-button account" type="button" popovertarget="account-menu" aria-label="Account" title="Account"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></button><nav class="account-menu" id="account-menu" aria-label="Account" popover><a href="https://konto.korvira.app/?lang=en"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><span>Sign in or open the account</span></a><a href="https://konto.korvira.app/macs?lang=en"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="5" width="15" height="10.5" rx="1.5"/><path d="M2.5 18.5h19"/></svg><span>Macs</span></a><a href="https://konto.korvira.app/licences?lang=en"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5V5A1.5 1.5 0 0 1 5 3.5h7.5L21 12l-8.5 8.5z"/><circle cx="8" cy="8" r="1.4"/></svg><span>Licences and invoices</span></a><a href="https://konto.korvira.app/team?lang=en"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5"/><circle cx="17" cy="9.5" r="2.4"/><path d="M15.5 14.6c2.5-.3 4.4.9 5 3.9"/></svg><span>Manage the team</span></a><a href="https://konto.korvira.app/support?lang=en"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.7M12 17h.01"/></svg><span>Help &amp; support</span></a></nav>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Contents of the help">
+    <div class="sidebar-site"><a href="index.html">Home</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Prices</a><a href="help.html" aria-current="true">Help</a></div><h2>Start</h2><ul><li><a href="help.html">Overview</a></li><li><a href="getting-started.html">Getting started</a></li><li><a href="windows.html">Windows preview</a></li><li><a href="workspace.html">Workspace</a></li><li><a href="workflow.html">Capture workflow</a></li><li><a href="tours.html">Guided tours</a></li></ul><h2>Tutorials</h2><ul><li><a href="first-series.html">Your first series</a></li><li><a href="choose-area.html">Choosing an area</a></li><li><a href="fixed-area.html">Fixed area</a></li><li><a href="switch-profiles.html">Switching customers</a></li><li><a href="mark-up.html" aria-current="page">Marking up and redacting</a></li><li><a href="find-again.html">Finding screenshots again</a></li><li><a href="own-ai-model.html">Connecting your own AI model</a></li><li><a href="record-video.html">Recording a video</a></li><li><a href="trim-gif.html">Trimming a video and saving it as a GIF</a></li><li><a href="mac-keys.html">Using the Mac&#x27;s keys</a></li></ul><h2>Features</h2><ul><li><a href="capture.html">Capturing</a></li><li><a href="scrolling-capture.html">Scrolling capture</a></li><li><a href="pin-measure.html">Pin and measure</a></li><li><a href="bar.html">The bar</a></li><li><a href="profiles-series.html">Profiles and series</a></li><li><a href="guide-export.html">Series as a guide</a></li><li><a href="ai-metadata.html">AI and metadata</a></li><li><a href="speech.html">Subtitles and voice notes</a></li><li><a href="shortcuts-app.html">Shortcuts app and links</a></li><li><a href="settings.html">Settings</a></li></ul><h2>Reference</h2><ul><li><a href="pro.html">Account, Free, Basic and Pro</a></li><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="faq.html">FAQ</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+<p class="page-platform">macOS 26 · <a href="windows.html">Windows help</a></p>
+
+<span class="eyebrow">Tutorial · 2 minutes</span>
+<h1>Marking up and redacting</h1>
+<p class="lead">An arrow at the error, a frame around the button, steps 1, 2, 3 for the guide&nbsp;– and a black bar over the customer data. Marking up is built into CaptureRama and opens with one key.</p>
+<p>Every edition has arrow, frame, text, redact and pixelate&nbsp;– privacy isn't behind a paywall. Highlighter, numbered steps and <a href="#beautify">beautifying a picture</a> belong to <span class="badge basic">Basic</span>, marking up after every picture and <a href="#find-personal-data">finding personal data</a> to <span class="badge pro">Pro</span>.</p>
+
+<div class="summary">
+  <div><b>Open</b><kbd>ctrl+shift+9</kbd> or the pencil on the bar</div>
+  <div><b>Save</b><kbd>⌘S</kbd> replaces, <kbd>⇧⌘S</kbd> as a copy</div>
+  <div><b>For secrets</b>always <b>Redact</b> <kbd>B</kbd></div>
+</div>
+
+<ol class="steps">
+  <li>
+    <h3 id="open-the-last-picture">Open the last picture<a class="anchor" href="#open-the-last-picture" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Press <kbd>ctrl+shift+9</kbd>, click the <b>pencil</b> on the bar or choose <b>Mark up the last picture</b> in the menu bar icon. The “Mark up” window opens with the newest picture.</p>
+    <p>An older picture? Use the pencil in the thumbnail, the right-click on the counter, the <span class="path">Recent captures</span> in Settings or the results of the <a href="find-again.html">search</a>.</p>
+  </li>
+  <li>
+    <h3 id="pick-a-tool-and-draw">Pick a tool and draw<a class="anchor" href="#pick-a-tool-and-draw" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Click a tool or press its letter, then drag on the picture. Choose the colour and line width in the toolbar.</p>
+  </li>
+  <li>
+    <h3 id="correct">Correct<a class="anchor" href="#correct" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>With <b>Select</b> <kbd>V</kbd> you click an item and move it; <kbd>⌫</kbd> deletes it. <kbd>⌘Z</kbd> undoes, <kbd>⇧⌘Z</kbd> redoes.</p>
+  </li>
+  <li>
+    <h3 id="save-or-copy">Save or copy<a class="anchor" href="#save-or-copy" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p><kbd>⌘S</kbd> replaces the original under the same name. <kbd>⇧⌘S</kbd> puts a copy next to it, e.g. <code>Acme 014 – marked.png</code>. <kbd>⌘C</kbd> copies the marked picture, e.g. straight into a ticket. The pin button <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3.5h6l-1 5.5 3 3V13H7v-1l3-3z"/><path d="M12 13v7.5"/></svg> next to it <span class="badge basic">Basic</span> keeps the picture as you see it, with your markings, above all windows&nbsp;– see <a href="pin-measure.html#ways-to-pin">Pin and measure</a>.</p>
+    <p>Something to say about the picture? The microphone <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg> in the toolbar <span class="badge pro">Pro</span> records a voice note next to it; once there is one, <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></svg> plays it&nbsp;– see <a href="speech.html#voice-notes">Subtitles and voice notes</a>.</p>
+  </li>
+</ol>
+
+<p class="related-work">Hold Option for the magnifier. Hold Shift while drawing an arrow to add a label. For recurring positions, set up <a href="workflow.html#masks">fixed masks</a>.</p>
+
+<p>After you save on Mac, previews show the edited picture even when the file name stays the same. If the floating thumbnail is enabled, it reappears. With <kbd>⇧⌘S</kbd> the copy gets its own preview.</p>
+
+<h2 id="the-tools">The tools<a class="anchor" href="#the-tools" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Click <b>Crop</b> and drag around the part you want to keep. Markings and redactions stay aligned. You can undo the crop before saving.</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Key</th><th>Tool</th><th>What for</th></tr></thead>
+  <tbody>
+    <tr><td><kbd>V</kbd></td><td>Select</td><td>Click an item, move it, delete it with <kbd>⌫</kbd></td></tr>
+    <tr><td><kbd>A</kbd></td><td>Arrow</td><td>Point at something</td></tr>
+    <tr><td><kbd>R</kbd></td><td>Frame</td><td>Highlight a button, a field or a section</td></tr>
+    <tr><td><kbd>H</kbd></td><td>Highlighter <span class="badge basic">Basic</span></td><td>Yellow and see-through, as on paper</td></tr>
+    <tr><td><kbd>T</kbd></td><td>Text</td><td>A note, with an outline so it's readable on any background</td></tr>
+    <tr><td><kbd>N</kbd></td><td>Numbered step <span class="badge basic">Basic</span></td><td>1, 2, 3 … counts by itself&nbsp;– ideal for guides</td></tr>
+    <tr><td><kbd>B</kbd></td><td>Redact</td><td>A solid black bar&nbsp;– <b>safe for secrets</b></td></tr>
+    <tr><td><kbd>P</kbd></td><td>Pixelate</td><td>Only a look&nbsp;– not for passwords or personal data</td></tr>
+  </tbody>
+</table></div>
+<p>Six colours (red, orange, yellow, green, blue, black) and three line widths (thin, medium, thick). The sizes follow the picture, so they look the same on any screen. What you see in the window is exactly what is saved&nbsp;– at full resolution.</p>
+
+<h2 id="redaction-that-really-protects">Redaction that really protects<a class="anchor" href="#redaction-that-really-protects" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="callout danger"><div><p><b>Pixelation is no protection.</b> Pixelated text can sometimes be reconstructed. For passwords, customer data, health or bank details, always use <b>Redact</b> <kbd>B</kbd>. CaptureRama reminds you as soon as you choose Pixelate.</p></div></div>
+<p>When you save, three things happen to a redaction:</p>
+<ul>
+  <li><b>The bar is burned into the pixels.</b> There's nothing left underneath, not even with image editing.</li>
+  <li><b>The text is read again.</b> Redacting removes the old AI title from the file name and reads the edited image again. Saving a copy leaves the original intact. Check your own notes, file names and earlier exports before sharing.</li>
+  <li><b>The clipboard is replaced</b> if the picture was there too: it then holds the redacted one.</li>
+</ul>
+
+<h2 id="find-personal-data">Find personal data <span class="badge pro">Pro</span><a class="anchor" href="#find-personal-data" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Twenty black bars over a mail thread, drawn by hand? <b>Find personal data</b> reads the picture on your Mac and proposes a black box for every e-mail address, phone number, IBAN, card number, secret part of a link, code, customer and order number and name. You check the boxes and black them out in one go.</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Kind</th><th>For example</th><th>Found when</th></tr></thead>
+  <tbody>
+    <tr><td>E-mail addresses</td><td><code>anna.schmidt@acme.example</code></td><td>It has the shape of an address&nbsp;– also when text recognition put spaces around the @ or the address is cut off after the @ (“anna.schmidt@…”)</td></tr>
+    <tr><td>Phone numbers</td><td><code>+49 30 23125 482</code>, <code>(555) 123-4567</code></td><td>It starts with + or 00, or with 0 and enough digits, or is a North American number&nbsp;– or “Tel.”, “Phone”, “Mobile”, “Fax” … is right before it. Dates, times, amounts, IP addresses and version numbers stay as they are.</td></tr>
+    <tr><td>IBANs</td><td><code>DE89 3704 0044 0532 0130 00</code></td><td>The length for its country and the check digits are right</td></tr>
+    <tr><td>Card numbers</td><td><code>4111 1111 1111 1111</code></td><td>The checksum is right, and the first digits and the length fit a known card</td></tr>
+    <tr><td>Links with tokens</td><td><code>acme.example/reset?token=8f3a9c2e…</code></td><td>Only the secret part, not the whole link: values such as <code>token=</code>, <code>key=</code> or <code>password=</code>, long random strings, the password in <code>user:password@</code> and web tokens (JWT). A token that wraps into the next line is followed there.</td></tr>
+    <tr><td>Codes and PINs</td><td><code>Your sign-in code: 739 201</code></td><td>A number with 4 to 10 digits or a short code of capitals and digits stands right next to “code”, “PIN”, “TAN”, “verification code”, “one-time code” …&nbsp;– before or after it on the same line. Dates, times, amounts, years, zip codes and error codes stay as they are.</td></tr>
+    <tr><td>Customer and order numbers</td><td><code>Customer number: 0301234567</code>, <code>Order 302-1234567-1234567</code></td><td>A number with at least 4 digits follows “customer number”, “order”, “tracking number”, “invoice”, “account number”, “Kundennummer”, “Bestellnummer” … If text recognition glued the next word to the number (“…5678Items”), only the number is blacked out. A user name with many digits right after “Hi” or “Hello” counts too (<code>Hi user_1234567890</code>).</td></tr>
+    <tr><td>Custom terms</td><td>Project North</td><td>the recognized text contains one of your terms. The list is saved locally in the profile.</td></tr>
+    <tr><td>Names</td><td>Anna Schmidt</td><td>The Mac's language analysis recognizes a person's name&nbsp;– or words with a capital letter follow a greeting or title such as “Hello”, “Dear”, “Mr.”, “Ms.”, “Dr.”, stand before “via” or “'s birthday”, or start with a known first name. The surname after it is blacked out too. CaptureRama also looks for first and last names after “Customer:” or “Client:”, for example “Mark Winter”. Your own name as it is set up on this Mac is always found&nbsp;– it is only read for this, never stored. Short words in capitals such as OK or PDF, words such as “Your”, months and weekdays and the name of the app in front are left out.</td></tr>
+  </tbody>
+</table></div>
+
+<ol class="steps">
+  <li>
+    <h3 id="start">Start<a class="anchor" href="#start" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>In the markup editor, click <b>Find personal data</b> (the crossed-out eye) in the toolbar or press <kbd>⇧⌘R</kbd>. Or right-click the counter on the bar, a picture in <span class="path">Recent captures</span> or a result of the <a href="find-again.html">search</a> and choose <b>Find personal data …</b>&nbsp;– the editor opens and starts looking.</p>
+  </li>
+  <li>
+    <h3 id="check-the-boxes">Check the boxes<a class="anchor" href="#check-the-boxes" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Every place gets a box: dark with a red dashed outline is blacked out, only a grey dashed outline is left out. A click on a box leaves it out, a second click takes it back. Above the picture, “Places to black out: 5” and one chip per kind with its number, e.g. <b>Names 1</b>&nbsp;– a click on a chip leaves out every place of that kind.</p>
+  </li>
+  <li>
+    <h3 id="black-out">Black out<a class="anchor" href="#black-out" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p><b>Redact 5</b> or <kbd>Return</kbd> turns the boxes into ordinary black bars&nbsp;– in one step, so <kbd>⌘Z</kbd> takes them all back. After that you move or delete them like bars you drew yourself. <kbd>Esc</kbd> cancels and drops all boxes.</p>
+  </li>
+  <li>
+    <h3 id="save">Save<a class="anchor" href="#save" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p><kbd>⌘S</kbd> burns the bars into the pixels, and the text is read again from the redacted picture&nbsp;– as described above.</p>
+  </li>
+</ol>
+<figure><img src="../assets/img/en/markup-redact.png" alt="Find personal data on Acme's contact details: dark boxes with a red dashed outline over the name, e-mail address, phone number, IBAN and the customer number 100 482, the e-mail address under “Invoices to” left out with a grey dashed outline, above them “Places to black out: 5” with “Redact 5” and the chips per kind" width="1060" height="674" loading="lazy"></figure>
+<ul>
+  <li><b>While the boxes are shown</b>, drawing waits, and Save, Save as copy, Copy, Pin to screen, Beautify and the microphone only work again after <b>Redact</b> or <b>Cancel</b>. Closing the window then asks whether to black them out and save.</li>
+  <li><b>Running it again</b> after you changed something is fine: places that a black bar already covers are not proposed again.</li>
+  <li><b>What you drew doesn't hide anything:</b> the picture is read as it was taken, without arrows and text on top.</li>
+  <li><b>Which kinds</b> are looked for is set in the profile (see below). If all of them are switched off there, the button looks for all.</li>
+</ul>
+<div class="callout tip"><div><p><b>The check runs locally.</b> The picture is read with the Mac's own text recognition and language analysis, without the internet. The redaction record in the <a href="ai-metadata.html">metadata file</a> only notes how many places of each kind were blacked out, e.g. <code>"redaction": {"at": "2026-12-12T09:41:07Z", "counts": {"email": 2, "phone": 1}, "source": "editor"}</code>.</p></div></div>
+<div class="callout warn"><div><p><b>Check before you share.</b> Find personal data catches the usual slips, but it can miss something. It doesn't find faces, handwriting, very small or blurred text, or data in a picture inside the picture (a photo, a scanned letter). Postal addresses and dates of birth have no fixed shape and aren't looked for; customer and order numbers and codes only when a word such as “customer number” or “code” stands with them, and names without a greeting only when the Mac recognizes them or the first name is known. Black out what's missing yourself with <b>Redact</b> <kbd>B</kbd>.</p></div></div>
+<p>Find personal data belongs to <span class="badge pro">Pro</span>; the trial includes it. In Free and Basic the button carries a lock and the menu entries “(Pro)”, and a click explains what it belongs to&nbsp;– see <a href="pro.html">Account, Free, Basic and Pro</a>. Redacting by hand stays in every edition.</p>
+
+<h3 id="personal-data-after-each-picture">Personal data after each picture<a class="anchor" href="#personal-data-after-each-picture" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>Under <span class="path">Settings › Profiles › ⓘ › Capturing</span>, <b>Personal data after each picture</b> in the <b>Personal data</b> section sets what happens with every picture of this profile:</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Setting</th><th>What happens</th></tr></thead>
+  <tbody>
+    <tr><td>Off</td><td>The default. You start Find personal data yourself in the editor.</td></tr>
+    <tr><td>Suggest in the markup editor</td><td>The picture is saved as usual. If personal data is found, the markup editor opens with the boxes; if nothing is found, nothing happens.</td></tr>
+    <tr><td>Redact without asking</td><td>When the check succeeds, CaptureRama blacks out detected areas before saving. The message shows how many areas were blacked out. Names are only blacked out with first and last name&nbsp;– your own name as it is set up on this Mac also on its own: a common first name of yours everywhere, any part of it where it is clearly the name, such as after “Hello”, in “Anna, your parcel is here” or next to your other name&nbsp;–, and an e-mail address in the window title is masked in the metadata file too.</td></tr>
+  </tbody>
+</table></div>
+<figure><img src="../assets/img/en/profile-capture-personal-data.png" alt="The Personal data section on a profile's Capturing tab: “Personal data after each picture” is set to “Suggest in the markup editor”, and under “Look for” all nine kinds are ticked" width="496" height="266" loading="lazy"></figure>
+<p>Below it, <b>Look for</b> chooses the kinds&nbsp;– for the pictures of this profile and for the button in the editor. Every picture mode counts, also in a series and with the timer. The Text mode, videos and pictures that only go to the clipboard (<kbd>⌃⇧⌘3</kbd>, <kbd>⌃⇧⌘4</kbd>) are not checked. A <a href="pin-measure.html">pinned picture</a> saved with <b>Save to the folder</b> is blacked out with “Redact without asking”, but gets no suggestions&nbsp;– it is on your screen already.</p>
+<div class="callout warn"><div>
+<p><b>Redactions are permanent.</b> Check the first few pictures to see which areas the app selects.</p>
+<p><b>Check which version you use.</b> In earlier previews, a failed automatic check saves the original. A synced folder can upload it, and text recognition and AI may continue. For confidential material, choose an unsynced folder and disable AI and metadata.</p>
+<p>In the current version, if automatic redaction fails, the picture stays in memory while you decide. Retry the check, discard the picture or drag over private details and save a separate PNG. “Save original …” saves the picture without redactions. Neither manual save goes to the clipboard, analysis or a shortcut. Quitting discards an unsaved picture.</p>
+<p>CaptureRama stores your confidential terms in the Mac keychain per profile. If they are unavailable, unlock the keychain and reopen CaptureRama. With “Suggest in the markup editor” the app normally saves the original before editing begins. Check the picture before sharing, even after a successful scan.</p>
+</div></div>
+
+<h2 id="custom-terms-and-sharing">Custom terms and sharing <span class="badge pro">Pro</span><a class="anchor" href="#custom-terms-and-sharing" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Enable “Custom terms” under personal data in your profile. Enter one customer name or confidential term per line. Recognition can miss text. Save a redacted copy and select that exact file for sharing.</p>
+<p>Choose “Send picture …” from the context menu. Check the preview and destination before confirming. The app does not save credentials. If delivery is uncertain, check the destination before trying again.</p>
+<ul>
+<li><b>Jira Cloud</b> attaches a PNG to an existing issue. Enter a URL such as <code>https://example.atlassian.net/browse/ABC-123</code>, email and API token.</li>
+<li><b>GitHub Issues</b> requires owner/repository, title and a token with write access to contents and issues. With your consent the app first commits a PNG under <code>capturerama/</code> on the default branch and then creates the issue. The file stays in repository history even if issue creation fails and may be public.</li>
+<li><b>Teams Workflows</b> receives an Adaptive Card with a title and smaller JPEG at the webhook URL. Use a workflow that accepts requests via URL without an additional sign-in.</li>
+<li><b>Ticket system</b> sends an HTTPS POST with JSON fields <code>title</code>, <code>filename</code>, <code>contentType</code> and <code>contentBase64</code>. The bearer token is optional.</li>
+</ul>
+
+<h2 id="beautify">Beautify a picture <span class="badge basic">Basic</span><a class="anchor" href="#beautify" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>For a slide, a blog post or a guide that should look tidy: <b>Beautify</b> puts the picture on a background with room around it, rounds its corners and adds a soft shadow&nbsp;– if you like, in a window frame with the three dots. Your markings stay as they are and are part of the result.</p>
+<figure><img src="../assets/img/en/markup-beautify.png" alt="The markup editor with the Beautify panel open: the picture on a blue gradient in a light window frame" width="1060" height="674" loading="lazy"></figure>
+<ol class="steps">
+  <li>
+    <h3 id="open-the-panel">Open the panel<a class="anchor" href="#open-the-panel" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>In the markup editor, click <b>Beautify</b> (the sparkles) in the toolbar or press <kbd>⇧⌘B</kbd>. Or choose <b>Beautify …</b> under <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg> on the floating thumbnail, or right-click the counter on the bar, a picture in <span class="path">Recent captures</span> or a result of the <a href="find-again.html">search</a> and choose <b>Beautify …</b>&nbsp;– the editor opens with the panel on the right. The window gets wider by the panel if the screen has room.</p>
+  </li>
+  <li>
+    <h3 id="choose-a-look">Choose a look<a class="anchor" href="#choose-a-look" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>A click on a circle picks a preset: Ocean, Violet, Sunset, Mint, Graphite, Paper, White or Transparent. Below them you switch between <b>Gradient</b>, <b>Colour</b> and <b>Transparent</b> and pick the colours yourself (<b>From</b> and <b>To</b> for a gradient). Padding, corners and shadow stay when you change the preset.</p>
+  </li>
+  <li>
+    <h3 id="fine-tune">Fine-tune<a class="anchor" href="#fine-tune" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Each change shows at once in the window&nbsp;– see the table below. <b>Reset</b> at the top of the panel brings back the standard look.</p>
+  </li>
+  <li>
+    <h3 id="copy-or-save">Copy or save<a class="anchor" href="#copy-or-save" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p><b>Copy</b> (<kbd>⌘C</kbd>) puts the beautified picture on the clipboard, e.g. straight into a slide. <b>Save copy</b> (<kbd>⇧⌘S</kbd>) puts it next to the original, e.g. <code>Acme 014 – beautified.png</code>&nbsp;– the original stays as it was. <kbd>⌘S</kbd> replaces the original with the beautified picture, as long as its format stays (see below).</p>
+  </li>
+</ol>
+<div class="table-wrap"><table>
+  <thead><tr><th>Setting</th><th>What it does</th></tr></thead>
+  <tbody>
+    <tr><td>Padding</td><td>The room between the picture and the edge, 0 to 160 points</td></tr>
+    <tr><td>Corners</td><td>How round the picture's corners are, 0 to 32 points</td></tr>
+    <tr><td>Shadow</td><td>How strong the soft shadow below the picture is, 0 to 100 %</td></tr>
+    <tr><td>Window frame</td><td><b>No frame</b>, or a <b>Light</b> or <b>Dark</b> title bar with the three dots&nbsp;– the picture then looks like a window</td></tr>
+    <tr><td>Size</td><td><b>Auto</b> keeps the picture's proportions. <b>1:1</b>, <b>4:3</b> or <b>16:9</b> adds background until the result has that shape&nbsp;– e.g. 16:9 for a slide. The picture itself is never cut or stretched.</td></tr>
+  </tbody>
+</table></div>
+<ul>
+  <li><b>Size and format of the result</b> are shown at the bottom of the panel, e.g. “1,632 × 1,072 px · PNG”. Padding and corners follow the picture's resolution, so the result looks the same from a Retina and from another screen.</li>
+  <li><b>Marking up goes on as usual:</b> you draw only on the picture, not on the background, and <kbd>⌘Z</kbd> still undoes markings.</li>
+  <li><b>✕ or <kbd>⇧⌘B</kbd> closes the panel.</b> The picture is shown without the background again; your markings stay.</li>
+  <li><b>Your look is remembered</b> for the profile the picture belongs to: the next picture starts with the same colours, padding and frame.</li>
+  <li><b>Closing without saving</b> asks first, also when you only beautified the picture&nbsp;– then with <b>Save as copy</b>.</li>
+  <li><b>The <a href="ai-metadata.html">metadata file</a></b> notes <code>"beautified": true</code> and the new size in pixels for the picture.</li>
+</ul>
+<div class="callout"><div><p><b>Why PNG?</b> A transparent background needs a format that can hold see-through pixels, and JPEG and HEIC can't. So a beautified picture with the <b>Transparent</b> background is saved as PNG: <b>Save copy</b> writes <code>… – beautified.png</code>, and <kbd>⌘S</kbd> is off for a JPEG or HEIC original&nbsp;– it would replace it with a different format. With a gradient or a colour, the picture keeps its format. PNG, TIFF and PDF keep transparency anyway.</p></div></div>
+<p><b>Window captures with their own shadow</b> already have round corners and macOS's shadow. CaptureRama notices that and only adds the background and the padding; corners, shadow and window frame are then left as they are, and the panel says so.</p>
+<p><b>Very large pictures:</b> the result can have at most 64 million pixels. Above that, CaptureRama first leaves out the size (1:1, 4:3, 16:9) and then uses less padding, and the panel says so. A picture that is too large even without padding can't be beautified; saving and copying then wait until you close the panel.</p>
+<p>Beautify belongs to <span class="badge basic">Basic</span>; the trial includes it. In Free the button carries a lock and the menu entry “(Basic)”, and a click explains what it belongs to&nbsp;– see <a href="pro.html">Account, Free, Basic and Pro</a>.</p>
+
+<h2 id="a-tour-of-the-window">A tour of the window<a class="anchor" href="#a-tour-of-the-window" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="tour" data-title="Tour: Mark up">
+  <div class="tour-stage"><img src="../assets/img/en/markup.png" alt="The Mark up window with Acme's sign-in page, an arrow, a frame, steps and a redaction" width="1060" height="674"></div>
+  <ol class="tour-steps">
+    <li data-px="12,37,240,32"><b>Tools</b>&nbsp;– Select <kbd>V</kbd>, Arrow <kbd>A</kbd>, Frame <kbd>R</kbd>, Highlighter <kbd>H</kbd>, Text <kbd>T</kbd>, Numbered step <kbd>N</kbd>, Redact <kbd>B</kbd> and Pixelate <kbd>P</kbd>. The letters pick the tool directly. Highlighter and steps belong to Basic.</li>
+    <li data-px="190,38,32,30"><b>Redact</b>&nbsp;– A solid black bar that is burned into the pixels when you save. Then the picture's text is read again, so whatever is blacked out also leaves the metadata file. Always use this tool for passwords and personal data.</li>
+    <li data-px="258,37,168,32"><b>Colours</b>&nbsp;– Six colours: red, orange, yellow, green, blue and black.</li>
+    <li data-px="432,37,80,32"><b>Line width</b>&nbsp;– Thin, medium or thick. The sizes follow the picture, so they look the same on any screen.</li>
+    <li data-px="518,37,92,32"><b>Undo and redo</b>&nbsp;– <kbd>⌘Z</kbd> and <kbd>⇧⌘Z</kbd>.</li>
+    <li data-px="614,37,47,32"><b>Crop</b>&nbsp;– Drag around the part you want to keep. Press <kbd>⌘Z</kbd> to undo the crop.</li>
+    <li data-px="662,37,47,32"><b>Find personal data</b> <span class="badge pro">Pro</span>&nbsp;– The button with the crossed-out eye, <kbd>⇧⌘R</kbd>: CaptureRama reads the picture on your Mac and proposes a black box for every e-mail address, phone number, IBAN, card number, secret part of a link, code, customer and order number and name. A click leaves a box out, “Redact …” or <kbd>Return</kbd> blacks out the others. More in <a href="mark-up.html#find-personal-data">Find personal data</a>.</li>
+    <li data-px="710,37,43,32"><b>Beautify</b> <span class="badge basic">Basic</span>&nbsp;– The button with the sparkles, <kbd>⇧⌘B</kbd>: a panel puts the picture with your markings on a background, with padding, round corners, a shadow and a window frame if you like. More in <a href="mark-up.html#beautify">Beautify a picture</a>.</li>
+    <li data-px="754,37,42,32"><b>Add a voice note</b> <span class="badge pro">Pro</span>&nbsp;– The button with the microphone, <kbd>ctrl+shift+0</kbd>: talk about the picture for up to 2 minutes. The note is kept next to the picture, and the search finds the picture by what was said. Once there is one, a click plays it. More in <a href="speech.html#voice-notes">Voice notes for pictures</a>.</li>
+    <li data-px="854,36,45,34"><b>Copy</b>&nbsp;– <kbd>⌘C</kbd> puts the picture with your markings on the clipboard, e.g. straight into a ticket.</li>
+    <li data-px="900,36,44,34"><b>Pin to screen</b> <span class="badge basic">Basic</span>&nbsp;– The pin button between Copy and Save as copy pins the picture as you see it, with your markings&nbsp;– saved or not. More in <a href="pin-measure.html">Pin and measure</a>.</li>
+    <li data-px="945,37,107,32"><b>Save as copy and Save</b>&nbsp;– Save as copy <kbd>⇧⌘S</kbd> (“…&nbsp;– marked.png”) and Save <kbd>⌘S</kbd>, which replaces the original. It writes to a temporary file first, so the original is never lost.</li>
+    <li data-px="4,74,1052,27"><b>A note on pixelating</b>&nbsp;– Pixelation is only a look. CaptureRama reminds you to use Redact for secrets.</li>
+    <li data-px="392,306,264,211"><b>Frames and numbered steps</b>&nbsp;– Steps count by themselves: 1, 2, 3 …&nbsp;– ideal for guides.</li>
+    <li data-px="417,382,148,30"><b>What redaction looks like</b>&nbsp;– Nothing can be made out underneath, not even with image editing.</li>
+  </ol>
+</div>
+
+
+<h2 id="marking-up-after-every-picture">Marking up after every picture <span class="badge pro">Pro</span><a class="anchor" href="#marking-up-after-every-picture" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Handy for guides: under <span class="path">Settings › Profiles › ⓘ › Capturing</span>, switch on <b>Open the markup editor after each picture</b>. The window then opens by itself after every capture in this profile.</p>
+<div class="callout"><div><p><b>Also:</b> <a href="#beautify">beautifying pictures</a>&nbsp;– with a background, padding, shadow and rounded corners&nbsp;– <span class="badge basic">Basic</span>, and <a href="#find-personal-data">finding personal data</a> <span class="badge pro">Pro</span>, which can also run after each picture, and the microphone for a <a href="speech.html#voice-notes">voice note</a> <span class="badge pro">Pro</span>. A short overview under <a href="index.html#more-features">What else CaptureRama does</a>.</p></div></div>
+
+<h2 id="good-to-know">Good to know<a class="anchor" href="#good-to-know" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>The original is never lost.</b> <kbd>⌘S</kbd> writes to a temporary file first and only replaces the original once everything has worked.</li>
+  <li><b>Closing with unsaved markings</b>&nbsp;– or a beautified picture&nbsp;– asks first.</li>
+  <li><b>Every format CaptureRama saves</b>&nbsp;– PNG, JPEG, HEIC, TIFF and PDF&nbsp;– is written back in the same format. Only for other formats does it say “CaptureRama can't write this format back”; then use <b>Save as copy</b>. A beautified picture with a transparent background is the exception: it needs PNG (see <a href="#beautify">Beautify a picture</a>).</li>
+</ul>
+
+    </article>
+    <nav class="pager" aria-label="More pages"><a class="prev" href="switch-profiles.html"><small>Previous</small><b>Switching between customers and projects</b></a><a class="next" href="find-again.html"><small>Next</small><b>Finding screenshots again</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#the-tools">The tools</a></li><li><a href="#redaction-that-really-protects">Redaction that really protects</a></li><li><a href="#find-personal-data">Find personal data</a></li><li><a href="#custom-terms-and-sharing">Custom terms and sharing</a></li><li><a href="#beautify">Beautify a picture</a></li><li><a href="#a-tour-of-the-window">A tour of the window</a></li><li><a href="#marking-up-after-every-picture">Marking up after every picture</a></li><li><a href="#good-to-know">Good to know</a></li></ul></aside>
+</div>
+<footer class="site"><nav class="foot-nav" aria-label="Website"><a href="index.html">Home</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Prices</a><a href="help.html">Help</a><a href="tours.html">Tours</a><a href="https://konto.korvira.app/?lang=en">Account</a><a href="https://konto.korvira.app/support?lang=en">Support</a><a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Release notes</a><a href="terms.html">Terms</a><a href="terms.html#refunds">Refunds</a><a href="legal.html">Legal notice</a><a href="privacy.html">Privacy</a></nav><p>CaptureRama for macOS 26 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest">Download for Mac</a> · <a href="windows.html">Windows preview</a></p><p>These pages load nothing from other servers: no cookies, no tracking.</p></footer>
+</body>
+</html>

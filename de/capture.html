@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aufnehmen – CaptureRama-Hilfe</title>
+<meta name="description" content="Die sechs Aufnahme-Arten, Timer und Optionen, Dateinamen und Formate, was nach jeder Aufnahme passiert – Effekt, Vorschaubild, Zähler – und wohin die Bilder gehen.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://capturerama.korvira.app/de/capture.html">
+<link rel="alternate" hreflang="de" href="https://capturerama.korvira.app/de/capture.html">
+<link rel="alternate" hreflang="en" href="https://capturerama.korvira.app/en/capture.html">
+<link rel="alternate" hreflang="x-default" href="https://capturerama.korvira.app/en/capture.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CaptureRama">
+<meta property="og:title" content="Aufnehmen – CaptureRama-Hilfe">
+<meta property="og:description" content="Die sechs Aufnahme-Arten, Timer und Optionen, Dateinamen und Formate, was nach jeder Aufnahme passiert – Effekt, Vorschaubild, Zähler – und wohin die Bilder gehen.">
+<meta property="og:url" content="https://capturerama.korvira.app/de/capture.html">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://capturerama.korvira.app/assets/og-de.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CaptureRama: die schmale Leiste für Bildschirmfotos auf dem Mac, daneben ein Vorschaubild">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Zurück", "next": "Weiter", "again": "Von vorn", "allSteps": "Alle Schritte", "hideSteps": "Liste ausblenden", "progress": "%1 von %2 erledigt", "cancelled": "Abgebrochen – nichts aufgenommen.", "captured": "Aufgenommen: %1 × %2 Pixel", "shots": "Bilder: %1", "nothing": "Nichts gefunden."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body class="help-page">
+<a class="skip" href="#content">Zum Inhalt springen</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Inhalt der Hilfe" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureRama</b></a>
+  <nav class="site-nav" aria-label="Website"><a href="index.html">Start</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Preise</a><a href="help.html" aria-current="true">Hilfe</a></nav>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Hilfe durchsuchen …" aria-label="Hilfe durchsuchen …" data-index="../assets/search-de.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Hell oder dunkel" title="Hell oder dunkel"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../en/capture.html" hreflang="en" lang="en" data-lang="en" aria-label="English" title="English">EN</a>
+  <button class="icon-button account" type="button" popovertarget="account-menu" aria-label="Konto" title="Konto"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></button><nav class="account-menu" id="account-menu" aria-label="Konto" popover><a href="https://konto.korvira.app/?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><span>Anmelden oder Konto öffnen</span></a><a href="https://konto.korvira.app/macs?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="5" width="15" height="10.5" rx="1.5"/><path d="M2.5 18.5h19"/></svg><span>Macs</span></a><a href="https://konto.korvira.app/licences?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5V5A1.5 1.5 0 0 1 5 3.5h7.5L21 12l-8.5 8.5z"/><circle cx="8" cy="8" r="1.4"/></svg><span>Lizenzen und Rechnungen</span></a><a href="https://konto.korvira.app/team?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5"/><circle cx="17" cy="9.5" r="2.4"/><path d="M15.5 14.6c2.5-.3 4.4.9 5 3.9"/></svg><span>Team verwalten</span></a><a href="https://konto.korvira.app/support?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.7M12 17h.01"/></svg><span>Hilfe &amp; Support</span></a></nav>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Inhalt der Hilfe">
+    <div class="sidebar-site"><a href="index.html">Start</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Preise</a><a href="help.html" aria-current="true">Hilfe</a></div><h2>Start</h2><ul><li><a href="help.html">Übersicht</a></li><li><a href="getting-started.html">Erste Schritte</a></li><li><a href="windows.html">Windows-Vorschau</a></li><li><a href="workspace.html">Arbeitsbereich</a></li><li><a href="workflow.html">Aufnahmeablauf</a></li><li><a href="tours.html">Geführte Touren</a></li></ul><h2>Anleitungen</h2><ul><li><a href="first-series.html">Die erste Serie</a></li><li><a href="choose-area.html">Bereich wählen</a></li><li><a href="fixed-area.html">Fester Bereich</a></li><li><a href="switch-profiles.html">Zwischen Kunden wechseln</a></li><li><a href="mark-up.html">Markieren und schwärzen</a></li><li><a href="find-again.html">Screenshots wiederfinden</a></li><li><a href="own-ai-model.html">Eigenes KI-Modell anbinden</a></li><li><a href="record-video.html">Video aufnehmen</a></li><li><a href="trim-gif.html">Video kürzen und als GIF sichern</a></li><li><a href="mac-keys.html">Die Mac-Tasten verwenden</a></li></ul><h2>Funktionen</h2><ul><li><a href="capture.html" aria-current="page">Aufnehmen</a></li><li><a href="scrolling-capture.html">Scrollende Aufnahme</a></li><li><a href="pin-measure.html">Anheften und messen</a></li><li><a href="bar.html">Die Leiste</a></li><li><a href="profiles-series.html">Profile und Serien</a></li><li><a href="guide-export.html">Serie als Anleitung</a></li><li><a href="ai-metadata.html">KI und Metadaten</a></li><li><a href="speech.html">Untertitel und Sprachnotizen</a></li><li><a href="shortcuts-app.html">Kurzbefehle-App und Links</a></li><li><a href="settings.html">Einstellungen</a></li></ul><h2>Nachschlagen</h2><ul><li><a href="pro.html">Konto, Free, Basic und Pro</a></li><li><a href="shortcuts.html">Tastenkürzel</a></li><li><a href="faq.html">Häufige Fragen</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+<p class="page-platform">macOS 26 · <a href="windows.html">Windows-Hilfe</a></p>
+
+<span class="eyebrow">Funktion</span>
+<h1>Aufnehmen</h1>
+<p class="lead">Ein Klick auf die Leiste oder ein Tastenkürzel&nbsp;– egal in welchem Programm du gerade bist. Ein Klick auf die Leiste lässt den Fokus in deiner App, und das Bild ist gesichert und benannt, bevor du wieder hinschaust.</p>
+
+<p class="related-work">Für wiederkehrende Aufgaben findest du im <a href="workflow.html">Aufnahmeablauf</a> Dateinamen mit Ticketnummer, Wasserzeichen und feste Schwärzungen.</p>
+
+<h2 id="die-sechs-aufnahme-arten">Die sechs Aufnahme-Arten<a class="anchor" href="#die-sechs-aufnahme-arten" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>Knopf</th><th>Kürzel</th><th>Was aufgenommen wird</th></tr></thead>
+  <tbody>
+    <tr><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2" stroke-dasharray="3 2.4"/></svg> Bereich</td><td><span data-std><kbd>ctrl+shift+1</kbd></span><span data-mac><kbd>⇧⌘4</kbd></span></td><td>Ein Rahmen, den du mit der Maus aufziehst&nbsp;– mit Fadenkreuz und Pixelangaben. Siehe <a href="choose-area.html">Bereich wählen</a>. Rechtsklick: <a href="pin-measure.html#bereich-anheften">Bereich anheften</a> <span class="badge basic">Basic</span>.</td></tr>
+    <tr><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 8h6l-1 4h-4zM12 12v4"/></svg> Fester Bereich <span class="badge basic">Basic</span></td><td><span data-std><kbd>ctrl+shift+2</kbd></span><span data-mac><kbd>⇧⌘5</kbd></span></td><td>Immer derselbe Rahmen, sofort, ohne Fokuswechsel. Rechtsklick: neu aufziehen. Siehe <a href="fixed-area.html">Fester Bereich</a>.</td></tr>
+    <tr><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 9h18M6 7h.01M8.5 7h.01"/></svg> Fenster</td><td><kbd>ctrl+shift+3</kbd></td><td>Ein Fenster, das du anklickst&nbsp;– mit oder ohne Schatten. Eine Kamera zeigt, welches.</td></tr>
+    <tr><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 20h6M12 16v4"/></svg> Bildschirm</td><td><span data-std><kbd>ctrl+shift+4</kbd></span><span data-mac><kbd>⇧⌘3</kbd></span></td><td>Der Bildschirm unter der Maus&nbsp;– oder immer der Hauptbildschirm.</td></tr>
+    <tr><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4H5a1 1 0 0 0-1 1v2M17 4h2a1 1 0 0 1 1 1v2M7 20H5a1 1 0 0 1-1-1v-2M17 20h2a1 1 0 0 0 1-1v-2M8 9h8M8 12h8M8 15h5"/></svg> Text <span class="badge basic">Basic</span></td><td><kbd>ctrl+shift+6</kbd></td><td>Rahmen aufziehen: der erkannte Text kommt in die Zwischenablage. Es wird kein Bild gesichert.</td></tr>
+    <tr><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg> Video <span class="badge basic">Basic</span></td><td><kbd>ctrl+shift+5</kbd></td><td>Ganzer Bildschirm oder fester Bereich <span class="badge pro">Pro</span>; noch einmal drücken stoppt. Siehe <a href="record-video.html">Video aufnehmen</a>.</td></tr>
+  </tbody>
+</table></div>
+<p>Bereich, Fenster und Bildschirm hat jede Edition. Fester Bereich, Text und Video gehören zu <span class="badge basic">Basic</span>. In Free tragen sie in den Einstellungen die Marke „BASIC“; in den Tooltips der Leiste und in Menüs steht „(Basic)“ hinter ihrem Namen, und ein Klick erklärt einmal, wozu sie gehören. Siehe <a href="pro.html">Konto, Free, Basic und Pro</a>.</p>
+<p>Mit den <a href="mac-keys.html">Mac-Tasten</a> kommen zwei dazu: <kbd>⌃⇧⌘3</kbd> legt den Bildschirm, <kbd>⌃⇧⌘4</kbd> einen Bereich nur in die Zwischenablage, ohne Datei.</p>
+<p>Mit <span class="badge pro">Pro</span> kommt die <a href="scrolling-capture.html">scrollende Aufnahme</a> dazu: eine lange Seite oder Liste in einem Bild&nbsp;– aus dem Menüleisten-Symbol, mit einem Rechtsklick auf „Bereich“, unter <span class="path">Einstellungen › Aufnehmen</span> oder mit einem eigenen Kürzel.</p>
+<p>Abbrechen geht beim Bereich, Fenster und Text immer mit <kbd>Esc</kbd> oder einem Rechtsklick.</p>
+
+<h2 id="timer-und-optionen">Timer und Optionen<a class="anchor" href="#timer-und-optionen" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Diese Einstellungen gehören zum Profil: <span class="path">Einstellungen › Profile › ⓘ › Aufnahme</span>.</p>
+<figure><img src="../assets/img/de/profile-capture.png" alt="Die Seite eines Profils, Reiter „Aufnahme“: Timer, Bildschirm, Mauszeiger, Leiste, Fensterschatten, Zwischenablage" width="720" height="560" loading="lazy"></figure>
+<div class="table-wrap"><table>
+  <thead><tr><th>Einstellung</th><th>Standard</th><th>Was sie tut</th></tr></thead>
+  <tbody>
+    <tr><td>Timer</td><td>Aus</td><td>3, 5 oder 10 Sekunden. Das Statuslicht in der Leiste zählt herunter; ein Klick darauf bricht ab.</td></tr>
+    <tr><td>„Bildschirm“ nimmt</td><td>Den Bildschirm unter der Maus</td><td>Oder immer den Hauptbildschirm</td></tr>
+    <tr><td>Mauszeiger anzeigen</td><td>aus</td><td>Der Zeiger kommt mit aufs Bild</td></tr>
+    <tr><td>Leiste mit aufnehmen</td><td>aus</td><td>Die Leiste ist auf Bildern von Bereich, festem Bereich und Bildschirm&nbsp;– in Ruhe&nbsp;– und in Videos, wo sie zeigt, dass sie aufnimmt. <kbd>B</kbd> beim Aufziehen schaltet es für dieses Bild um.</td></tr>
+    <tr><td>Fensterschatten</td><td>an</td><td>Bei „Fenster“ mit dem weichen Schatten von macOS</td></tr>
+    <tr><td>Auch in die Zwischenablage kopieren</td><td>aus</td><td>Jedes Bild liegt zusätzlich zum Einfügen bereit</td></tr>
+    <tr><td>Nach jedem Bild das Markieren öffnen <span class="badge pro">Pro</span></td><td>aus</td><td>Für Anleitungen: direkt Pfeile und Schritte setzen</td></tr>
+    <tr><td>Persönliche Daten nach jedem Bild <span class="badge pro">Pro</span></td><td>Aus</td><td><b>Beim Markieren vorschlagen</b> oder <b>Ohne Nachfrage schwärzen</b>: E-Mail-Adressen, Telefonnummern, IBANs, Kartennummern, Links mit Tokens, Codes und PINs, Kunden- und Bestellnummern und Namen werden gefunden und geschwärzt. <b>Suchen nach</b> wählt die Arten. Siehe <a href="mark-up.html#persoenliche-daten-nach-jedem-bild">Persönliche Daten nach jedem Bild</a>.</td></tr>
+  </tbody>
+</table></div>
+<p>Der <b>Auslöser-Ton</b> gilt für alle Profile: unter <span class="path">Einstellungen › Allgemein › Ton</span> und im Symbol in der Menüleiste&nbsp;– schnell stummgeschaltet vor einem Meeting.</p>
+
+<h2 id="dateinamen-und-formate">Dateinamen und Formate<a class="anchor" href="#dateinamen-und-formate" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Unter <span class="path">Einstellungen › Profile › ⓘ › Dateinamen</span>: womit der Name <b>beginnt</b> (bei einem neuen Profil sein Name), was <b>danach</b> kommt und das <b>Format</b>. Ein Beispiel zeigt sofort, wie das nächste Bild heißt.</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Danach</th><th>Beispiel</th></tr></thead>
+  <tbody>
+    <tr><td>Datum und Uhrzeit (Standard)</td><td><code>Acme 2026-11-23 um 09.41.07.png</code></td></tr>
+    <tr><td>Fortlaufende Nummer</td><td><code>Acme 001.png</code>, <code>Acme 002.png</code> …</td></tr>
+  </tbody>
+</table></div>
+<p>Nummern kommen nie zurück: Liegt <code>Acme 007.png</code> im Papierkorb, heißt das nächste Bild trotzdem <code>Acme 008.png</code>. Dateien werden nie überschrieben. Mit der KI-Einordnung <span class="badge pro">Pro</span> kann ein kurzer Titel angehängt werden, z. B. <code>Acme 014 – Anmeldefehler in Safari.png</code>&nbsp;– siehe <a href="ai-metadata.html">KI und Metadaten</a>.</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Format</th><th>Gut für</th></tr></thead>
+  <tbody>
+    <tr><td>PNG (Standard)</td><td>Pixelgenau, am besten für Bildschirme und Text</td></tr>
+    <tr><td>JPEG</td><td>Kleine Dateien; Text bekommt leicht unscharfe Kanten</td></tr>
+    <tr><td>HEIC <span class="badge basic">Basic</span></td><td>Sehr kleine Dateien in hoher Qualität</td></tr>
+    <tr><td>TIFF <span class="badge basic">Basic</span></td><td>Pixelgenau, große Dateien</td></tr>
+    <tr><td>PDF <span class="badge basic">Basic</span></td><td>Eine Seite pro Bild, leicht zu drucken oder zu verschicken</td></tr>
+  </tbody>
+</table></div>
+<p>Bilder werden in voller Retina-Auflösung gesichert. Ist für ein Profil HEIC, TIFF oder PDF eingestellt und deine Edition enthält das Format nicht, sichert CaptureRama als PNG; die Einstellung bleibt gespeichert.</p>
+
+<div class="callout"><div><p><b>Siehe auch:</b> <a href="pin-measure.html#lupe">Farbpipette</a> und <a href="pin-measure.html#messen">Messen</a> <span class="badge basic">Basic</span> sowie <a href="pin-measure.html">Bild anheften</a> <span class="badge basic">Basic</span>. Kurz vorgestellt unter <a href="index.html#mehr-funktionen">Was CaptureRama noch kann</a>.</p></div></div>
+
+<h2 id="nach-jeder-aufnahme">Nach jeder Aufnahme<a class="anchor" href="#nach-jeder-aufnahme" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>Aufnahme-Effekt:</b> das Bild blitzt auf und fliegt in den Zähler.</li>
+  <li><b>Vorschaubild in der Ecke:</b> zum Ziehen in Mail, Slack oder den Finder, mit Knöpfen zum Markieren, Zeigen, Kopieren und Wegwerfen und „…“ für mehr: eine <a href="speech.html#sprachnotizen">Sprachnotiz</a> <span class="badge pro">Pro</span>, Aufhübschen <span class="badge basic">Basic</span> und Auf dem Bildschirm anheften <span class="badge basic">Basic</span>, das das Bild über allen Fenstern hält (siehe <a href="pin-measure.html">Anheften und messen</a>). Nach einem Video kürzt die Schere es oder sichert es als GIF <span class="badge basic">Basic</span> (siehe <a href="trim-gif.html">Video kürzen und als GIF sichern</a>), und die Sprechblase macht <a href="speech.html#untertitel">Untertitel und Transkript</a> <span class="badge pro">Pro</span>. Es verschwindet nach 6 Sekunden.</li>
+  <li><b>Der Zähler</b> zählt hoch, und der Rand der Leiste blinkt kurz grün.</li>
+</ul>
+<p>Das Vorschaubild schaltest du unter <span class="path">Einstellungen › Aufnehmen › Nach jeder Aufnahme</span> aus, den Aufnahme-Effekt unter <span class="path">Einstellungen › Aussehen › Nach jeder Aufnahme</span>.</p>
+<div class="tour" data-title="Tour: Das Vorschaubild">
+  <div class="tour-stage"><img src="../assets/img/de/thumbnail.png" alt="Das Vorschaubild nach einer Aufnahme, mit Knöpfen oben" width="252" height="170"></div>
+  <ol class="tour-steps">
+    <li data-px="12,12,228,146"><b>Ziehen</b>&nbsp;– Nach jeder Aufnahme erscheint das Bild in der Ecke. Zieh es direkt in Mail, Slack, ein Dokument oder den Finder. Ein Klick öffnet es. Nach 6 Sekunden verschwindet es von selbst.</li>
+    <li data-px="19,19,30,30"><b>Schließen</b>&nbsp;– Blendet das Vorschaubild sofort aus. Das Bild bleibt natürlich gesichert.</li>
+    <li data-px="83,19,30,30"><b>Markieren</b>&nbsp;– Öffnet das Bild zum Markieren und Schwärzen.</li>
+    <li data-px="113,19,30,30"><b>Mehr</b>&nbsp;– Der Knopf „…“ zwischen „Markieren“ und „Im Finder zeigen“ öffnet ein Menü: <b>Sprachnotiz aufnehmen …</b> <span class="badge pro">Pro</span> (oder die vorhandene abspielen, ersetzen oder entfernen&nbsp;– siehe <a href="speech.html#sprachnotizen">Untertitel und Sprachnotizen</a>), <b>Aufhübschen …</b> <span class="badge basic">Basic</span> und <b>Auf dem Bildschirm anheften</b> <span class="badge basic">Basic</span>&nbsp;– das Bild schwebt über allen Fenstern, genau dort, wo du es aufgenommen hast (<a href="pin-measure.html">Anheften und messen</a>). Nach einem Video stehen an Stelle von „Markieren“ und „…“ zwei andere Knöpfe: die Schere für <b>Kürzen oder als GIF sichern</b> <span class="badge basic">Basic</span> (<a href="trim-gif.html">Video kürzen und als GIF sichern</a>) und die Sprechblase für <b>Untertitel und Transkript erstellen</b> <span class="badge pro">Pro</span> (<a href="speech.html#untertitel">Untertitel und Sprachnotizen</a>).</li>
+    <li data-px="143,19,30,30"><b>Im Finder zeigen</b>&nbsp;– Zeigt die Datei in ihrem Ordner.</li>
+    <li data-px="173,19,30,30"><b>Kopieren</b>&nbsp;– Legt das Bild in die Zwischenablage.</li>
+    <li data-px="203,19,30,30"><b>In den Papierkorb</b>&nbsp;– Für den Fehlschuss: Bild weg, sein Eintrag in der Metadaten-Datei auch. Die Nummer wird trotzdem nicht noch einmal vergeben.</li>
+  </ol>
+</div>
+
+
+<h2 id="der-zaehler">Der Zähler<a class="anchor" href="#der-zaehler" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Die Zahl in der Leiste zeigt die Bilder und Videos im Ordner, in den das nächste Bild geht: die laufende Serie, sonst der Ordner des Profils. Sie gilt pro Ordner&nbsp;– nach einem Neustart und beim Zurückkehren in eine Serie steht dieselbe Zahl da; eine neue Serie beginnt bei 0.</p>
+<ul>
+  <li><b>Klick:</b> öffnet den Ordner im Finder.</li>
+  <li><b>Rechtsklick:</b> die letzte Aufnahme&nbsp;– öffnen, im Finder zeigen, kopieren, markieren, eine <a href="speech.html#sprachnotizen">Sprachnotiz</a> aufnehmen <span class="badge pro">Pro</span>, aufhübschen <span class="badge basic">Basic</span>, persönliche Daten finden <span class="badge pro">Pro</span>, auf dem Bildschirm anheften <span class="badge basic">Basic</span> oder in den Papierkorb legen. Ist sie ein Video, stehen dort statt der Bild-Einträge <b>Kürzen oder als GIF sichern …</b> <span class="badge basic">Basic</span> und <a href="speech.html#aeltere-videos">Untertitel und Transkript</a> <span class="badge pro">Pro</span>.</li>
+</ul>
+
+<h2 id="wohin-die-bilder-gehen">Wohin die Bilder gehen<a class="anchor" href="#wohin-die-bilder-gehen" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>In den Ordner des aktiven Profils&nbsp;– oder in den Ordner der laufenden Serie. Ohne eigene Profile ist das „Standard“ mit dem Ordner <code>Bilder/CaptureRama</code>. Siehe <a href="profiles-series.html">Profile und Serien</a>.</p>
+<div class="callout"><div><p><b>Nichts geht verloren.</b> Ist ein Ordner gerade nicht nutzbar&nbsp;– ein Laufwerk nicht angeschlossen, ein Cloud-Ordner offline, keine Berechtigung&nbsp;–, landet das Bild in <span class="path">Bilder › CaptureRama › Nicht abgelegt</span>. Eine rote Meldung sagt, warum und wo.</p></div></div>
+
+<h2 id="letzte-aufnahmen">Letzte Aufnahmen<a class="anchor" href="#letzte-aufnahmen" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Unter <span class="path">Einstellungen › Aufnehmen › Letzte Aufnahmen</span> stehen die neuesten Bilder mit Vorschau, von dort aus lassen sie sich auch markieren. Auf derselben Seite kannst du auch direkt aufnehmen (<b>Jetzt aufnehmen</b>), den Ordner ändern und eine Serie starten.</p>
+<figure><img src="../assets/img/de/settings-capture.png" alt="Einstellungen › Aufnehmen: Jetzt aufnehmen mit den sieben Aufnahme-Arten, darunter die scrollende Aufnahme, und Ordner mit Profil und Zielordner" width="720" height="560" loading="lazy"></figure>
+
+    </article>
+    <nav class="pager" aria-label="Weitere Seiten"><a class="prev" href="mac-keys.html"><small>Zurück</small><b>Die Mac-Tasten verwenden</b></a><a class="next" href="scrolling-capture.html"><small>Weiter</small><b>Scrollende Aufnahme</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="Auf dieser Seite"><h2>Auf dieser Seite</h2><ul><li><a href="#die-sechs-aufnahme-arten">Die sechs Aufnahme-Arten</a></li><li><a href="#timer-und-optionen">Timer und Optionen</a></li><li><a href="#dateinamen-und-formate">Dateinamen und Formate</a></li><li><a href="#nach-jeder-aufnahme">Nach jeder Aufnahme</a></li><li><a href="#der-zaehler">Der Zähler</a></li><li><a href="#wohin-die-bilder-gehen">Wohin die Bilder gehen</a></li><li><a href="#letzte-aufnahmen">Letzte Aufnahmen</a></li></ul></aside>
+</div>
+<footer class="site"><nav class="foot-nav" aria-label="Website"><a href="index.html">Start</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Preise</a><a href="help.html">Hilfe</a><a href="tours.html">Touren</a><a href="https://konto.korvira.app/?lang=de">Konto</a><a href="https://konto.korvira.app/support?lang=de">Support</a><a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Versionshinweise</a><a href="terms.html">AGB</a><a href="terms.html#erstattung">Erstattung</a><a href="legal.html">Impressum</a><a href="privacy.html">Datenschutz</a></nav><p>CaptureRama für macOS 26 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest">Für Mac laden</a> · <a href="windows.html">Windows-Vorschau</a></p><p>Diese Seiten laden nichts von anderen Servern: keine Cookies, kein Tracking.</p></footer>
+</body>
+</html>
