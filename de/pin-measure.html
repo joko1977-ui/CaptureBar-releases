@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anheften und messen – CaptureRama-Hilfe</title>
+<meta name="description" content="Ein Bild über allen Fenstern anheften – aus dem Vorschaubild, dem Zähler, der Suche, dem Fenster „Markieren“, der Zwischenablage oder direkt aus einem Bereich – und es verschieben, zoomen, durchscheinen lassen, kopieren und schließen. Farben mit der Lupe beim Wählen eines Bereichs aufnehmen und den Bildschirm in Pixeln und Punkten messen.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://capturerama.korvira.app/de/pin-measure.html">
+<link rel="alternate" hreflang="de" href="https://capturerama.korvira.app/de/pin-measure.html">
+<link rel="alternate" hreflang="en" href="https://capturerama.korvira.app/en/pin-measure.html">
+<link rel="alternate" hreflang="x-default" href="https://capturerama.korvira.app/en/pin-measure.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CaptureRama">
+<meta property="og:title" content="Anheften und messen – CaptureRama-Hilfe">
+<meta property="og:description" content="Ein Bild über allen Fenstern anheften – aus dem Vorschaubild, dem Zähler, der Suche, dem Fenster „Markieren“, der Zwischenablage oder direkt aus einem Bereich – und es verschieben, zoomen, durchscheinen lassen, kopieren und schließen. Farben mit der Lupe beim Wählen eines Bereichs aufnehmen und den Bildschirm in Pixeln und Punkten messen.">
+<meta property="og:url" content="https://capturerama.korvira.app/de/pin-measure.html">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://capturerama.korvira.app/assets/og-de.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CaptureRama: die schmale Leiste für Bildschirmfotos auf dem Mac, daneben ein Vorschaubild">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Zurück", "next": "Weiter", "again": "Von vorn", "allSteps": "Alle Schritte", "hideSteps": "Liste ausblenden", "progress": "%1 von %2 erledigt", "cancelled": "Abgebrochen – nichts aufgenommen.", "captured": "Aufgenommen: %1 × %2 Pixel", "shots": "Bilder: %1", "nothing": "Nichts gefunden."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body class="help-page">
+<a class="skip" href="#content">Zum Inhalt springen</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Inhalt der Hilfe" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureRama</b></a>
+  <nav class="site-nav" aria-label="Website"><a href="index.html">Start</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Preise</a><a href="help.html" aria-current="true">Hilfe</a></nav>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Hilfe durchsuchen …" aria-label="Hilfe durchsuchen …" data-index="../assets/search-de.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Hell oder dunkel" title="Hell oder dunkel"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../en/pin-measure.html" hreflang="en" lang="en" data-lang="en" aria-label="English" title="English">EN</a>
+  <button class="icon-button account" type="button" popovertarget="account-menu" aria-label="Konto" title="Konto"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></button><nav class="account-menu" id="account-menu" aria-label="Konto" popover><a href="https://konto.korvira.app/?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><span>Anmelden oder Konto öffnen</span></a><a href="https://konto.korvira.app/macs?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="5" width="15" height="10.5" rx="1.5"/><path d="M2.5 18.5h19"/></svg><span>Macs</span></a><a href="https://konto.korvira.app/licences?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5V5A1.5 1.5 0 0 1 5 3.5h7.5L21 12l-8.5 8.5z"/><circle cx="8" cy="8" r="1.4"/></svg><span>Lizenzen und Rechnungen</span></a><a href="https://konto.korvira.app/team?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5"/><circle cx="17" cy="9.5" r="2.4"/><path d="M15.5 14.6c2.5-.3 4.4.9 5 3.9"/></svg><span>Team verwalten</span></a><a href="https://konto.korvira.app/support?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.7M12 17h.01"/></svg><span>Hilfe &amp; Support</span></a></nav>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Inhalt der Hilfe">
+    <div class="sidebar-site"><a href="index.html">Start</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Preise</a><a href="help.html" aria-current="true">Hilfe</a></div><h2>Start</h2><ul><li><a href="help.html">Übersicht</a></li><li><a href="getting-started.html">Erste Schritte</a></li><li><a href="windows.html">Windows-Vorschau</a></li><li><a href="workspace.html">Arbeitsbereich</a></li><li><a href="workflow.html">Aufnahmeablauf</a></li><li><a href="tours.html">Geführte Touren</a></li></ul><h2>Anleitungen</h2><ul><li><a href="first-series.html">Die erste Serie</a></li><li><a href="choose-area.html">Bereich wählen</a></li><li><a href="fixed-area.html">Fester Bereich</a></li><li><a href="switch-profiles.html">Zwischen Kunden wechseln</a></li><li><a href="mark-up.html">Markieren und schwärzen</a></li><li><a href="find-again.html">Screenshots wiederfinden</a></li><li><a href="own-ai-model.html">Eigenes KI-Modell anbinden</a></li><li><a href="record-video.html">Video aufnehmen</a></li><li><a href="trim-gif.html">Video kürzen und als GIF sichern</a></li><li><a href="mac-keys.html">Die Mac-Tasten verwenden</a></li></ul><h2>Funktionen</h2><ul><li><a href="capture.html">Aufnehmen</a></li><li><a href="scrolling-capture.html">Scrollende Aufnahme</a></li><li><a href="pin-measure.html" aria-current="page">Anheften und messen</a></li><li><a href="bar.html">Die Leiste</a></li><li><a href="profiles-series.html">Profile und Serien</a></li><li><a href="guide-export.html">Serie als Anleitung</a></li><li><a href="ai-metadata.html">KI und Metadaten</a></li><li><a href="speech.html">Untertitel und Sprachnotizen</a></li><li><a href="shortcuts-app.html">Kurzbefehle-App und Links</a></li><li><a href="settings.html">Einstellungen</a></li></ul><h2>Nachschlagen</h2><ul><li><a href="pro.html">Konto, Free, Basic und Pro</a></li><li><a href="shortcuts.html">Tastenkürzel</a></li><li><a href="faq.html">Häufige Fragen</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+<p class="page-platform">macOS 26 · <a href="windows.html">Windows-Hilfe</a></p>
+
+<span class="eyebrow">Funktion</span>
+<h1>Anheften und messen</h1>
+<p class="lead">Ein angeheftetes Bild schwebt über allen Fenstern: als Vorlage beim Arbeiten, der alte Stand neben dem neuen oder Werte, die du in ein Formular abtippst. Es holt CaptureRama nie nach vorn&nbsp;– das Programm, in dem du arbeitest, bleibt aktiv.</p>
+<p>Beim Wählen eines Bereichs zeigt eine Lupe die Farbe unter dem Zeiger, und das Messwerkzeug misst alles auf dem Bildschirm in Pixeln und Punkten. Beide nehmen nichts auf.</p>
+
+<h2 id="anheften">Ein Bild anheften <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3.5h6l-1 5.5 3 3V13H7v-1l3-3z"/><path d="M12 13v7.5"/></svg> <span class="badge basic">Basic</span><a class="anchor" href="#anheften" aria-hidden="true" tabindex="-1">#</a></h2>
+<figure><img src="../assets/img/de/pin.png" alt="Ein angeheftetes Bild der Anmeldekarte von Acme über einer anderen Seite, mit dem Knopf × zum Schließen oben links und dem Zoom „100 %“ oben rechts" width="752" height="482" loading="lazy"></figure>
+<p>Angeheftet ist nur das Bild, ohne Fensterrahmen, mit weichem Schatten. Du verschiebst es, zoomst es, lässt es durchscheinen und schließt es mit einer Taste. Dabei wird nichts gesichert: Ein angeheftetes Bild ist nur auf dem Bildschirm, die Datei bleibt, wie sie ist.</p>
+<p>Anheften gehört zu <span class="badge basic">Basic</span>. In Free steht hinter seinen Einträgen „(Basic)“, und ein Klick erklärt einmal, wozu es gehört&nbsp;– siehe <a href="pro.html">Konto, Free, Basic und Pro</a>.</p>
+
+<h2 id="wege-zum-anheften">Wege zum Anheften<a class="anchor" href="#wege-zum-anheften" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>Vorschaubild in der Ecke:</b> <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg> zwischen „Markieren“ und „Im Finder zeigen“ › <b>Auf dem Bildschirm anheften</b>. Das Bild erscheint genau dort, wo du es aufgenommen hast, und das Vorschaubild schließt sich.</li>
+  <li><b>Der Zähler:</b> Rechtsklick › <b>Auf dem Bildschirm anheften</b> heftet das letzte Bild an.</li>
+  <li><b>Letzte Aufnahmen</b> (<span class="path">Einstellungen › Aufnehmen</span>) und das <b>Suchfenster</b>: Rechtsklick auf ein Bild › <b>Auf dem Bildschirm anheften</b>.</li>
+  <li><b>Fenster „Markieren“:</b> der Knopf mit der Nadel neben „Kopieren“ heftet das Bild so an, wie du es siehst, mit deinen Markierungen&nbsp;– gesichert oder nicht.</li>
+  <li><b>Bereich anheften:</b> im Symbol in der Menüleiste, per Rechtsklick auf den Knopf „Bereich“ der Leiste, unter <span class="path">Einstellungen › Aufnehmen › Anheften und messen</span> oder mit einem Tastenkürzel, das du selbst unter <span class="path">Einstellungen › Tastenkürzel</span> festlegst (Standard:&nbsp;–). Mehr <a href="#bereich-anheften">weiter unten</a>.</li>
+  <li><b>Die Zwischenablage:</b> Symbol in der Menüleiste › <b>Angeheftete Bilder</b> › <b>Bild aus der Zwischenablage anheften</b>&nbsp;– etwa ein Bild, das du im Browser oder in Vorschau kopiert hast.</li>
+</ul>
+<p>Videos lassen sich nicht anheften. Bilder aus einer Datei oder der Zwischenablage erscheinen in der Mitte des Bildschirms mit dem Zeiger, Bilder aus dem Fenster „Markieren“ in der Mitte des Bildschirms, auf dem dieses Fenster liegt&nbsp;– so klein, dass sie passen; jedes weitere etwas tiefer und weiter rechts.</p>
+
+<h2 id="bereich-anheften">Bereich anheften<a class="anchor" href="#bereich-anheften" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Du ziehst einen Rahmen wie für ein Bild von einem Bereich&nbsp;– mit Fadenkreuz, <kbd>Shift</kbd>, <kbd>Option</kbd> und <kbd>Leertaste</kbd> wie unter <a href="choose-area.html">Bereich wählen</a>; <kbd>Esc</kbd> oder ein Rechtsklick bricht ab. Das angeheftete Bild liegt dann genau über dem Bereich, in 100 %, und sein Rand leuchtet kurz auf. Ziehst du es zur Seite, ist das Original daneben wieder zu sehen.</p>
+<ul>
+  <li><b>Es wird nichts gesichert</b>, und der Zähler bleibt, wie er ist.</li>
+  <li>Doch behalten: Rechtsklick auf das Bild › <b>Im Ordner sichern</b>. Es wird gesichert wie jede Aufnahme&nbsp;– in den Ordner des aktiven Profils oder der laufenden Serie, mit dessen Namen und Format&nbsp;–, und danach hat das Menü auch „Im Finder zeigen“ und „Markieren …“.</li>
+</ul>
+
+<h2 id="mit-einem-bild-arbeiten">Mit einem angehefteten Bild arbeiten<a class="anchor" href="#mit-einem-bild-arbeiten" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Ist der Zeiger über dem Bild, erscheinen oben links ein Knopf × zum Schließen und oben rechts der Zoom (und die Deckkraft, wenn sie unter 100 % liegt). Tasten wirken nach einem Klick auf das Bild.</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Das tust du</th><th>Wirkung</th></tr></thead>
+  <tbody>
+    <tr><td>Das Bild ziehen</td><td>Verschiebt es</td></tr>
+    <tr><td>Eine Ecke ziehen</td><td>Macht es größer oder kleiner; die gegenüberliegende Ecke bleibt stehen, die Proportionen bleiben</td></tr>
+    <tr><td>Scrollen oder mit zwei Fingern auf- und zuziehen</td><td>Zoomt um den Zeiger&nbsp;– bis 800 %, bis hinunter auf 40 pt an der kürzeren Seite</td></tr>
+    <tr><td><kbd>⌘+</kbd> / <kbd>⌘−</kbd> / <kbd>⌘0</kbd></td><td>Vergrößern / verkleinern / Originalgröße</td></tr>
+    <tr><td>Doppelklick oder mit zwei Fingern doppelt tippen</td><td>Originalgröße (100 %)&nbsp;– und zurück zum Zoom davor</td></tr>
+    <tr><td><kbd>1</kbd> … <kbd>9</kbd>, <kbd>0</kbd></td><td>Deckkraft 10 % … 90 %; <kbd>0</kbd> ist 100 %</td></tr>
+    <tr><td><kbd>Option</kbd> + Scrollen</td><td>Deckkraft in Schritten von 5 %</td></tr>
+    <tr><td>Pfeiltasten</td><td>Verschieben um 1 Punkt, mit <kbd>Shift</kbd> um 10</td></tr>
+    <tr><td><kbd>⌘C</kbd></td><td>Kopiert das Bild mit allen Pixeln&nbsp;– egal, wie es gezoomt ist</td></tr>
+    <tr><td><kbd>Esc</kbd>, <kbd>⌘W</kbd> oder ×</td><td>Schließt es</td></tr>
+    <tr><td>Rechtsklick</td><td>Das Menü unten</td></tr>
+  </tbody>
+</table></div>
+<p>Das Menü eines angehefteten Bilds: <b>In die Zwischenablage kopieren</b>; <b>Im Finder zeigen</b> und <b>Markieren …</b> bei einem Bild aus einer Datei, <b>Im Ordner sichern</b> bei einem ohne; <b>Deckkraft</b> (100 % bis 20 %); <b>Klicks gehen hindurch</b>; <b>Originalgröße</b>; <b>Schließen</b> und, bei mehreren Bildern, <b>Alle schließen</b>.</p>
+<div class="callout"><div><p><b>Klicks gehen hindurch:</b> Das Bild fängt die Maus nicht mehr ab&nbsp;– Klicks und Scrollen erreichen das Fenster darunter. Mit geringerer Deckkraft wird es so zur Vorlage, die über deiner Arbeit liegt. Ein dünner gestrichelter Rand zeigt, dass ein Bild so eingestellt ist. Wieder anklickbar: Symbol in der Menüleiste › <b>Angeheftete Bilder</b> › <b>Alle wieder anklickbar machen</b>.</p></div></div>
+<p>Eines zu viel geschlossen? Symbol in der Menüleiste › <b>Angeheftete Bilder</b> › <b>Zuletzt geschlossenes Bild wieder anheften</b> holt es zurück, an dieselbe Stelle, in derselben Größe und Deckkraft.</p>
+<p>Markierst du die Datei eines angehefteten Bilds und sicherst, zeigt es das neue Bild. Landet die Datei im Papierkorb, bleibt das Bild, und in seinem Menü erscheint „Im Ordner sichern“.</p>
+
+<h2 id="mehrere-bilder">Mehrere Bilder, ausblenden, alle schließen<a class="anchor" href="#mehrere-bilder" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Das Symbol in der Menüleiste hat das Untermenü <b>Angeheftete Bilder</b>, mit der Zahl der offenen Bilder:</p>
+<ul>
+  <li><b>Bild aus der Zwischenablage anheften</b></li>
+  <li><b>Zuletzt geschlossenes Bild wieder anheften</b></li>
+  <li><b>Angeheftete Bilder ausblenden</b> und <b>Angeheftete Bilder einblenden</b>&nbsp;– alle auf einmal; ein neu angeheftetes Bild blendet sie ebenfalls wieder ein</li>
+  <li><b>Alle wieder anklickbar machen</b>&nbsp;– nur, wenn ein Bild Klicks hindurchlässt</li>
+  <li><b>Alle schließen</b></li>
+</ul>
+<p>Höchstens 20 Bilder können gleichzeitig angeheftet sein. Beim Beenden von CaptureRama bleiben sie nicht erhalten; ein Bild aus „Bereich anheften“, das du behalten willst, kommt mit <b>Im Ordner sichern</b> in den Ordner.</p>
+
+<h2 id="in-aufnahmen">Angeheftete Bilder in deinen Bildschirmfotos<a class="anchor" href="#in-aufnahmen" aria-hidden="true" tabindex="-1">#</a></h2>
+<figure><img src="../assets/img/de/settings-capture-pin-measure.png" alt="Einstellungen › Aufnehmen › Anheften und messen: die Knöpfe „Bereich anheften …“ und „Messen …“ und die Schalter für angeheftete Bilder in Aufnahmen und die Lupe mit Farbwert" width="496" height="270" loading="lazy"></figure>
+<p>Unter <span class="path">Einstellungen › Aufnehmen › Anheften und messen</span>: <b>Angeheftete Bilder sind in Aufnahmen zu sehen</b>&nbsp;– anfangs an. Dann ist ein angeheftetes Bild auf deinen Bildern von einem Bereich, dem festen Bereich und dem Bildschirm zu sehen und im Text, den „Text“ liest, wie jedes andere Fenster auf dem Bildschirm&nbsp;– genau so, wie du es siehst. Ausgeschaltet zeigen die Bilder, was hinter den angehefteten Bildern liegt.</p>
+<ul>
+  <li>Der Knopf zum Schließen, der Zoom und der gestrichelte Rand landen nie im Bild.</li>
+  <li>„Fenster“ nimmt nur das Fenster auf, das du anklickst, nie ein Bild darüber.</li>
+  <li>Videos zeigen keine angehefteten Bilder.</li>
+</ul>
+
+<h2 id="lupe">Die Lupe beim Wählen eines Bereichs <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.5 4.5a2.1 2.1 0 0 1 3 0l1 1a2.1 2.1 0 0 1 0 3L17 11l-4-4z"/><path d="M14 8 5.5 16.5 5 19l2.5-.5L16 10"/></svg> <span class="badge basic">Basic</span><a class="anchor" href="#lupe" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Während du einen Bereich wählst&nbsp;– für ein Bild, für „Text“, „Bereich nur in die Zwischenablage“ und „Bereich anheften“ und beim Zeichnen des festen Bereichs&nbsp;–, steht neben dem Fadenkreuz eine Lupe statt der Zahlen. Sie zeigt die 15 × 15 Pixel um den Zeiger stark vergrößert, das Pixel unter dem Zeiger umrandet. Darunter: die Position in Pixeln (beim Ziehen die Größe), ein Farbfeld mit dem Hex-Wert der Farbe und ihre Rot-, Grün- und Blauwerte.</p>
+<figure><img src="../assets/img/de/choose-area-loupe.png" alt="Einen Bereich wählen mit der Lupe: neben dem Fadenkreuz die vergrößerten Pixel, darunter Position, Hex-Wert und RGB-Werte der Farbe" width="752" height="482" loading="lazy"></figure>
+<div class="table-wrap"><table>
+  <thead><tr><th>Taste</th><th>Wirkung</th></tr></thead>
+  <tbody>
+    <tr><td><kbd>C</kbd></td><td>Kopiert die Farbe unter dem Zeiger als Hex-Wert, etwa <code>#1A2B3C</code></td></tr>
+    <tr><td><kbd>Shift</kbd> + <kbd>C</kbd></td><td>Kopiert sie für CSS: <code>rgb(26, 43, 60)</code></td></tr>
+  </tbody>
+</table></div>
+<p>In der Lupe steht kurz „Kopiert“, und das Wählen geht weiter&nbsp;– zieh den Bereich auf, oder drück <kbd>Esc</kbd>, wenn du nur die Farbe wolltest. <kbd>C</kbd> ist die Taste mit dem C, bei jeder Tastaturbelegung.</p>
+<ul>
+  <li><b>Die Werte sind sRGB</b>, wie Webseiten und die meisten Design-Programme sie erwarten&nbsp;– auch auf einem Bildschirm, der mehr Farben als sRGB zeigt.</li>
+  <li><b>Sie zeigt den Bildschirm, wie er war</b>, als das Fadenkreuz erschien: Ein Video, das dahinter läuft, behält die Farben dieses Moments.</li>
+  <li>Wie ein Bild zeigt sie die anderen Programme und deine angehefteten Bilder, aber nicht die Leiste, das Vorschaubild und die Fenster von CaptureRama: Sie zeigt, was dahinter liegt.</li>
+  <li>Bei <b>Bereich nur in die Zwischenablage</b> und <b>Text</b> kommt das Bild oder der daraus gelesene Text in die Zwischenablage, sobald der Bereich gewählt ist&nbsp;– es ersetzt eine kopierte Farbe.</li>
+  <li>Die Farben brauchen die Berechtigung <b>Bildschirmaufnahme</b>. Ohne sie zeigt die Lupe nur die Position und einen Hinweis.</li>
+  <li>Lieber die kleinen Zahlen? Schalte <b>Lupe mit Farbwert beim Wählen eines Bereichs</b> unter <span class="path">Einstellungen › Aufnehmen › Anheften und messen</span> aus.</li>
+</ul>
+
+<h2 id="messen">Messen <span class="badge basic">Basic</span><a class="anchor" href="#messen" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Das Messwerkzeug misst alles auf dem Bildschirm&nbsp;– einen Knopf, einen Abstand, eine Spalte&nbsp;– und nimmt nichts auf: keine Datei, kein Zähler. Du startest es</p>
+<ul>
+  <li>im Symbol in der Menüleiste: <b>Messen und Farben aufnehmen</b>,</li>
+  <li>per Rechtsklick auf den Knopf „Bereich“ der Leiste: <b>Messen …</b>,</li>
+  <li>unter <span class="path">Einstellungen › Aufnehmen › Anheften und messen</span>: <b>Messen …</b>,</li>
+  <li>oder mit einem Tastenkürzel, das du selbst unter <span class="path">Einstellungen › Tastenkürzel</span> festlegst (Standard:&nbsp;–)&nbsp;– dasselbe Kürzel beendet es wieder.</li>
+</ul>
+<p>Der Bildschirm wird leicht abgedunkelt, und das Fadenkreuz mit der Lupe folgt dem Zeiger. Zieh über das, was du messen willst: Ein Rahmen zeigt Breite und Höhe in Pixeln und Punkten und die Länge seiner Diagonale. Mit <kbd>Shift</kbd> wird daraus eine gerade Linie, waagerecht oder senkrecht&nbsp;– je nachdem, was länger ist. Gemessen wird wie mit einem Lineal, zwischen den Kanten der Pixel.</p>
+<figure><img src="../assets/img/de/measure.png" alt="Das Messwerkzeug über dem Kasten mit der Fehlermeldung: 460 × 80 px, 230 × 40 pt und die Diagonale mit 466,9 px, die Lupe an der Ecke unten rechts" width="752" height="482" loading="lazy"></figure>
+<div class="table-wrap"><table>
+  <thead><tr><th>Das tust du</th><th>Wirkung</th></tr></thead>
+  <tbody>
+    <tr><td>Ziehen</td><td>Misst; neues Ziehen ersetzt die Messung, ein Klick ohne Ziehen löscht sie</td></tr>
+    <tr><td><kbd>Shift</kbd> beim Ziehen</td><td>Eine gerade Linie statt eines Rahmens</td></tr>
+    <tr><td>Pfeiltasten</td><td>Verschieben das Ende um 1 Pixel, mit <kbd>Shift</kbd> um 10</td></tr>
+    <tr><td><kbd>⌘C</kbd></td><td>Kopiert die Größe in Pixeln, etwa <code>320 × 180</code> (eine Linie: <code>320</code>)</td></tr>
+    <tr><td><kbd>Shift</kbd> + <kbd>⌘C</kbd></td><td>Kopiert die Größe in Punkten, etwa <code>160 × 90</code></td></tr>
+    <tr><td><kbd>C</kbd> / <kbd>Shift</kbd> + <kbd>C</kbd></td><td>Kopiert die Farbe unter dem Zeiger, wie beim Wählen eines Bereichs</td></tr>
+    <tr><td><kbd>Return</kbd></td><td>Kopiert die Größe in Pixeln und beendet</td></tr>
+    <tr><td><kbd>Esc</kbd> oder ein Rechtsklick</td><td>Beendet</td></tr>
+  </tbody>
+</table></div>
+<p><b>Pixel und Punkte:</b> Auf einem Retina-Bildschirm ist ein Punkt zwei Pixel (oder mehr). Pixel hat ein Bildschirmfoto des Bereichs; mit Punkten rechnen Layouts und Programme. Auf einem Bildschirm ohne Retina ist beides gleich, und die Anzeige nennt nur Pixel.</p>
+<p>Bei mehreren Bildschirmen hat jeder seine eigene Messung; ein Ziehen bleibt auf dem Bildschirm, auf dem es begann. Startest du ein Bild, ein Video oder „Bereich anheften“, endet das Messen zuerst.</p>
+
+<h2 id="gut-zu-wissen">Gut zu wissen<a class="anchor" href="#gut-zu-wissen" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li>Angeheftete Bilder bleiben auf dem Bildschirm, wenn du in einen anderen Space wechselst, und schweben auch über Programmen im Vollbild.</li>
+  <li>In 100 % ist ein Bild so groß, wie es auf dem Bildschirm war, auf dem es aufgenommen wurde&nbsp;– auf einem Retina-Bildschirm wie auf jedem anderen.</li>
+  <li>Sehr große Bilder, etwa ein hoch aufgelöstes Foto aus der Zwischenablage, werden verkleinert angezeigt; Kopieren und „Im Ordner sichern“ nehmen alle Pixel. Bilder über 200 Megapixel lassen sich nicht anheften.</li>
+  <li>Ein Klick auf ein angeheftetes Bild holt CaptureRama nicht nach vorn: Dein Programm bleibt aktiv. Tasten gehen dann an das Bild, bis du wieder in dein Programm klickst.</li>
+  <li>Messen geht auch ohne die Berechtigung „Bildschirmaufnahme“; nur die Farben brauchen sie. Beim Messen fragt CaptureRama nie danach.</li>
+  <li>Eine Farbe weicht von der in deinem Design-Programm ab? Siehe <a href="faq.html#farbe-weicht-ab">die häufigen Fragen</a>.</li>
+</ul>
+
+    </article>
+    <nav class="pager" aria-label="Weitere Seiten"><a class="prev" href="scrolling-capture.html"><small>Zurück</small><b>Scrollende Aufnahme</b></a><a class="next" href="bar.html"><small>Weiter</small><b>Die Leiste</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="Auf dieser Seite"><h2>Auf dieser Seite</h2><ul><li><a href="#anheften">Ein Bild anheften</a></li><li><a href="#wege-zum-anheften">Wege zum Anheften</a></li><li><a href="#bereich-anheften">Bereich anheften</a></li><li><a href="#mit-einem-bild-arbeiten">Mit einem angehefteten Bild arbeiten</a></li><li><a href="#mehrere-bilder">Mehrere Bilder, ausblenden, alle schließen</a></li><li><a href="#in-aufnahmen">Angeheftete Bilder in deinen Bildschirmfotos</a></li><li><a href="#lupe">Die Lupe beim Wählen eines Bereichs</a></li><li><a href="#messen">Messen</a></li><li><a href="#gut-zu-wissen">Gut zu wissen</a></li></ul></aside>
+</div>
+<footer class="site"><nav class="foot-nav" aria-label="Website"><a href="index.html">Start</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Preise</a><a href="help.html">Hilfe</a><a href="tours.html">Touren</a><a href="https://konto.korvira.app/?lang=de">Konto</a><a href="https://konto.korvira.app/support?lang=de">Support</a><a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Versionshinweise</a><a href="terms.html">AGB</a><a href="terms.html#erstattung">Erstattung</a><a href="legal.html">Impressum</a><a href="privacy.html">Datenschutz</a></nav><p>CaptureRama für macOS 26 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest">Für Mac laden</a> · <a href="windows.html">Windows-Vorschau</a></p><p>Diese Seiten laden nichts von anderen Servern: keine Cookies, kein Tracking.</p></footer>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video kürzen und als GIF sichern – CaptureRama-Hilfe</title>
+<meta name="description" content="Anfang und Ende eines Videos abschneiden, das Original auf Wunsch als Kopie behalten und einen kurzen Teil als GIF sichern, das direkt im Chat und im Ticket abläuft.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://capturerama.korvira.app/de/trim-gif.html">
+<link rel="alternate" hreflang="de" href="https://capturerama.korvira.app/de/trim-gif.html">
+<link rel="alternate" hreflang="en" href="https://capturerama.korvira.app/en/trim-gif.html">
+<link rel="alternate" hreflang="x-default" href="https://capturerama.korvira.app/en/trim-gif.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CaptureRama">
+<meta property="og:title" content="Video kürzen und als GIF sichern – CaptureRama-Hilfe">
+<meta property="og:description" content="Anfang und Ende eines Videos abschneiden, das Original auf Wunsch als Kopie behalten und einen kurzen Teil als GIF sichern, das direkt im Chat und im Ticket abläuft.">
+<meta property="og:url" content="https://capturerama.korvira.app/de/trim-gif.html">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://capturerama.korvira.app/assets/og-de.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CaptureRama: die schmale Leiste für Bildschirmfotos auf dem Mac, daneben ein Vorschaubild">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Zurück", "next": "Weiter", "again": "Von vorn", "allSteps": "Alle Schritte", "hideSteps": "Liste ausblenden", "progress": "%1 von %2 erledigt", "cancelled": "Abgebrochen – nichts aufgenommen.", "captured": "Aufgenommen: %1 × %2 Pixel", "shots": "Bilder: %1", "nothing": "Nichts gefunden."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body class="help-page">
+<a class="skip" href="#content">Zum Inhalt springen</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Inhalt der Hilfe" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureRama</b></a>
+  <nav class="site-nav" aria-label="Website"><a href="index.html">Start</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Preise</a><a href="help.html" aria-current="true">Hilfe</a></nav>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Hilfe durchsuchen …" aria-label="Hilfe durchsuchen …" data-index="../assets/search-de.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Hell oder dunkel" title="Hell oder dunkel"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../en/trim-gif.html" hreflang="en" lang="en" data-lang="en" aria-label="English" title="English">EN</a>
+  <button class="icon-button account" type="button" popovertarget="account-menu" aria-label="Konto" title="Konto"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></button><nav class="account-menu" id="account-menu" aria-label="Konto" popover><a href="https://konto.korvira.app/?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><span>Anmelden oder Konto öffnen</span></a><a href="https://konto.korvira.app/macs?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="5" width="15" height="10.5" rx="1.5"/><path d="M2.5 18.5h19"/></svg><span>Macs</span></a><a href="https://konto.korvira.app/licences?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5V5A1.5 1.5 0 0 1 5 3.5h7.5L21 12l-8.5 8.5z"/><circle cx="8" cy="8" r="1.4"/></svg><span>Lizenzen und Rechnungen</span></a><a href="https://konto.korvira.app/team?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5"/><circle cx="17" cy="9.5" r="2.4"/><path d="M15.5 14.6c2.5-.3 4.4.9 5 3.9"/></svg><span>Team verwalten</span></a><a href="https://konto.korvira.app/support?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.7M12 17h.01"/></svg><span>Hilfe &amp; Support</span></a></nav>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Inhalt der Hilfe">
+    <div class="sidebar-site"><a href="index.html">Start</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Preise</a><a href="help.html" aria-current="true">Hilfe</a></div><h2>Start</h2><ul><li><a href="help.html">Übersicht</a></li><li><a href="getting-started.html">Erste Schritte</a></li><li><a href="windows.html">Windows-Vorschau</a></li><li><a href="workspace.html">Arbeitsbereich</a></li><li><a href="workflow.html">Aufnahmeablauf</a></li><li><a href="tours.html">Geführte Touren</a></li></ul><h2>Anleitungen</h2><ul><li><a href="first-series.html">Die erste Serie</a></li><li><a href="choose-area.html">Bereich wählen</a></li><li><a href="fixed-area.html">Fester Bereich</a></li><li><a href="switch-profiles.html">Zwischen Kunden wechseln</a></li><li><a href="mark-up.html">Markieren und schwärzen</a></li><li><a href="find-again.html">Screenshots wiederfinden</a></li><li><a href="own-ai-model.html">Eigenes KI-Modell anbinden</a></li><li><a href="record-video.html">Video aufnehmen</a></li><li><a href="trim-gif.html" aria-current="page">Video kürzen und als GIF sichern</a></li><li><a href="mac-keys.html">Die Mac-Tasten verwenden</a></li></ul><h2>Funktionen</h2><ul><li><a href="capture.html">Aufnehmen</a></li><li><a href="scrolling-capture.html">Scrollende Aufnahme</a></li><li><a href="pin-measure.html">Anheften und messen</a></li><li><a href="bar.html">Die Leiste</a></li><li><a href="profiles-series.html">Profile und Serien</a></li><li><a href="guide-export.html">Serie als Anleitung</a></li><li><a href="ai-metadata.html">KI und Metadaten</a></li><li><a href="speech.html">Untertitel und Sprachnotizen</a></li><li><a href="shortcuts-app.html">Kurzbefehle-App und Links</a></li><li><a href="settings.html">Einstellungen</a></li></ul><h2>Nachschlagen</h2><ul><li><a href="pro.html">Konto, Free, Basic und Pro</a></li><li><a href="shortcuts.html">Tastenkürzel</a></li><li><a href="faq.html">Häufige Fragen</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+<p class="page-platform">macOS 26 · <a href="windows.html">Windows-Hilfe</a></p>
+
+<span class="eyebrow">Anleitung · 2 Minuten</span>
+<h1>Video kürzen und als GIF sichern</h1>
+<p class="lead">Die ersten Sekunden zeigen, wie du ins Fenster klickst, die letzten, wie du zum Stopp-Knopf greifst. Schneide sie ab&nbsp;– oder mach aus dem Teil, auf den es ankommt, ein GIF, das im Chat, im Ticket oder im Wiki sofort abläuft, ohne dass jemand ein Video öffnet.</p>
+
+<div class="summary">
+  <div><b>Öffnen</b><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6.5" r="2.5"/><circle cx="6" cy="17.5" r="2.5"/><path d="M8.2 7.7 20 17M8.2 16.3 20 7"/></svg> im Vorschaubild, Rechtsklick auf den Zähler, Symbol in der Menüleiste</div>
+  <div><b>Ergebnis</b>dasselbe Video, gekürzt; <code>… – gekürzt.mov</code>; <code>….gif</code></div>
+  <div><b>Einstellungen</b>je Profil, Reiter „Video“: nach jedem Video öffnen</div>
+  <div><b>Edition</b>Basic</div>
+</div>
+<p>Kürzen und GIFs gehören zu <span class="badge basic">Basic</span>. In Free steht hinter ihren Einträgen „(Basic)“, und ein Klick erklärt einmal, wozu sie gehören&nbsp;– siehe <a href="pro.html">Konto, Free, Basic und Pro</a>.</p>
+
+<ol class="steps">
+  <li>
+    <h3 id="das-fenster-kuerzen-oeffnen">Das Fenster „Kürzen“ öffnen<a class="anchor" href="#das-fenster-kuerzen-oeffnen" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Jeder dieser Wege öffnet ein Video, das CaptureRama aufgenommen hat (<code>.mov</code>), im Fenster „Kürzen“:</p>
+    <ul>
+      <li>die <b>Schere</b> <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6.5" r="2.5"/><circle cx="6" cy="17.5" r="2.5"/><path d="M8.2 7.7 20 17M8.2 16.3 20 7"/></svg> im Vorschaubild gleich nach einem Video,</li>
+      <li>Rechtsklick auf den Zähler › <b>Kürzen oder als GIF sichern …</b>, wenn die letzte Aufnahme ein Video ist,</li>
+      <li>Rechtsklick auf ein Video in den <b>letzten Aufnahmen</b> (<span class="path">Einstellungen › Aufnehmen</span>) oder im <a href="find-again.html">Suchfenster</a> › <b>Kürzen oder als GIF sichern …</b>,</li>
+      <li>Symbol in der Menüleiste › <b>Werkzeuge › Letztes Video kürzen …</b></li>
+    </ul>
+    <p>Soll es sich nach jedem Video von selbst öffnen, schalte <b>Nach jedem Video das Kürzen öffnen</b> unter <span class="path">Einstellungen › Profile › ⓘ › Video</span> ein. Ein Video, das noch aufgenommen wird, lässt sich noch nicht kürzen.</p>
+  </li>
+  <li>
+    <h3 id="den-teil-waehlen-der-bleibt">Den Teil wählen, der bleibt<a class="anchor" href="#den-teil-waehlen-der-bleibt" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Unter dem Video läuft ein Streifen mit kleinen Bildern und zwei <b>gelben Griffen</b>. Zieh den linken dorthin, wo der Teil anfangen soll, und den rechten dorthin, wo er enden soll; was außerhalb liegt, ist abgedunkelt. Ein Klick oder Ziehen an einer anderen Stelle des Streifens setzt die weiße Abspielposition dorthin.</p>
+    <div class="tour" data-title="Tour: Kürzen">
+  <div class="tour-stage"><img src="../assets/img/de/trim.png" alt="Das Fenster „Kürzen“ mit einem Video vom Acme Portal: gewählt ist der Teil von 3,2 bis 11,7 s, die Zeile „GIF“ zeigt 85 Bilder · 640 × 400 px" width="820" height="674"></div>
+  <ol class="tour-steps">
+    <li data-px="87,33,646,397"><b>Das Video</b>&nbsp;– Es zeigt das Bild an der Abspielposition. Ein Klick hinein oder die <kbd>Leertaste</kbd> spielt den gewählten Teil ab und hält an seinem Ende; noch einmal: Pause.</li>
+    <li data-px="8,438,150,29"><b>Abspielen</b>&nbsp;– Der Knopf ▶ spielt den Teil ab wie die <kbd>Leertaste</kbd>. Daneben siehst du, wo die Abspielposition gerade ist und wie lang das ganze Video ist: hier bei 0:04,3 von 0:12,0.</li>
+    <li data-px="540,443,271,22"><b>Anfang, Ende und Länge</b>&nbsp;– Die Zeiten des gewählten Teils: hier von 0:03,2 bis 0:11,7, also 8,5 Sekunden.</li>
+    <li data-px="215,466,578,58"><b>Die gelben Griffe</b>&nbsp;– Zieh den linken auf den Anfang des Teils und den rechten auf sein Ende; das Video zeigt dabei das Bild an dieser Stelle. Was außerhalb liegt, ist abgedunkelt. <kbd>I</kbd> und <kbd>O</kbd> setzen Anfang und Ende an die Abspielposition.</li>
+    <li data-px="293,463,14,63"><b>Die Abspielposition</b>&nbsp;– Die weiße Linie. Ein Klick oder Ziehen an einer anderen Stelle des Streifens setzt sie dorthin; <kbd>←</kbd> <kbd>→</kbd> verschieben sie um eine Zehntelsekunde, mit <kbd>Shift</kbd> um eine Sekunde.</li>
+    <li data-px="8,557,802,31"><b>Die Zeile „GIF“</b>&nbsp;– <b>Bildrate</b> (anfangs 10 Bilder/s) und <b>Größe</b> (anfangs „Mittel&nbsp;– 640 px“, die längste Seite). Rechts steht, was das GIF wird: hier 85 Bilder · 640 × 400 px&nbsp;– 8,5 Sekunden mal 10 Bilder pro Sekunde. CaptureRama merkt sich deine Wahl; alle Werte unter <a href="trim-gif.html#gif-optionen">Die GIF-Optionen</a>.</li>
+    <li data-px="689,602,123,32"><b>Als GIF sichern</b>&nbsp;– Legt den Teil als <code>Acme 003.gif</code> neben das Video. Das Fenster bleibt offen, etwa für ein GIF von einem anderen Teil. Ein GIF darf höchstens 30 Sekunden lang sein.</li>
+    <li data-px="552,634,260,32"><b>Als Kopie sichern und Sichern</b>&nbsp;– Als Kopie sichern <kbd>⇧⌘S</kbd> legt den Teil als <code>Acme 003 – gekürzt.mov</code> neben das Video. Sichern <kbd>⌘S</kbd> ersetzt das Video durch den Teil; das Original kommt in den Papierkorb. Danach schließt sich das Fenster. Solange das ganze Video gewählt ist, sind beide Knöpfe grau.</li>
+    <li data-px="590,602,99,32"><b>Abbrechen</b>&nbsp;– Schließt das Fenster, ohne etwas zu ändern, wie <kbd>Esc</kbd>. Ein GIF, das du schon gesichert hast, bleibt.</li>
+  </ol>
+</div>
+
+    <div class="table-wrap"><table>
+      <thead><tr><th>Taste</th><th>Wirkung</th></tr></thead>
+      <tbody>
+        <tr><td><kbd>Leertaste</kbd> oder ein Klick ins Video</td><td>Spielt den gewählten Teil ab und hält an seinem Ende; noch einmal: Pause</td></tr>
+        <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Verschiebt die Abspielposition um eine Zehntelsekunde, mit <kbd>Shift</kbd> um eine Sekunde</td></tr>
+        <tr><td><kbd>I</kbd></td><td>Der Teil fängt an der Abspielposition an</td></tr>
+        <tr><td><kbd>O</kbd></td><td>Der Teil endet an der Abspielposition</td></tr>
+        <tr><td><kbd>Esc</kbd></td><td>Schließt das Fenster, ohne etwas zu ändern</td></tr>
+      </tbody>
+    </table></div>
+    <p>Über dem Streifen siehst du, wo die Abspielposition steht, und Anfang, Ende und Länge des Teils.</p>
+  </li>
+  <li>
+    <h3 id="sichern-oder-als-kopie-sichern">Sichern&nbsp;– oder als Kopie sichern<a class="anchor" href="#sichern-oder-als-kopie-sichern" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p><b>Sichern</b> (<kbd>⌘S</kbd>) ersetzt das Video durch den gewählten Teil, unter demselben Namen; das Original kommt in den Papierkorb. <b>Als Kopie sichern</b> (<kbd>⇧⌘S</kbd>) lässt das Video, wie es ist, und legt den Teil daneben als <code>Acme 003 – gekürzt.mov</code>. In beiden Fällen schließt sich das Fenster. Solange das ganze Video gewählt ist, sind beide Knöpfe grau&nbsp;– dann gibt es nichts zu schneiden.</p>
+    <p>Während es sichert, zeigt ein Balken den Fortschritt; <b>Abbrechen</b> oder <kbd>Esc</kbd> hält es an, und das Video bleibt, wie es war.</p>
+  </li>
+  <li>
+    <h3 id="als-gif-sichern">Als GIF sichern<a class="anchor" href="#als-gif-sichern" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Wähle in der Zeile <b>GIF</b> die <b>Bildrate</b> und die <b>Größe</b>; daneben steht, wie viele Bilder und wie viele Pixel das GIF bekommt. Dann klick auf <b>Als GIF sichern</b>. Das GIF liegt danach neben dem Video als <code>Acme 003.gif</code>, und das Fenster bleibt offen&nbsp;– etwa für ein zweites GIF von einem anderen Teil. Ein GIF darf höchstens 30 Sekunden lang sein.</p>
+  </li>
+  <li>
+    <h3 id="teilen">Teilen<a class="anchor" href="#teilen" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Das GIF erscheint im Vorschaubild wie jede Aufnahme: Zieh das Vorschaubild in Slack, Teams, eine Mail oder ein Ticket, oder klick auf <b>In die Zwischenablage kopieren</b> und füge es ein. Dort läuft es von selbst, immer wieder.</p>
+  </li>
+</ol>
+
+<h2 id="gif-optionen">Die GIF-Optionen<a class="anchor" href="#gif-optionen" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>Option</th><th>Auswahl</th><th>Gut zu wissen</th></tr></thead>
+  <tbody>
+    <tr><td>Bildrate</td><td>5, 10 (Standard), 15 oder 20 Bilder pro Sekunde</td><td>10 reicht für Klicks und Tippen; 20 für Scrollen und Animationen</td></tr>
+    <tr><td>Größe</td><td>Klein 480, Mittel 640 (Standard), Groß 800, Sehr groß 1024 Pixel</td><td>Die längste Seite; nie größer als das Video</td></tr>
+    <tr><td>Länge</td><td>höchstens 30 Sekunden</td><td>Für längere Teile sicherst du besser eine gekürzte Kopie</td></tr>
+  </tbody>
+</table></div>
+<p>CaptureRama merkt sich deine Wahl für das nächste GIF. Ein GIF hat keinen Ton und höchstens 256 Farben je Bild; es passt daher besser zu Bildschirmen als zu Fotos. Seine Dateigröße wächst mit Länge × Bildrate × Größe; ein langer oder sehr großer Teil bekommt deshalb zuerst weniger Bilder, dann eine kleinere Größe&nbsp;– ein oranger Hinweis unter den Optionen sagt das, bevor du sicherst.</p>
+
+<h2 id="gut-zu-wissen">Gut zu wissen<a class="anchor" href="#gut-zu-wissen" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>Nur das Ende abschneiden</b> geht sofort und ändert nichts am Bild. <b>Den Anfang abschneiden</b> dauert einen Moment: Das Video wird neu codiert, damit vom abgeschnittenen Teil nichts versteckt in der Datei bleibt.</li>
+  <li><b>Das Original im Papierkorb:</b> Nach <b>Sichern</b> ist der abgeschnittene Teil erst endgültig weg, wenn du den Papierkorb leerst. Bis dahin kannst du das Original von dort zurücklegen.</li>
+  <li><b>Metadaten:</b> Mit der <a href="ai-metadata.html#die-metadaten-datei">Metadaten-Datei</a> <span class="badge basic">Basic</span> bekommt eine Kopie oder ein GIF einen eigenen Eintrag gleich nach seinem Video&nbsp;– mit Profil, Serie und Zeit des Videos und einem Feld <code>clip</code>: aus welcher Datei es entstand und welche Sekunden davon. Nach <b>Sichern</b> bekommt der Eintrag des Videos die neue Länge.</li>
+  <li><b>Untertitel</b> <span class="badge pro">Pro</span>: Nach <b>Sichern</b> kommen <code>.srt</code>, <code>.vtt</code> und <code>.txt</code> des Videos in den Papierkorb&nbsp;– sie gehörten zur ganzen Aufnahme&nbsp;–, und für den Teil entstehen neue. Siehe <a href="speech.html#untertitel">Untertitel und Sprachnotizen</a>.</li>
+  <li><b>Suche:</b> Die Suche findet GIFs zusammen mit den Videos&nbsp;– Art <b>Videos und GIFs</b>.</li>
+</ul>
+
+<h2 id="wenn-etwas-nicht-klappt">Wenn etwas nicht klappt<a class="anchor" href="#wenn-etwas-nicht-klappt" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>„Sichern“ ist grau.</b> Noch ist das ganze Video gewählt. Zieh zuerst einen gelben Griff nach innen.</li>
+  <li><b>„Ein GIF darf höchstens 30 Sekunden lang sein …“</b> Wähle einen kürzeren Teil&nbsp;– oder behalte den langen Teil als gekürzte Kopie.</li>
+  <li><b>„…&nbsp;– vor dem Kürzen.mov“ liegt neben dem Video.</b> Das Laufwerk hat keinen Papierkorb (etwa ein Netzlaufwerk), deshalb bleibt das Original unter diesem Namen neben dem gekürzten Video. Lösch es, wenn du es nicht mehr brauchst.</li>
+  <li><b>„Dieses Video wird noch aufgenommen&nbsp;– beende es zuerst.“</b> Beende das Video mit <b>■</b> oder <kbd>ctrl+shift+5</kbd> und öffne es dann noch einmal.</li>
+</ul>
+
+    </article>
+    <nav class="pager" aria-label="Weitere Seiten"><a class="prev" href="record-video.html"><small>Zurück</small><b>Video aufnehmen</b></a><a class="next" href="mac-keys.html"><small>Weiter</small><b>Die Mac-Tasten verwenden</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="Auf dieser Seite"><h2>Auf dieser Seite</h2><ul><li><a href="#gif-optionen">Die GIF-Optionen</a></li><li><a href="#gut-zu-wissen">Gut zu wissen</a></li><li><a href="#wenn-etwas-nicht-klappt">Wenn etwas nicht klappt</a></li></ul></aside>
+</div>
+<footer class="site"><nav class="foot-nav" aria-label="Website"><a href="index.html">Start</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Preise</a><a href="help.html">Hilfe</a><a href="tours.html">Touren</a><a href="https://konto.korvira.app/?lang=de">Konto</a><a href="https://konto.korvira.app/support?lang=de">Support</a><a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Versionshinweise</a><a href="terms.html">AGB</a><a href="terms.html#erstattung">Erstattung</a><a href="legal.html">Impressum</a><a href="privacy.html">Datenschutz</a></nav><p>CaptureRama für macOS 26 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest">Für Mac laden</a> · <a href="windows.html">Windows-Vorschau</a></p><p>Diese Seiten laden nichts von anderen Servern: keine Cookies, kein Tracking.</p></footer>
+</body>
+</html>

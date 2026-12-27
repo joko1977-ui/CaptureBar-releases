@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shortcuts app and links – CaptureRama Help</title>
+<meta name="description" content="Start captures, videos and series with capturerama:// links – from the Shortcuts app&#x27;s “Open URLs”, the Terminal, Stream Deck, Raycast or Alfred.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://capturerama.korvira.app/en/shortcuts-app.html">
+<link rel="alternate" hreflang="de" href="https://capturerama.korvira.app/de/shortcuts-app.html">
+<link rel="alternate" hreflang="en" href="https://capturerama.korvira.app/en/shortcuts-app.html">
+<link rel="alternate" hreflang="x-default" href="https://capturerama.korvira.app/en/shortcuts-app.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CaptureRama">
+<meta property="og:title" content="Shortcuts app and links – CaptureRama Help">
+<meta property="og:description" content="Start captures, videos and series with capturerama:// links – from the Shortcuts app&#x27;s “Open URLs”, the Terminal, Stream Deck, Raycast or Alfred.">
+<meta property="og:url" content="https://capturerama.korvira.app/en/shortcuts-app.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:image" content="https://capturerama.korvira.app/assets/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CaptureRama: the slim bar for screenshots on the Mac, next to a thumbnail">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Back", "next": "Next", "again": "Start again", "allSteps": "All steps", "hideSteps": "Hide list", "progress": "%1 of %2 done", "cancelled": "Cancelled – nothing captured.", "captured": "Captured: %1 × %2 pixels", "shots": "Pictures: %1", "nothing": "Nothing found."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body class="help-page">
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Contents of the help" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureRama</b></a>
+  <nav class="site-nav" aria-label="Website"><a href="index.html">Home</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Prices</a><a href="help.html" aria-current="true">Help</a></nav>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Search the help …" aria-label="Search the help …" data-index="../assets/search-en.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Light or dark" title="Light or dark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../de/shortcuts-app.html" hreflang="de" lang="de" data-lang="de" aria-label="Deutsch" title="Deutsch">DE</a>
+  <button class="icon-button account" type="button" popovertarget="account-menu" aria-label="Account" title="Account"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></button><nav class="account-menu" id="account-menu" aria-label="Account" popover><a href="https://konto.korvira.app/?lang=en"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><span>Sign in or open the account</span></a><a href="https://konto.korvira.app/macs?lang=en"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="5" width="15" height="10.5" rx="1.5"/><path d="M2.5 18.5h19"/></svg><span>Macs</span></a><a href="https://konto.korvira.app/licences?lang=en"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5V5A1.5 1.5 0 0 1 5 3.5h7.5L21 12l-8.5 8.5z"/><circle cx="8" cy="8" r="1.4"/></svg><span>Licences and invoices</span></a><a href="https://konto.korvira.app/team?lang=en"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5"/><circle cx="17" cy="9.5" r="2.4"/><path d="M15.5 14.6c2.5-.3 4.4.9 5 3.9"/></svg><span>Manage the team</span></a><a href="https://konto.korvira.app/support?lang=en"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.7M12 17h.01"/></svg><span>Help &amp; support</span></a></nav>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Contents of the help">
+    <div class="sidebar-site"><a href="index.html">Home</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Prices</a><a href="help.html" aria-current="true">Help</a></div><h2>Start</h2><ul><li><a href="help.html">Overview</a></li><li><a href="getting-started.html">Getting started</a></li><li><a href="windows.html">Windows preview</a></li><li><a href="workspace.html">Workspace</a></li><li><a href="workflow.html">Capture workflow</a></li><li><a href="tours.html">Guided tours</a></li></ul><h2>Tutorials</h2><ul><li><a href="first-series.html">Your first series</a></li><li><a href="choose-area.html">Choosing an area</a></li><li><a href="fixed-area.html">Fixed area</a></li><li><a href="switch-profiles.html">Switching customers</a></li><li><a href="mark-up.html">Marking up and redacting</a></li><li><a href="find-again.html">Finding screenshots again</a></li><li><a href="own-ai-model.html">Connecting your own AI model</a></li><li><a href="record-video.html">Recording a video</a></li><li><a href="trim-gif.html">Trimming a video and saving it as a GIF</a></li><li><a href="mac-keys.html">Using the Mac&#x27;s keys</a></li></ul><h2>Features</h2><ul><li><a href="capture.html">Capturing</a></li><li><a href="scrolling-capture.html">Scrolling capture</a></li><li><a href="pin-measure.html">Pin and measure</a></li><li><a href="bar.html">The bar</a></li><li><a href="profiles-series.html">Profiles and series</a></li><li><a href="guide-export.html">Series as a guide</a></li><li><a href="ai-metadata.html">AI and metadata</a></li><li><a href="speech.html">Subtitles and voice notes</a></li><li><a href="shortcuts-app.html" aria-current="page">Shortcuts app and links</a></li><li><a href="settings.html">Settings</a></li></ul><h2>Reference</h2><ul><li><a href="pro.html">Account, Free, Basic and Pro</a></li><li><a href="shortcuts.html">Shortcuts</a></li><li><a href="faq.html">FAQ</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+<p class="page-platform">macOS 26 · <a href="windows.html">Windows help</a></p>
+
+<span class="eyebrow">Feature · <span class="badge pro">Pro</span></span>
+<h1>Shortcuts app and links</h1>
+<p class="lead">A <code>capturerama://</code> link starts one of CaptureRama's actions: a picture, a video, a new series, the search. Anything that can open a link can use them&nbsp;– the action “Open URLs” in the Shortcuts app, a script in the Terminal, a Stream Deck button, Raycast or Alfred.</p>
+
+<div class="summary">
+  <div><b>Switch on</b><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg> <span class="path">Settings › Shortcuts</span>, “Allow capturerama:// links”&nbsp;– off at first</div>
+  <div><b>Example</b><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 9V6.5A2.5 2.5 0 1 0 6.5 9H9zm0 0h6m-6 0v6m6-6V6.5A2.5 2.5 0 1 1 17.5 9H15zm0 0v6m0 0H9m6 0v2.5a2.5 2.5 0 1 0 2.5-2.5H15zm-6 0v2.5A2.5 2.5 0 1 1 6.5 15H9z"/></svg> <code>capturerama://capture?mode=window</code></div>
+  <div><b>Shortcuts app</b><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> the action “Open URLs” with one or more links</div>
+  <div><b>Edition</b>Pro</div>
+</div>
+
+<h2 id="shortcuts-and-spotlight">Shortcuts and Spotlight<a class="anchor" href="#shortcuts-and-spotlight" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>In Shortcuts, create a shortcut and look for CaptureRama under Apps. For example, choose <b>Take a screenshot</b>, set the mode to Window and pass the picture to the next action. You can leave links switched off.</p>
+<p>The nine actions take screenshots and scrolling shots, read screen text, start and stop video, start and end a series, switch profiles and open search. Choose a destination wherever an action offers a profile. Once indexed, Spotlight offers suggestions for screenshots, video start and stop, starting a series and searching.</p>
+
+<h2 id="switch-on">Switching links on<a class="anchor" href="#switch-on" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol class="steps">
+  <li>
+    <h3 id="allow-the-links">Allow the links<a class="anchor" href="#allow-the-links" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Under <span class="path">Settings › Shortcuts</span>, at the end, section <b>Shortcuts app and links</b>: switch on <b>Allow capturerama:// links</b>. As long as it is off, a link only says “Links to CaptureRama are off&nbsp;– switch them on under Settings › Shortcuts.” and does nothing.</p>
+  </li>
+  <li>
+    <h3 id="try-one">Try one<a class="anchor" href="#try-one" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p><b>Copy an example link</b> puts <code>capturerama://capture?mode=area</code> on the clipboard. Paste it into the address bar of Safari and press Return: Safari asks whether it may open CaptureRama, then you choose an area as with the bar.</p>
+  </li>
+</ol>
+<p>Every action a link starts says so in a message next to the bar&nbsp;– “Started by a link: Window”&nbsp;– so a picture taken by a script never goes unnoticed. Like the actions in the Shortcuts app, the links belong to <span class="badge pro">Pro</span>&nbsp;– see <a href="pro.html">Account, Free, Basic and Pro</a>.</p>
+
+<h2 id="links">All links<a class="anchor" href="#links" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>Link</th><th>What it does</th></tr></thead>
+  <tbody>
+    <tr><td><code>capturerama://capture?mode=area</code></td><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2" stroke-dasharray="3 2.4"/></svg> An area, chosen as with the bar. Without <code>mode</code> it is an area too.</td></tr>
+    <tr><td><code>capturerama://capture?mode=fixedArea</code></td><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 8h6l-1 4h-4zM12 12v4"/></svg> The fixed area&nbsp;– see <a href="fixed-area.html">Fixed area</a></td></tr>
+    <tr><td><code>capturerama://capture?mode=window</code></td><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 9h18M6 7h.01M8.5 7h.01"/></svg> A window, chosen with a click</td></tr>
+    <tr><td><code>capturerama://capture?mode=screen</code></td><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 20h6M12 16v4"/></svg> The whole screen</td></tr>
+    <tr><td><code>capturerama://capture?mode=text</code></td><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4H5a1 1 0 0 0-1 1v2M17 4h2a1 1 0 0 1 1 1v2M7 20H5a1 1 0 0 1-1-1v-2M17 20h2a1 1 0 0 0 1-1v-2M8 9h8M8 12h8M8 15h5"/></svg> The text in an area, onto the clipboard</td></tr>
+    <tr><td><code>…?mode=area&amp;clipboard=1</code>, <code>…?mode=screen&amp;clipboard=1</code></td><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4.5V3h6v1.5"/></svg> Area or screen onto the clipboard only, no file&nbsp;– like <kbd>⌃⇧⌘4</kbd> and <kbd>⌃⇧⌘3</kbd></td></tr>
+    <tr><td><code>capturerama://scrolling</code></td><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="11" height="18" rx="2"/><path d="M7 8h5M7 12h5M7 16h3M19.5 5v13M17.5 16l2 2 2-2"/></svg> A scrolling capture of a long page or list</td></tr>
+    <tr><td><code>capturerama://video/start</code></td><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/></svg> Starts a video, with the countdown and the frame as usual</td></tr>
+    <tr><td><code>capturerama://video/stop</code></td><td>Stops the video and saves it (during the countdown: cancels it)</td></tr>
+    <tr><td><code>capturerama://video/toggle</code></td><td>Starts or stops, like the record button&nbsp;– good for one Stream Deck button</td></tr>
+    <tr><td><code>capturerama://series/new?name=Ticket%204711</code></td><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7.5A1.5 1.5 0 0 1 4.5 6H9l2 2h8.5A1.5 1.5 0 0 1 21 9.5v8a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/><path d="M12 11v5M9.5 13.5h5"/></svg> A new series “Ticket 4711”; with <code>name=</code> left empty it is named after the date</td></tr>
+    <tr><td><code>capturerama://series/end</code></td><td>Ends the running series: the pictures go into the profile's folder again</td></tr>
+    <tr><td><code>capturerama://search?q=invoice</code></td><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg> Opens the search, with the words after <code>q=</code></td></tr>
+    <tr><td><code>capturerama://profile?name=Acme</code></td><td><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5"/><circle cx="17" cy="9.5" r="2.4"/><path d="M15.5 14.6c2.5-.3 4.4.9 5 3.9"/></svg> Switches to the profile “Acme”</td></tr>
+  </tbody>
+</table></div>
+<p><b>For another profile:</b> add <code>&amp;profile=Acme</code> (or <code>?profile=Acme</code> when the link has no <code>?</code> yet) to <code>capture</code>, <code>scrolling</code>, <code>video/start</code>, <code>series/new</code> and <code>series/end</code>. The picture is then taken with that profile's settings and goes into its folder or running series&nbsp;– the active profile stays as it is. Example: <code>capturerama://capture?mode=window&amp;profile=Acme</code>.</p>
+<p><b>Profile names</b> ignore upper and lower case and accents, and “ue” finds “ü”: <code>name=buero</code> finds “Büro”. The whole name counts&nbsp;– “Acm” doesn't find “Acme”. The first profile is <code>Default</code>.</p>
+<p><b>Spaces and special characters</b> are written in the link with <code>%</code>: a space is <code>%20</code>, “Ä” is <code>%C3%84</code>. <code>Ticket%204711</code> becomes “Ticket 4711”.</p>
+<p>The earlier links with <code>capturebar://</code> keep working, with the same paths.</p>
+
+<h2 id="use">Where to use them<a class="anchor" href="#use" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>Shortcuts app:</b> add the action <b>Open URLs</b> and write the link into it. Give each link an “Open URLs” of its own; they run in order&nbsp;– for example a new series for a ticket, then a picture of a window:
+    <pre><code>capturerama://series/new?name=Ticket%204711&amp;profile=Acme
+capturerama://capture?mode=window&amp;profile=Acme</code></pre>
+  CaptureRama has no actions of its own in the Shortcuts app yet; “Open URLs” runs every link on this page.</li>
+  <li><b>Terminal and scripts:</b> <code>open "capturerama://video/toggle"</code>&nbsp;– the quotes keep the shell away from <code>?</code> and <code>&amp;</code>.</li>
+  <li><b>Stream Deck, Raycast, Alfred and the like:</b> use their action for opening a website or URL with a <code>capturerama://</code> link.</li>
+</ul>
+<p>If CaptureRama isn't running, the link starts it; the action follows once it is ready.</p>
+
+<h2 id="safety">What links can do&nbsp;– and what not<a class="anchor" href="#safety" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Any app and any web page can open a link. That's why links are <b>off until you switch them on</b>, and why each action shows “Started by a link”.</p>
+<ul>
+  <li>A link can take a picture, start a video or a series, open the search and switch the profile&nbsp;– on this Mac, into your own folders.</li>
+  <li>A link can't name a folder or a file, can't read anything and gets nothing back. A series name never leaves the profile's folder: <code>name=../x</code> just becomes a folder name.</li>
+  <li>Safari asks before a web page opens CaptureRama. Some browsers offer to “always allow” it for a site&nbsp;– only say yes for sites you trust.</li>
+</ul>
+
+<h2 id="troubleshooting">If something doesn't work<a class="anchor" href="#troubleshooting" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>“Links to CaptureRama are off …”</b> Switch on <b>Allow capturerama:// links</b> under <span class="path">Settings › Shortcuts</span>. Without Pro, the switch stays off.</li>
+  <li><b>“Unknown link: …”</b> A typo in the path or the mode, a <code>clipboard=1</code> with a mode other than area or screen, a missing <code>name=</code> after <code>series/new</code>, or a line break in a name. Compare it with the table <a href="#links">above</a>.</li>
+  <li><b>“No profile named “…”.”</b> Check the name under <span class="path">Settings › Profiles</span>; spaces as <code>%20</code>.</li>
+  <li><b>“CaptureRama is busy with another capture.”</b> A capture is still being chosen or counted down, or a video is recording. Try again when it's done.</li>
+  <li><b>“… is part of CaptureRama Pro”</b>&nbsp;– see <a href="pro.html">Account, Free, Basic and Pro</a>.</li>
+  <li><b>Nothing happens at all:</b> is CaptureRama installed in Applications? A link only reaches it if macOS knows the app.</li>
+</ul>
+<p>The keyboard shortcuts are on their own page: <a href="shortcuts.html">Shortcuts</a>.</p>
+
+    </article>
+    <nav class="pager" aria-label="More pages"><a class="prev" href="speech.html"><small>Previous</small><b>Subtitles and voice notes</b></a><a class="next" href="settings.html"><small>Next</small><b>Settings</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#shortcuts-and-spotlight">Shortcuts and Spotlight</a></li><li><a href="#switch-on">Switching links on</a></li><li><a href="#links">All links</a></li><li><a href="#use">Where to use them</a></li><li><a href="#safety">What links can do – and what not</a></li><li><a href="#troubleshooting">If something doesn&#x27;t work</a></li></ul></aside>
+</div>
+<footer class="site"><nav class="foot-nav" aria-label="Website"><a href="index.html">Home</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Prices</a><a href="help.html">Help</a><a href="tours.html">Tours</a><a href="https://konto.korvira.app/?lang=en">Account</a><a href="https://konto.korvira.app/support?lang=en">Support</a><a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Release notes</a><a href="terms.html">Terms</a><a href="terms.html#refunds">Refunds</a><a href="legal.html">Legal notice</a><a href="privacy.html">Privacy</a></nav><p>CaptureRama for macOS 26 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest">Download for Mac</a> · <a href="windows.html">Windows preview</a></p><p>These pages load nothing from other servers: no cookies, no tracking.</p></footer>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screenshots wiederfinden – CaptureRama-Hilfe</title>
+<meta name="description" content="Mit ctrl+shift+8 nach dem suchen, was auf dem Bild stand – Text, KI-Titel, App, Fenster, Namen –, filtern und das Bild direkt weiterverwenden.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://capturerama.korvira.app/de/find-again.html">
+<link rel="alternate" hreflang="de" href="https://capturerama.korvira.app/de/find-again.html">
+<link rel="alternate" hreflang="en" href="https://capturerama.korvira.app/en/find-again.html">
+<link rel="alternate" hreflang="x-default" href="https://capturerama.korvira.app/en/find-again.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CaptureRama">
+<meta property="og:title" content="Screenshots wiederfinden – CaptureRama-Hilfe">
+<meta property="og:description" content="Mit ctrl+shift+8 nach dem suchen, was auf dem Bild stand – Text, KI-Titel, App, Fenster, Namen –, filtern und das Bild direkt weiterverwenden.">
+<meta property="og:url" content="https://capturerama.korvira.app/de/find-again.html">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://capturerama.korvira.app/assets/og-de.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CaptureRama: die schmale Leiste für Bildschirmfotos auf dem Mac, daneben ein Vorschaubild">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/help.css">
+<script>try{var s=localStorage,t=s.getItem("capturebar-help:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);if(s.getItem("capturebar-help:keys")==="mac")document.documentElement.classList.add("mac-keys")}catch(e){}</script>
+<script>window.HELP_UI={"tour": "Tour", "back": "Zurück", "next": "Weiter", "again": "Von vorn", "allSteps": "Alle Schritte", "hideSteps": "Liste ausblenden", "progress": "%1 von %2 erledigt", "cancelled": "Abgebrochen – nichts aufgenommen.", "captured": "Aufgenommen: %1 × %2 Pixel", "shots": "Bilder: %1", "nothing": "Nichts gefunden."};</script>
+<script src="../assets/help.js" defer></script>
+</head>
+<body class="help-page">
+<a class="skip" href="#content">Zum Inhalt springen</a>
+<header class="top">
+  <button class="menu-toggle" type="button" aria-label="Inhalt der Hilfe" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/icon-64.png" alt="" width="30" height="30"><b>CaptureRama</b></a>
+  <nav class="site-nav" aria-label="Website"><a href="index.html">Start</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Preise</a><a href="help.html" aria-current="true">Hilfe</a></nav>
+  <div class="search" role="search">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
+    <input type="search" placeholder="Hilfe durchsuchen …" aria-label="Hilfe durchsuchen …" data-index="../assets/search-de.js" autocomplete="off" spellcheck="false">
+    <kbd class="hint">/</kbd>
+    <div class="results" role="listbox" hidden></div>
+  </div>
+  <button class="icon-button theme" type="button" data-theme-toggle aria-label="Hell oder dunkel" title="Hell oder dunkel"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <a class="lang" href="../en/find-again.html" hreflang="en" lang="en" data-lang="en" aria-label="English" title="English">EN</a>
+  <button class="icon-button account" type="button" popovertarget="account-menu" aria-label="Konto" title="Konto"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></button><nav class="account-menu" id="account-menu" aria-label="Konto" popover><a href="https://konto.korvira.app/?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><span>Anmelden oder Konto öffnen</span></a><a href="https://konto.korvira.app/macs?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="5" width="15" height="10.5" rx="1.5"/><path d="M2.5 18.5h19"/></svg><span>Macs</span></a><a href="https://konto.korvira.app/licences?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5V5A1.5 1.5 0 0 1 5 3.5h7.5L21 12l-8.5 8.5z"/><circle cx="8" cy="8" r="1.4"/></svg><span>Lizenzen und Rechnungen</span></a><a href="https://konto.korvira.app/team?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5s4.9 1.5 5.5 4.5"/><circle cx="17" cy="9.5" r="2.4"/><path d="M15.5 14.6c2.5-.3 4.4.9 5 3.9"/></svg><span>Team verwalten</span></a><a href="https://konto.korvira.app/support?lang=de"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.7M12 17h.01"/></svg><span>Hilfe &amp; Support</span></a></nav>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="nav" aria-label="Inhalt der Hilfe">
+    <div class="sidebar-site"><a href="index.html">Start</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Preise</a><a href="help.html" aria-current="true">Hilfe</a></div><h2>Start</h2><ul><li><a href="help.html">Übersicht</a></li><li><a href="getting-started.html">Erste Schritte</a></li><li><a href="windows.html">Windows-Vorschau</a></li><li><a href="workspace.html">Arbeitsbereich</a></li><li><a href="workflow.html">Aufnahmeablauf</a></li><li><a href="tours.html">Geführte Touren</a></li></ul><h2>Anleitungen</h2><ul><li><a href="first-series.html">Die erste Serie</a></li><li><a href="choose-area.html">Bereich wählen</a></li><li><a href="fixed-area.html">Fester Bereich</a></li><li><a href="switch-profiles.html">Zwischen Kunden wechseln</a></li><li><a href="mark-up.html">Markieren und schwärzen</a></li><li><a href="find-again.html" aria-current="page">Screenshots wiederfinden</a></li><li><a href="own-ai-model.html">Eigenes KI-Modell anbinden</a></li><li><a href="record-video.html">Video aufnehmen</a></li><li><a href="trim-gif.html">Video kürzen und als GIF sichern</a></li><li><a href="mac-keys.html">Die Mac-Tasten verwenden</a></li></ul><h2>Funktionen</h2><ul><li><a href="capture.html">Aufnehmen</a></li><li><a href="scrolling-capture.html">Scrollende Aufnahme</a></li><li><a href="pin-measure.html">Anheften und messen</a></li><li><a href="bar.html">Die Leiste</a></li><li><a href="profiles-series.html">Profile und Serien</a></li><li><a href="guide-export.html">Serie als Anleitung</a></li><li><a href="ai-metadata.html">KI und Metadaten</a></li><li><a href="speech.html">Untertitel und Sprachnotizen</a></li><li><a href="shortcuts-app.html">Kurzbefehle-App und Links</a></li><li><a href="settings.html">Einstellungen</a></li></ul><h2>Nachschlagen</h2><ul><li><a href="pro.html">Konto, Free, Basic und Pro</a></li><li><a href="shortcuts.html">Tastenkürzel</a></li><li><a href="faq.html">Häufige Fragen</a></li></ul>
+  </nav>
+  <main id="content">
+    <article class="content">
+<p class="page-platform">macOS 26 · <a href="windows.html">Windows-Hilfe</a></p>
+
+<span class="eyebrow">Anleitung · 1 Minute</span>
+<h1>Screenshots wiederfinden</h1>
+<p class="lead">„Da war doch diese Fehlermeldung, letzte Woche, bei Acme …“ Statt durch Ordner zu blättern, suchst du nach dem, was auf dem Bild stand&nbsp;– über alle Profile hinweg.</p>
+<p>Die Suche gehört zu <span class="badge basic">Basic</span>. Die Suche nach Bedeutung und die Filter für Profil und Kategorie gehören zu <span class="badge pro">Pro</span>.</p>
+
+<ol class="steps">
+  <li>
+    <h3 id="die-suche-oeffnen">Die Suche öffnen<a class="anchor" href="#die-suche-oeffnen" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Drück <kbd>ctrl+shift+8</kbd>, klick in der Leiste auf die <b>Lupe</b> oder wähl im Symbol in der Menüleiste <b>Bildschirmfotos durchsuchen …</b>.</p>
+  </li>
+  <li>
+    <h3 id="tippen-was-du-noch-weisst">Tippen, was du noch weißt<a class="anchor" href="#tippen-was-du-noch-weisst" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Zum Beispiel <b>passwort abgelaufen</b>. Gesucht wird schon beim Tippen. Jedes Wort muss irgendwo vorkommen&nbsp;– im erkannten Text, im KI-Titel, in der Beschreibung, bei den Stichwörtern und Namen, bei App und Fenster, Profil, Serie, Dateiname oder in dem, was in einem Video oder einer Sprachnotiz gesagt wurde (siehe unten).</p>
+    <p>Groß und klein, Akzente sowie ä/ae und ß/ss sind egal: <b>strasse</b> findet auch „Straße“.</p>
+  </li>
+  <li>
+    <h3 id="eingrenzen">Eingrenzen<a class="anchor" href="#eingrenzen" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p>Mit den Filtern darunter: <b>Datum</b> (heute, letzte 7 oder 30 Tage), <b>Art</b> („Bilder“ oder „Videos und GIFs“), dazu <b>Profil</b> und <b>Kategorie</b> <span class="badge pro">Pro</span>, z. B. „Fehlermeldung“ oder „Rechnung“. Die Kategorie gibt es nur für Bilder, die die KI eingeordnet hat&nbsp;– Apple Intelligence oder dein eigenes Modell.</p>
+  </li>
+  <li>
+    <h3 id="das-bild-verwenden">Das Bild verwenden<a class="anchor" href="#das-bild-verwenden" aria-hidden="true" tabindex="-1">#</a></h3>
+    <p><b>Doppelklick</b> öffnet es. <b>Ziehen</b> legt es in Mail, Slack, ein Ticket oder den Finder. <b>Rechtsklick</b> zeigt es im Finder, kopiert es, öffnet es zum <a href="mark-up.html">Markieren</a>, zum <b>Aufhübschen …</b> <span class="badge basic">Basic</span> oder für <b>Persönliche Daten finden …</b> <span class="badge pro">Pro</span>, heftet es mit <b>Auf dem Bildschirm anheften</b> <span class="badge basic">Basic</span> an, nimmt eine <a href="speech.html#sprachnotizen">Sprachnotiz</a> <span class="badge pro">Pro</span> dazu auf (ein Video: <a href="trim-gif.html">Kürzen oder als GIF sichern</a> <span class="badge basic">Basic</span>, <a href="speech.html#aeltere-videos">Untertitel und Transkript</a> <span class="badge pro">Pro</span>) oder legt es in den Papierkorb.</p>
+  </li>
+</ol>
+
+<h2 id="motive-und-sprachnotizen-finden">Motive und Sprachnotizen finden<a class="anchor" href="#motive-und-sprachnotizen-finden" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Gib „Hund“ oder „Berg“ ein und wähle <b>Motive suchen</b> <span class="badge pro">Pro</span>. Apple Vision prüft die Bilder auf diesem Mac. Die Suche nutzt die aktiven Filter, vorhandene Bildbeschreibungen und bei Bedarf das bereits installierte deutsche und englische Sprachpaket. Englische Begriffe funktionieren direkt. Bis zu 24 Treffer erscheinen. „Zurück zu den Treffern“ bricht den Vergleich ab.</p>
+<p>Im Beispiel steht „Anmeldung“ in der Sprachnotiz zu „Passwort zurücksetzen“. Gib „Anmeldung“ ein und grenze die Treffer auf Sprachnotizen ein. So findest du das Bild auch über das Gesagte.</p>
+
+<h2 id="zeitverlauf-und-gesicherte-suchen">Zeitverlauf und gesicherte Suchen <span class="badge pro">Pro</span><a class="anchor" href="#zeitverlauf-und-gesicherte-suchen" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Wähle ein Kundenprofil und aktiviere <b>Zeitverlauf</b>. Die Treffer erscheinen nach Tagen gruppiert, die neuesten zuerst. Du kannst zusätzlich nach App, Sprachnotiz oder Transkript filtern. Diese Filter brauchen einen passenden Metadaten-Eintrag. Die Suche nach ähnlichen Formulierungen siehst du wieder, sobald du den Zeitverlauf ausschaltest.</p>
+<p>Unter <b>Gesicherte Suchen</b> kannst du Suchbegriffe und Filter auf diesem Mac unter einem Namen ablegen, erneut aufrufen oder löschen. „Letzte 7 Tage“ bezieht sich bei jedem Aufruf auf den aktuellen Tag. <b>Treffer exportieren</b> schreibt alle direkten Treffer als CSV oder Markdown mit Datum, Profil, Serie, App, Dateiname und Titel. Prüfe diese Angaben vor dem Teilen.</p>
+<p>Für einen <b>Supportbericht</b> klicke mit der rechten Maustaste auf einen Treffer einer Serie. Apple Intelligence fasst lokal bis zu 20 Schritte der ganzen Serie anhand ihrer Titel und Beschreibungen zusammen. Ausgelassene Schritte bleiben außen vor, markierte Kopien haben Vorrang. Prüfe den Markdown-Entwurf vor der Weitergabe. Ohne verfügbare Apple Intelligence bleibt der normale Export nutzbar.</p>
+
+<h2 id="mit-einem-treffer-weiterarbeiten">Mit einem Treffer weiterarbeiten<a class="anchor" href="#mit-einem-treffer-weiterarbeiten" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Öffne per Rechtsklick <b>Bild auslesen</b>. Ab Basic kannst du QR-Codes lesen, Tabellen als TSV oder Markdown kopieren und erkannten Text auf dem Mac ins Deutsche oder Englische übersetzen. macOS fragt bei Bedarf nach einem Sprachdownload. QR-Links öffnest du selbst.</p>
+<p>Wähle „Text übersetzen“, die Zielsprache und „Übersetzen“. Mit „Ins Bild einsetzen …“ entsteht eine neue PNG-Kopie mit den übersetzten Zeilen. Prüfe, ob der Text in die ursprünglichen Bereiche passt.</p>
+<p>Mit Pro sucht <b>Ähnliche Bilder suchen</b> innerhalb deiner Filter nach optisch ähnlichen Aufnahmen, unabhängig vom Suchtext. <b>Mit Beschreibung kopieren</b> legt das Bild und seine vorhandene KI-Beschreibung als Alternativtext oder Markdown in die Zwischenablage. Der Markdown-Link verweist auf den Dateinamen im selben Ordner.</p>
+
+<h2 id="archiv-und-vergleich">Archiv und Vergleich <span class="badge pro">Pro</span><a class="anchor" href="#archiv-und-vergleich" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Wähle per Rechtsklick „Im Archiv einordnen …“. Du kannst einen Favoriten markieren, eine Sammlung wählen und mehrere Schlagwörter eingeben. Die Zuordnung liegt auf diesem Mac und schützt die Datei vor dem automatischen Aufräumen. Wenn du sie im Finder verschiebst, kann die Zuordnung verloren gehen.</p>
+<p>Über das Archivsymbol filterst du nach Favoriten, Sammlung, Schlagwort und Kalendertag. „Duplikate suchen“ trennt bytegleiche Dateien von optisch ähnlichen Bildern in den aktuellen Ergebnissen. Prüfe jede Gruppe selbst. Die Suche löscht nichts.</p>
+<p>Wähle im Kontextmenü eines Bilds „Als Vorher-Bild verwenden“ und beim zweiten „Vorher und nachher vergleichen …“. Ziehe die Trennlinie oder hebe Änderungen farbig hervor. Die Prozentangabe bezieht sich auf die Vorschau.</p>
+
+<h2 id="tour-durch-das-fenster">Tour durch das Fenster<a class="anchor" href="#tour-durch-das-fenster" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="tour" data-title="Tour: Die Suche">
+  <div class="tour-stage"><img src="../assets/img/de/search.png" alt="Das Fenster „Bildschirmfotos durchsuchen“ mit Treffern für „anmeldung“" width="940" height="652"></div>
+  <ol class="tour-steps">
+    <li data-px="10,42,920,51"><b>Suchfeld</b>&nbsp;– Gesucht wird beim Tippen. Jedes Wort muss irgendwo vorkommen: im Text des Bildes, im KI-Titel, in der Beschreibung, bei den Namen, der App, dem Fenster, dem Profil, der Serie, im Dateinamen, im <a href="speech.html#finden">Transkript eines Videos oder in einer Sprachnotiz</a> <span class="badge pro">Pro</span>. Groß und klein, Akzente sowie ä/ae und ß/ss spielen keine Rolle.</li>
+    <li data-px="775,52,124,33"><b>Motive suchen</b> <span class="badge pro">Pro</span>&nbsp;– Gib zum Beispiel „Hund“ ein. Apple Vision erkennt Motive lokal, auch wenn sie im Text fehlen.</li>
+    <li data-px="10,95,920,32"><b>Filter</b>&nbsp;– Grenze die Suche nach Zeitraum und Art ein. Mit Pro kannst du auch nach Profil, Kategorie, App oder Sprachinhalten filtern. Scrolle bei Bedarf seitlich.</li>
+    <li data-px="10,146,920,28"><b>Suchaktionen</b>&nbsp;– Wechsle zum Zeitverlauf, sichere Suchen oder exportiere Treffer mit Pro. Hier kannst du auch deine Filter zurücksetzen.</li>
+    <li data-px="278,146,41,29"><b>Archiv</b> <span class="badge pro">Pro</span>&nbsp;– Das Archivsymbol öffnet Favoriten, Sammlungen, Schlagwörter, Kalender und Duplikatsuche.</li>
+    <li data-px="10,177,200,20"><b>Wie viel durchsucht wird</b>&nbsp;– Alle Bilder und Videos der Profile; wie viele davon Text haben.</li>
+    <li data-px="10,218,689,220"><b>Treffer</b>&nbsp;– Die besten zuerst: ein Wort im Titel oder Dateinamen zählt mehr als eines im Text. Doppelklick öffnet, Ziehen legt das Bild in Mail, Slack oder den Finder, Rechtsklick zeigt, kopiert, markiert, nimmt eine Sprachnotiz auf, heftet an, kürzt ein Video, macht Untertitel oder löscht.</li>
+    <li data-px="463,337,224,91"><b>Sprachnotiz</b>&nbsp;– Beim dritten Bild stammt „Anmeldung“ aus der Notiz. Das Symbol am Bild zeigt die Aufnahme an.</li>
+    <li data-px="10,446,227,204"><b>Ähnlich formuliert</b> <span class="badge pro">Pro</span>&nbsp;– Bilder, die mit anderen Worten dasselbe meinen: „anmeldung“ findet hier auch „Konto gesperrt“. Das rechnet Apples Sprachmodell auf dem Mac, nichts wird gesendet.</li>
+  </ol>
+</div>
+
+
+<h2 id="was-gefunden-wird">Was gefunden wird<a class="anchor" href="#was-gefunden-wird" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>Die besten Treffer zuerst.</b> Ein Wort im Titel oder Dateinamen zählt mehr als eines bei den Stichwörtern oder Namen, und das mehr als eines im Text. Bei Gleichstand kommt das neueste Bild zuerst.</li>
+  <li><b>Ähnlich formuliert</b> <span class="badge pro">Pro</span>. Unter den Treffern stehen Bilder, die dasselbe mit anderen Worten meinen: „Problem beim Einloggen“ findet auch „Anmeldefehler in Safari“. Das rechnen Apples Sprachmodelle auf dem Mac; nichts wird gespeichert oder gesendet.</li>
+  <li><b>Auch das Gesagte.</b> Videos findet die Suche über ihr Transkript, Bilder über ihre Sprachnotiz&nbsp;– eine Sprachnotiz zählt wie der Fenstertitel, mehr als die Beschreibung und der erkannte Text. Ein kleines <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M7 11h4M13 11h4M7 15h6M15.5 15h1.5"/></svg> in der Ecke kennzeichnet Videos mit Transkript, ein <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></svg> Bilder mit Sprachnotiz, und der Ausschnitt zeigt, was gesagt wurde. Siehe <a href="speech.html#finden">Untertitel und Sprachnotizen</a> <span class="badge pro">Pro</span>.</li>
+  <li><b>Auch ohne KI.</b> Die Suche liest die <a href="ai-metadata.html">Metadaten-Dateien</a> und die Dateinamen. Bilder ohne Eintrag&nbsp;– ein Profil ohne Metadaten-Datei oder ältere Bilder&nbsp;– findet sie über Name, Ordner, Profil und Datum.</li>
+</ul>
+
+<div class="callout tip"><div><p><b>Je mehr Text, desto besser die Suche.</b> Die Texterkennung läuft für jedes Bild, sobald die Metadaten-Datei an ist (Standard mit Basic). Mit der KI-Einordnung <span class="badge pro">Pro</span> kommen Titel, Beschreibung, Kategorie, Stichwörter und Namen dazu&nbsp;– siehe <a href="ai-metadata.html">KI und Metadaten</a>.</p></div></div>
+
+<h2 id="aufgeraeumte-metadaten">Aufgeräumte Metadaten<a class="anchor" href="#aufgeraeumte-metadaten" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Hast du ein Bild im Finder verschoben, umbenannt oder gelöscht, merkt das die Suche. Sie entfernt den verwaisten Eintrag aus der Metadaten-Datei und sagt es: „3 Einträge von Bildern entfernt, die es nicht mehr gibt.“</p>
+
+<h2 id="wenn-etwas-nicht-passt">Wenn etwas nicht passt<a class="anchor" href="#wenn-etwas-nicht-passt" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul>
+  <li><b>„Suche nach Bedeutung ist auf diesem Mac nicht verfügbar.“</b> Dann gibt es nur die normalen Treffer, ohne „Ähnlich formuliert“. Die Wortsuche funktioniert trotzdem.</li>
+  <li><b>Ein Bild fehlt:</b> Liegt es in einem Ordner, der zu keinem Profil gehört? Die Suche schaut in die Ordner der Profile und ihrer Serien.</li>
+</ul>
+
+    </article>
+    <nav class="pager" aria-label="Weitere Seiten"><a class="prev" href="mark-up.html"><small>Zurück</small><b>Markieren und schwärzen</b></a><a class="next" href="own-ai-model.html"><small>Weiter</small><b>Eigenes KI-Modell anbinden</b></a></nav>
+  </main>
+  <aside class="toc" aria-label="Auf dieser Seite"><h2>Auf dieser Seite</h2><ul><li><a href="#motive-und-sprachnotizen-finden">Motive und Sprachnotizen finden</a></li><li><a href="#zeitverlauf-und-gesicherte-suchen">Zeitverlauf und gesicherte Suchen</a></li><li><a href="#mit-einem-treffer-weiterarbeiten">Mit einem Treffer weiterarbeiten</a></li><li><a href="#archiv-und-vergleich">Archiv und Vergleich</a></li><li><a href="#tour-durch-das-fenster">Tour durch das Fenster</a></li><li><a href="#was-gefunden-wird">Was gefunden wird</a></li><li><a href="#aufgeraeumte-metadaten">Aufgeräumte Metadaten</a></li><li><a href="#wenn-etwas-nicht-passt">Wenn etwas nicht passt</a></li></ul></aside>
+</div>
+<footer class="site"><nav class="foot-nav" aria-label="Website"><a href="index.html">Start</a><a href="platforms.html">Mac &amp; Windows</a><a href="pricing.html">Preise</a><a href="help.html">Hilfe</a><a href="tours.html">Touren</a><a href="https://konto.korvira.app/?lang=de">Konto</a><a href="https://konto.korvira.app/support?lang=de">Support</a><a href="https://github.com/joko1977-ui/CaptureBar-releases/releases">Versionshinweise</a><a href="terms.html">AGB</a><a href="terms.html#erstattung">Erstattung</a><a href="legal.html">Impressum</a><a href="privacy.html">Datenschutz</a></nav><p>CaptureRama für macOS 26 · <a href="https://github.com/joko1977-ui/CaptureBar-releases/releases/latest">Für Mac laden</a> · <a href="windows.html">Windows-Vorschau</a></p><p>Diese Seiten laden nichts von anderen Servern: keine Cookies, kein Tracking.</p></footer>
+</body>
+</html>
